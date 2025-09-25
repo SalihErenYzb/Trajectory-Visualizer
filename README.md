@@ -2,7 +2,7 @@
 
 # Project: 3D Earth Trajectory Visualizer
 
-![Earth Visualization](../images/image4.png)
+![Earth Visualization](images/image4.png)
 
 ## 1. Overview
 
@@ -15,7 +15,7 @@ The system is designed with a modern, object-oriented structure that separates c
 
 This structure allows for dynamic configuration of visualization parameters between different trajectory runs, making it flexible for various simulation scenarios. Key features include animated vehicle paths, dynamic display of country and province labels based on camera distance, and real-time visualization of signal strength to ground stations.
 
-![Close View](../images/image3.png)
+![Close View](images/image3.png)
 
 ## 2. Requirements
 
@@ -60,7 +60,7 @@ Your project should be organized with the following directory structure:
 *   **`TEXTURE_CACHES/`**: This folder is created automatically by `earth_tools.py` on its first run. It stores a NumPy version of the texture image, which allows subsequent runs to load much faster. You can safely delete this folder to force a re-cache.
 *   **`natural_earth_vector/`**: This is a **required external dependency** that must be placed **one level above** your project directory. See Section 5 for download instructions.
 
-![Trajectory Path](../images/image2.png)
+![Trajectory Path](images/image2.png)
 
 ## 4. Helper Scripts (Mesh Generation)
 
@@ -150,13 +150,13 @@ For a complete list of all available parameters and their descriptions, please s
 *   `LINE_PERIOD`: How often (in frames) a new projection line segment is drawn, creating a trail on the ground.
 
 
-![Colored Countries](../images/image5.png)
+![Colored Countries](images/image5.png)
 
 ## 7. Using Pre-Existing Vehicle and Station Data
 
 While the `EarthTools` class provides convenient methods to generate sample data, you can easily visualize your own datasets. Instead of calling `generate_trajectory_data()` and `generate_station_data()`, define your data in the required format and pass it to the `visualizer.run()` method.
 
-![Different Texture](../images/image6.png)
+![Different Texture](images/image6.png)
 
 ### Example Implementation
 
