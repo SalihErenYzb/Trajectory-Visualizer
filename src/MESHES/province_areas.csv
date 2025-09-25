@@ -1,0 +1,4597 @@
+﻿admin,name,area_km2
+Argentina,Entre Ríos,78186.37118320503
+Uruguay,Paysandú,14055.753445767565
+Indonesia,Kalimantan Timur,195722.69859130617
+Malaysia,Sabah,73841.88379145066
+Chile,Arica y Parinacota,16275.761538301986
+Bolivia,La Paz,133480.02945574853
+Bolivia,Oruro,55062.15493110899
+Chile,Tarapacá,41296.68091437552
+Bolivia,Potosí,117801.64343555082
+Chile,Antofagasta,122878.54889833828
+Peru,Tacna,15928.867837116308
+Argentina,Salta,155449.40551550206
+Argentina,Jujuy,53615.45511222859
+Dhekelia Sovereign Base Area,Dhekelia,127.42279695584612
+Cyprus,Larnaca,935.9620981459219
+India,Ladakh,64256.24857939663
+China,Xinjiang,1630215.1843260746
+China,Xizang,1129772.8434474748
+Israel,HaDarom,14520.950866011093
+Gaza Strip,Gaza Strip,339.4434257231053
+Israel,HaZafon,4659.21997280991
+West Bank,West Bank,5734.885304083243
+Israel,Haifa,856.7918229047611
+Israel,HaMerkaz,1251.21649041694
+Lebanon,An Nabatiyah,1069.8790756843437
+Lebanon,South Lebanon,968.0519203960788
+Ethiopia,"Southern Nations, Nationalities and Peoples",114153.72628539242
+S. Sudan,Eastern Equatoria,67739.75693821088
+Ethiopia,Somali,310558.5723163118
+Somalia,Nugaal,29726.6813485717
+Somalia,Mudug,59236.00138795389
+Somalia,Galguduud,50163.17458195557
+Somalia,Hiiraan,34480.016144610505
+Somalia,Bakool,25972.664302783145
+Somalia,Gedo,46244.13233187368
+Kenya,Rift Valley,180861.73326252724
+Malawi,Chitipa,8772.934370628105
+United Republic of Tanzania,Mbeya,58548.958252765304
+United Republic of Tanzania,Njombe,21919.465046155932
+United Republic of Tanzania,Ruvuma,63978.363413338295
+Malawi,Rumphi,6667.746706695903
+Malawi,Nkhata Bay,10602.464221103834
+India,Arunachal Pradesh,80591.52833214012
+Syria,UNDOF,264.9805867980926
+Somaliland,Somaliland,167406.95774309646
+Somalia,Bari,70107.10880013104
+France,Guyane française,83183.7035575318
+Suriname,Sipaliwini,111563.78291064945
+Guyana,Mahaica-Berbice,36318.36653372925
+South Korea,Gangwon,19171.578772260047
+North Korea,Kangwŏn-do,11260.194069224088
+South Korea,Gyeonggi,10209.236806590772
+North Korea,Hwanghae-bukto,9311.354772981078
+Morocco,Guelmim - Es-Semara,101452.24085471852
+Western Sahara,Western Sahara,90494.88905812462
+Morocco,Laâyoune - Boujdour - Sakia El Hamra,73547.94376468236
+Morocco,Oued el Dahab,75510.45791081044
+Costa Rica,Alajuela,9570.398839580903
+Nicaragua,Rio San Juan,9677.32466671917
+Republic of the Congo,Likouala,67077.1935704574
+Democratic Republic of the Congo,Équateur,404409.11097519123
+Republic of the Congo,Cuvette,44946.665303937225
+Republic of the Congo,Plateaux,39822.43702426745
+Democratic Republic of the Congo,Bandundu,295847.5657101938
+Republic of the Congo,Pool,28925.51439630859
+Republic of the Congo,Brazzaville,6013.1477049241985
+Democratic Republic of the Congo,Kinshasa City,11063.66984928834
+Democratic Republic of the Congo,Bas-Congo,54367.6977568298
+Republic of the Congo,Bouenza,12411.034508932093
+Republic of the Congo,Niari,28122.492281306633
+Bhutan,Tashi Yangtse,1809.3528447121794
+Bhutan,Lhuntshi,2938.0135655999843
+Bhutan,Bumthang,2780.1127314176842
+Ukraine,Chernihiv,31772.035323063817
+Belarus,Gomel,40674.74111582688
+Ukraine,Volyn,19848.292593226954
+Belarus,Brest,32942.15258219516
+Ukraine,Rivne,20293.337836805917
+Ukraine,Zhytomyr,29758.607906381112
+Ukraine,Kiev,27022.74849529151
+Namibia,Karas,160187.2199117569
+South Africa,Northern Cape,372580.0629433347
+Lebanon,Beqaa,3935.688782712753
+Lebanon,North Lebanon,1989.3327219506143
+Syria,Homs (Hims),50098.301343359766
+Syria,Tartus,1878.1110574571921
+Syria,Rif Dimashq,18147.498699838587
+Saint Martin,St. Martin,68.27952917808815
+Sint Maarten,Sint Maarten,23.358516924702407
+United Arab Emirates,Fujayrah,1705.3648627084372
+Oman,Musandam,1677.524874718443
+United Arab Emirates,Sharjah,2583.66071705108
+United Arab Emirates,Ras Al Khaymah,2567.4183797701526
+Malawi,Likoma,199.47424535880458
+Uzbekistan,Ferghana,7286.347072513448
+Kazakhstan,East Kazakhstan,279874.63612457155
+Kazakhstan,Almaty,221872.67507277272
+Tajikistan,Leninabad,25845.656082645106
+Belarus,Vitebsk,39911.62769053167
+Lithuania,Utenos,7050.642967767724
+Lithuania,Vilniaus,9803.413642115172
+Belarus,Grodno,25174.810486722894
+Lithuania,Alytaus,5645.19818291345
+Brazil,Rio Grande do Sul,272283.0873846562
+Uruguay,Artigas,12182.249251234623
+Mongolia,Dornod,122650.35008200532
+China,Inner Mongol,1144460.8363557607
+Mongolia,Bayan-Ölgiy,46002.257131108396
+Mongolia,Hovd,75724.12517686826
+Mongolia,Sühbaatar,82119.92287769454
+Mongolia,Dornogovi,114566.73605978888
+Mongolia,Govi-Altay,142828.3673316795
+China,Gansu,405597.05641207023
+Mongolia,Bayanhongor,116435.05789576002
+Mongolia,Ömnögovi,166369.71628257647
+Russia,Gorno-Altay,92934.37809232161
+Czech Republic,Ústecký,5316.557911721431
+Germany,Sachsen,18166.83364188943
+Czech Republic,Liberecký,3198.336465022031
+Czech Republic,Karlovarský,3284.640484110869
+Germany,Bayern,70023.79360409555
+Czech Republic,Plzeňský,7856.32695947698
+Czech Republic,Jihočeský,9979.57454609532
+Estonia,Viljandi,3643.775628396063
+Latvia,Rujienas,314.692915776593
+Latvia,Mazsalacas,436.67160241713003
+Estonia,Pärnu,4865.179434907889
+Latvia,Alojas,644.5261860675449
+Estonia,Valga,2061.0801124263435
+Latvia,Nauksenu,259.25661620813526
+Latvia,Salacgrivas,648.4720784157619
+Estonia,Võru,2444.1034980613435
+Latvia,Apes,491.5980220219058
+Latvia,Valkas,858.3570843390831
+Latvia,Aluksne,1665.097345142146
+Russia,Pskov,55879.25084461541
+Latvia,Vilakas,601.256771752677
+Latvia,Baltinavas,186.5384822702484
+Latvia,Karsavas,550.7232191546059
+Latvia,Ciblas,499.27085088615974
+Latvia,Ludzas,966.1267534321811
+Latvia,Zilupes,318.24046847064227
+Lithuania,Panevezio,7740.716564165623
+Latvia,Neretas,651.8229777147983
+Latvia,Viesites,662.0380256731686
+Latvia,Vecumnieku,872.5782732150151
+Lithuania,Telšiai,4020.961287722559
+Latvia,Saldus,1652.0849514569545
+Lithuania,Klaipedos,5377.774970042966
+Latvia,Rucavas,428.11712538784997
+Latvia,Priekules,525.6929932806873
+Latvia,Vainodes,321.92072650238333
+Lithuania,Šiauliai,8554.522866322015
+Latvia,Auces,528.0954719229219
+Latvia,Bauska,755.3593732425837
+Latvia,Tervetes,243.13594316019072
+Latvia,Jelgava,1322.1068748321507
+Latvia,Rundales,223.55846566426396
+Latvia,Aknistes,294.4013074101055
+Latvia,Ilukstes,753.6089939781187
+Latvia,Daugavpils,1807.3569938703383
+Norway,Troms,25718.534151097643
+Sweden,Norrbotten,104857.17008623912
+Norway,Nordland,37313.341217178124
+Sweden,Västerbotten,58733.22550376817
+Sweden,Jämtland,54024.91453802528
+Norway,Nord-Trøndelag,21821.78737565254
+Norway,Sør-Trøndelag,18814.164770337822
+Norway,Hedmark,27497.890436835703
+Sweden,Dalarna,30252.48255119322
+Sweden,Värmland,22229.23932696292
+Norway,Akershus,4597.469932028875
+Norway,Østfold,4179.669612373347
+Sweden,Västra Götaland,29474.25411699978
+Finland,Lapland,98273.06824020194
+Norway,Finnmark,48439.223559549646
+Vietnam,Kon Tum,10955.217579447286
+Cambodia,Rôtânôkiri,12137.087566667577
+Vietnam,Đắk Nông,6450.531011735773
+Cambodia,Môndól Kiri,13423.741121031371
+Vietnam,Đắk Lắk,13056.22496287707
+Vietnam,Gia Lai,16028.787342417898
+Vietnam,Bình Phước,7193.2200173071315
+Cambodia,Krâchéh,11924.503455281461
+Vietnam,Tây Ninh,4228.775247614593
+Cambodia,Kâmpóng Cham,9325.063257437614
+Cambodia,Svay Rieng,2744.924224366321
+Cambodia,Prey Vêng,4836.0954612068135
+Vietnam,Long An,4224.934973723161
+Vietnam,Ðong Tháp,2664.1663768609346
+Vietnam,An Giang,3604.9678827119565
+Cambodia,Kândal,3672.772523403891
+Cambodia,Takêv,3361.17569683693
+Vietnam,Kiên Giang,6400.666977218676
+Cambodia,Kâmpôt,4776.998164772715
+Germany,Rheinland-Pfalz,20096.41450644943
+Luxembourg,Diekirch,1146.9861376334397
+Luxembourg,Grevenmacher,462.78942570981104
+Germany,Saarland,2654.1800571714048
+France,Nord,5566.147322662639
+Belgium,West Flanders,3281.793544962159
+Belgium,Hainaut,3981.302511008688
+France,Ardennes,5192.445348694938
+Belgium,Namur,3721.820508625012
+France,Aisne,7468.082066922532
+Belgium,Luxembourg,4436.626802392082
+France,Meuse,6214.05344772725
+France,Meurthe-et-Moselle,5225.369530766114
+Belgium,Liege,3747.656227514204
+Luxembourg,Luxembourg,998.6927202267025
+Russia,Krasnodar,75036.84600416596
+Georgia,Abkhazia,8637.79528081712
+Russia,Karachay-Cherkess,14505.105750957906
+Russia,Kabardin-Balkar,12535.298579106446
+Georgia,Samegrelo-Zemo Svaneti,7576.651946378971
+Russia,North Ossetia,7972.083841701111
+Georgia,Shida Kartli,5742.885733705357
+Georgia,Racha-Lechkhumi-Kvemo Svaneti,5164.986050694369
+Russia,Ingush,3252.519909350643
+Georgia,Mtskheta-Mtianeti,6960.097620472207
+Russia,Chechnya,16170.57406721049
+Georgia,Kakheti,11196.014236069768
+Russia,Dagestan,50105.34830178676
+Macedonia,Struga,573.840829164157
+Albania,Dibër,2412.0277977229457
+Macedonia,Centar župa,148.5562207155913
+Macedonia,Debar,155.75874153654667
+Macedonia,Mavrovo and Rostusa,720.7833450352907
+Macedonia,Gostivar,528.6515035850373
+Albania,Kukës,2310.2675289486065
+Albania,Korçë,3589.729601257399
+Albania,Elbasan,3243.9570734365993
+Macedonia,Vevčani,37.66808991194987
+Macedonia,Ohrid,591.1858018210662
+Macedonia,Debarca,439.4746112397427
+Macedonia,Resen,761.261331580593
+Azerbaijan,Qazax,750.1806208597362
+Kosovo,Dečani,361.7848577848894
+Kosovo,Đakovica,594.722443539747
+Kosovo,Dragaš,440.49475152157675
+Kosovo,Prizren,605.6080136017458
+Turkey,Ardahan,5134.743883839613
+Georgia,Samtskhe-Javakheti,6531.845441215076
+Turkey,Artvin,7833.346459144987
+Georgia,Ajaria,2955.723393158001
+France,Moselle,6111.816114876161
+Spain,Ceuta,42.72833041371107
+Morocco,Tanger - Tétouan,11698.125233101517
+Laos,Phôngsali,15277.326566103837
+China,Yunnan,385395.8207688081
+Laos,Oudômxai,11630.03421914573
+Laos,Louang Namtha,9661.961630795298
+Kyrgyzstan,Ysyk-Köl,42443.62796481439
+Kyrgyzstan,Naryn,45414.777477930635
+Kyrgyzstan,Osh,29021.148545169417
+Armenia,Tavush,2626.273599274354
+Georgia,Kvemo Kartli,6418.400378930831
+Armenia,Lori,3736.4187498151505
+Armenia,Shirak,2886.9277797826644
+Kazakhstan,Zhambyl,140874.785537571
+Kyrgyzstan,Chuy,19669.167048455685
+Kyrgyzstan,Talas,11541.731060375321
+Kazakhstan,South Kazakhstan,115534.14482859295
+Guyana,Pomeroon-Supenaam,47967.8463609298
+Brazil,Roraima,224746.44722004794
+Guyana,Potaro-Siparuni,20575.56040783796
+Guyana,Upper Demerara-Berbice,55359.46939147286
+Brazil,Pará,1230800.069063129
+Germany,Schleswig-Holstein,15436.189179141851
+Denmark,Syddanmark,11878.957264938283
+Peru,Madre de Dios,82563.79806414097
+Brazil,Acre,153862.76477910785
+Libya,Ghadamis,67953.50131705699
+Tunisia,Tataouine,39711.1650095936
+Tunisia,Médenine,8162.712871300994
+Libya,An Nuqat al Khams,6268.932829297291
+Azerbaijan,Ağstafa,1354.840842219886
+Azerbaijan,Tovuz,1781.2603037147178
+Azerbaijan,Gədəbəy,1267.5664866082511
+Armenia,Gegharkunik,5271.933319717748
+Azerbaijan,Daşkəsən,995.501464323437
+Azerbaijan,Kəlbəcər,2771.0081549480606
+Armenia,Vayots Dzor,2380.7762951234604
+Armenia,Syunik,4404.059946094982
+Azerbaijan,Lankaran,1763.7713357829246
+Azerbaijan,Qubadli,740.8818416656757
+Azerbaijan,Zəngilan,746.7834794695515
+Azerbaijan,Şərur,750.2549636268628
+Armenia,Ararat,1974.141232832155
+Azerbaijan,Sədərək,63.9259253085358
+Azerbaijan,Kangarli,279.0763297574094
+Azerbaijan,Babək,1037.176476353019
+Azerbaijan,Şahbuz,769.3520398841855
+Azerbaijan,Culfa,961.7770990692227
+Azerbaijan,Ordubad,826.4787297421094
+Romania,Satu Mare,4684.239802454901
+Hungary,Szabolcs-Szatmár-Bereg,5370.918320482407
+Romania,Arad,7815.381527312576
+Hungary,Békés,5372.224237383265
+Romania,Bihor,7617.712130461989
+Hungary,Hajdú-Bihar,5513.987925588469
+Hungary,Csongrád,3424.272642317516
+Romania,Timis,8855.906063207114
+Kyrgyzstan,Jalal-Abad,33904.5637940226
+Uzbekistan,Tashkent,14928.95100229792
+Uzbekistan,Namangan,7638.782551893093
+Uzbekistan,Andijon,4309.315390804863
+Kyrgyzstan,Batken,16883.76439028733
+Slovakia,Žilinský,6635.374036264908
+Poland,Silesian,12248.562439120706
+Poland,Lesser Poland,15616.635227944133
+Slovakia,Prešov,8698.522316154447
+Poland,Subcarpathian,18008.472583592327
+Ireland,Donegal,4790.880287785251
+United Kingdom,Derry,381.6716247049682
+United Kingdom,Strabane,867.2909509445345
+United Kingdom,Fermanagh,1885.791607948882
+Ireland,Leitrim,1617.8265867114399
+Ireland,Cavan,1892.1440963548966
+Ireland,Monaghan,1274.1831171905578
+United Kingdom,Dungannon,763.4457155019373
+United Kingdom,Armagh,661.8004281863393
+United Kingdom,Newry and Mourne,917.0016215283007
+Ireland,Louth,787.0620433122514
+Poland,Lower Silesian,19658.70563904955
+Czech Republic,Královéhradecký,4760.293128099544
+Poland,Opole,9201.00427237903
+Czech Republic,Olomoucký,4955.1070201188195
+Czech Republic,Pardubický,4384.804993040228
+Czech Republic,Moravskoslezský,5618.476402516394
+Tajikistan,Tadzhikistan Territories,28560.57955788752
+Tajikistan,Gorno-Badakhshan,63548.34623952003
+Greece,Dytiki Makedonia,9713.816914317962
+Greece,Ipeiros,8718.8977477519
+Albania,Gjirokastër,2889.253044800035
+Albania,Vlorë,2591.6553285306923
+Malawi,Chitipa,4271.563591374905
+Zambia,Muchinga,95723.05174331083
+Malawi,Mzimba,10967.85585864079
+Zambia,Eastern,50186.21471995828
+Malawi,Kasungu,8409.427835316472
+Malawi,Mchinji,3436.2076946131706
+Ukraine,Transcarpathia,12972.71989722922
+Slovakia,Košický,6817.859323714401
+Sierra Leone,Northern,35759.949992205555
+Guinea,Faranah,13449.866297793822
+Guinea,Kindia,8564.795448248617
+Guinea,Mamou,7946.811816421052
+Guinea,Dabola,5997.252766091053
+Guinea,Forécariah,4013.0848606906593
+Guinea,Guéckédou,4637.234316587596
+Sierra Leone,Eastern,15267.08096444065
+Liberia,Grand Cape Mount,5359.048121915414
+Sierra Leone,Southern,19934.741992278323
+Liberia,Gbapolu,9825.304261779878
+Liberia,Lofa,9331.928549552158
+Central African Republic,Vakaga,45451.35652926631
+Sudan,Central Darfur,37391.19246532088
+Sudan,Southern Darfur,78659.80429641702
+Central African Republic,Haute-Kotto,85687.86499631418
+S. Sudan,Western Bahr el Ghazal,87464.2568628282
+Central African Republic,Haut-Mbomou,55574.31908358058
+S. Sudan,Western Equatoria,81287.43714491182
+Democratic Republic of the Congo,Orientale,500467.4407457458
+S. Sudan,Central Equatoria,46980.2207514162
+Djibouti,Ali Sabieh,1868.3080858628537
+Djibouti,Arta,1719.7791875435921
+Djibouti,Dikhil,6814.930894534628
+Ethiopia,Afar,94139.8242792967
+Djibouti,Tadjourah,6645.705319364223
+Democratic Republic of the Congo,Sud-Kivu,63440.473801518776
+United Republic of Tanzania,Kigoma,47472.1911062394
+Democratic Republic of the Congo,Katanga,486656.03764788265
+United Republic of Tanzania,Katavi,47609.36423188161
+United Republic of Tanzania,Rukwa,28222.58118122709
+Djibouti,Obock,4619.606141933871
+Eritrea,Debubawi Keyih Bahri,22409.449565006187
+Austria,Niederösterreich,19098.889857738588
+Czech Republic,Jihomoravský,7091.266067854389
+Austria,Oberösterreich,11885.742819485873
+Iraq,Dihok,6555.037768131095
+Turkey,Sirnak,6410.720166381317
+Turkey,Hakkari,7469.416745246666
+Iraq,Arbil,14474.870419930827
+Hungary,Gyor-Moson-Sopron,3801.0333338639375
+Austria,Burgenland,3982.905617505923
+Hungary,Sopron,192.81213743419625
+Hungary,Vas,3303.256097027664
+Italy,Aoste,3304.022286212289
+Switzerland,Valais,5298.749476003636
+Italy,Verbano-Cusio-Ossola,2270.3347231330827
+Switzerland,Ticino,2920.836427011934
+Italy,Varese,1123.4252126591318
+Italy,Como,1300.208460344786
+Switzerland,Graubünden,7020.039200214248
+Italy,Sondrio,3238.3823779951094
+Italy,Bozen,7392.35368060061
+Austria,Vorarlberg,2602.398205771735
+Austria,Tirol,12721.883835523793
+Iran,West Azarbaijan,37185.466159468786
+Turkey,Iğdir,3992.4926096069576
+Turkey,Agri,10013.657551001259
+Turkey,Van,19472.96483733199
+Lithuania,Marijampoles,4733.049063342065
+Poland,Podlachian,21079.310397239384
+Poland,Warmian-Masurian,24549.160486473655
+Zambia,Northern,69098.29733788031
+Netherlands,Groningen,2396.1097570304332
+Germany,Niedersachsen,47595.765868618226
+Netherlands,Drenthe,2637.019180836957
+Netherlands,Overijssel,3344.524658527798
+Germany,Nordrhein-Westfalen,34537.87157818294
+Netherlands,Gelderland,5133.686487330864
+Netherlands,Limburg,2094.6657251288666
+Liechtenstein,Triesen,25.622061245138735
+Liechtenstein,Schaan,24.894243032245182
+Liechtenstein,Triesenberg,21.102975254198135
+Liechtenstein,Balzers,18.74791983784306
+Liechtenstein,Planken,5.907039877493381
+Liechtenstein,Eschen,7.590792709578753
+Liechtenstein,Mauren,3.531360405927181
+Liechtenstein,Schellenberg,2.6224162388241887
+Liechtenstein,Ruggell,5.925079697496354
+Ivory Coast,Denguélé,21286.52342357429
+Guinea,Kankan,16980.830417097324
+Guinea,Mandiana,11071.089180540544
+Guinea,Beyla,12640.690050704787
+Ivory Coast,Bafing,8681.235729605425
+Ivory Coast,Dix-Huit Montagnes,16617.00450287124
+Guinea,Lola,2873.638734999664
+Italy,Imperia,1232.4702929636758
+France,Alpes-Maritimes,4160.21641964028
+Italy,Cuneo,6920.919338654206
+France,Alpes-de-Haute-Provence,6965.501773287677
+France,Hautes-Alpes,5542.296088784797
+Italy,Turin,6971.929702537941
+France,Savoie,6165.603621356333
+France,Haute-Savoie,4693.851055397449
+Russia,Murmansk,143795.642833183
+Russia,Karelia,173923.90077017885
+Finland,Northern Ostrobothnia,36840.4839996442
+Finland,Kainuu,24473.867831973304
+Finland,North Karelia,21391.29471807056
+Finland,South Karelia,7309.850185000538
+Russia,Leningrad,83154.44079579094
+Finland,Kymenlaakso,5479.496589664614
+Oman,Al Batnah North,7823.352332421878
+United Arab Emirates,Dubay,3870.0572396088346
+United Arab Emirates,Neutral Zone,13.271771516327492
+Oman,Al Buraymi,5652.351634136934
+United Arab Emirates,Neutral Zone,124.20388530061763
+United Arab Emirates,Abu Dhabi,59354.340355021035
+Oman,Al Dhahira,28935.8486158697
+Azerbaijan,Balakən,875.4771964955509
+Azerbaijan,Zaqatala,1435.7713722699275
+Azerbaijan,Xaçmaz,1329.7600655090018
+Azerbaijan,Qusar,1206.2894909574588
+Azerbaijan,Oğuz,1166.216082391769
+Azerbaijan,Şəki,2351.964837014645
+Azerbaijan,Qax,1460.5197355037653
+Azerbaijan,Qəbələ,1515.805127018054
+Brazil,Amapá,139180.758141571
+Azerbaijan,Samux,1394.647798187029
+Republic of Serbia,Severno-Backi,1661.293080670702
+Hungary,Bács-Kiskun,8144.446665447732
+Republic of Serbia,Zapadno-Backi,2356.388583797299
+Republic of Serbia,Severno-Banatski,2253.6048444958783
+Hungary,Szeged,250.55756220206226
+Mali,Kayes,122994.3645232925
+Senegal,Kédougou,19180.394935764838
+Senegal,Tambacounda,39703.50913214715
+Guinea,Koundara,5324.356755714736
+Senegal,Kolda,13945.048560839896
+Guinea,Mali,10317.427060855922
+Nigeria,Kebbi,36311.764412398275
+Benin,Alibori,26689.217650224586
+Nigeria,Niger,70501.13869667253
+Benin,Borgou,25623.575242350846
+Nigeria,Kwara,35692.93455536912
+Nigeria,Ogun,16207.703264550995
+Benin,Plateau,3079.063323942859
+Benin,Collines,14344.609679491788
+Nigeria,Oyo,27507.749726342736
+Nigeria,Lagos,3545.3686803303517
+Benin,Ouémé,1371.8591389372712
+Angola,Cabinda,6701.714803702135
+Republic of the Congo,Kouilou,13582.313119325196
+Hungary,Zala,3081.7050529314224
+Croatia,Medimurska,810.2711864677682
+Hungary,Somogy,5838.089951939812
+Croatia,Viroviticko-Podravska,2087.0426664777538
+Croatia,Koprivničko-Križevačka,1674.1637618503717
+Hungary,Baranya,4318.6783844212005
+Croatia,Osjecko-Baranjska,3581.691363176073
+Slovenia,Piran,35.30554412656192
+Croatia,Istarska,2776.1093899577445
+Slovenia,Moravske Toplice,132.91015584402976
+Slovenia,Šalovci,42.45502922894733
+Slovenia,Hodoš,7.955774610805161
+Slovenia,Gornji Petrovci,66.60786846562648
+Slovenia,Kuzma,18.5025084071064
+Slovenia,Lendava,77.70215918778041
+Slovenia,Dobrovnik,26.640005670152306
+Slovenia,Kobilje,10.283109600401938
+Qatar,Ar Rayyān,6388.977346404281
+Saudi Arabia,Ash Sharqiyah,553227.4929402261
+Botswana,North-West,133312.56508703585
+Zimbabwe,Matabeleland North,76133.8784304728
+Botswana,Central,146219.81206313262
+Zimbabwe,Matabeleland South,54499.49852070246
+Botswana,North-East,5221.382178704171
+Pakistan,Northern Areas,65244.47357589224
+Bulgaria,Burgas,7648.665105418253
+Turkey,Kirklareli,6888.895832626457
+Bulgaria,Yambol,4390.200800348357
+Turkey,Edirne,5370.266621195398
+Bulgaria,Haskovo,4027.959931955888
+Cambodia,Otdar Mean Chey,3667.4071644891355
+Thailand,Surin,8562.425581563122
+Cambodia,Preah Vihéar,13556.823713296566
+Thailand,Si Sa Ket,8851.09939250641
+Thailand,Ubon Ratchathani,14524.119250206328
+Cambodia,Siemréab,14063.038409333643
+Cambodia,Bântéay Méanchey,6133.572937115265
+Thailand,Sa Kaeo,7083.524067597471
+Thailand,Buri Ram,10144.56456459288
+Cambodia,Kaôh Kong,12664.857003169634
+Thailand,Trat,2609.266399219882
+Cambodia,Pouthisat,12624.604965810062
+Cambodia,Batdâmbâng,12233.156653675174
+Cambodia,Krong Pailin,1189.541855584201
+Thailand,Chanthaburi,5832.0139742711435
+Spain,Melilla,18.09643085396792
+Morocco,Oriental,58229.826126200234
+India,Sikkim,6942.342297247728
+Bhutan,Ha,1684.775589319761
+Bhutan,Samchi,1688.7961229761318
+India,West Bengal,86363.19577243816
+Bhutan,Chhukha,1853.2022975217055
+Bhutan,Geylegphug,2191.3301070336333
+India,Assam,79530.37430042692
+Bhutan,Shemgang,2107.6660974778397
+Bhutan,Samdrup Jongkhar,2178.486926104523
+Bhutan,Tashigang,2313.585647591859
+Malaysia,Perlis,798.899565306903
+Thailand,Satun,2539.65967692785
+Thailand,Songkhla,7461.841261732475
+Malaysia,Kedah,9130.419178053093
+Thailand,Yala,4701.634676128411
+Malaysia,Kelantan,15084.327320233793
+Thailand,Narathiwat,4428.832607704991
+Malaysia,Perak,20785.23168663882
+San Marino,Serravalle,9.16666258819294
+Italy,Rimini,848.3114074572009
+San Marino,Domagnano,7.783358971870541
+San Marino,Faetano,3.719095308620527
+Italy,Pesaro e Urbino,2585.195129321241
+San Marino,Montegiardino,1.736791069297135
+San Marino,Fiorentino,5.039687324661374
+San Marino,Chiesanuova,5.804705620149672
+San Marino,San Marino,8.14730958295095
+San Marino,Acquaviva,7.376208012999058
+San Marino,Borgo Maggiore,11.543662494222447
+Haiti,Nord-Est,1558.5939591606268
+Dominican Republic,Monte Cristi,1927.3455928977621
+Dominican Republic,Dajabón,1114.7337478556567
+Haiti,Centre,3479.1134736944987
+Dominican Republic,La Estrelleta,1410.5430454474426
+Dominican Republic,Independencia,2087.3515137404465
+Haiti,Ouest,4968.324374783295
+Haiti,Sud-Est,2027.8913757557298
+Dominican Republic,Pedernales,2087.5296045136456
+Chad,Lac,20335.339684687613
+Nigeria,Borno,71048.09665730852
+Kuwait,Al Jahrah,12202.886986629072
+Iraq,Al-Basrah,17087.415385360724
+Iraq,Al-Muthannia,52542.55197112122
+El Salvador,Ahuachapán,1226.4027490272822
+Guatemala,Jutiapa,3323.292743271729
+El Salvador,Santa Ana,2103.83492065052
+Guatemala,Chiquimula,2374.10389047399
+Indonesia,Nusa Tenggara Timur,46450.84164198334
+East Timor,Ambeno,739.3978898285808
+East Timor,Bobonaro,1432.6778928187148
+East Timor,Cova Lima,1264.7007482146917
+Malaysia,Sarawak,122557.09581865632
+Brunei,Temburong,1298.9366804261829
+Indonesia,Kalimantan Barat,148150.43160226822
+Austria,Salzburg,7205.544780129436
+Italy,Belluno,3694.8519271090167
+Austria,Kärnten,9646.185646570882
+Italy,Udine,4620.627732032485
+Monaco,Monaco,18.83968031242919
+Mali,Timbuktu,504044.3559092562
+Algeria,Adrar,475789.9878815956
+Slovenia,Kranjska Gora,235.91842627847535
+Slovenia,Bovec,378.84069970924514
+Slovenia,Kobarid,230.7015931073432
+Slovenia,Tolmin,389.6365360831798
+Slovenia,Kanal,155.1894531706837
+Slovenia,Brda,83.52409600904969
+Italy,Gorizia,359.5377510421569
+Slovenia,Nova Goriška,307.21083472371714
+Slovenia,Šempeter-Vrtojba,21.604546533446072
+Slovenia,Miren-Kostanjevica,68.8281487865678
+Slovenia,Komen,109.7996471289158
+Italy,Trieste,176.16482531098237
+Slovenia,Sežana,230.14410104524615
+Slovenia,Hrpelje-Kozina,201.48966139309204
+Slovenia,Koper,312.4112572665573
+Mozambique,Maputo,24020.44640220795
+Swaziland,Lubombo,5468.775780269139
+Burundi,Muyinga,1677.4596558537696
+Rwanda,Eastern,9461.010762569655
+Burundi,Kirundo,1948.7057502377397
+Rwanda,Southern,5818.424579331327
+Burundi,Ngozi,1455.818987302443
+Burundi,Cibitoke,1636.2069448003379
+Rwanda,Western,6058.737064915155
+Burundi,Kayanza,1104.243414265671
+Myanmar,Rakhine,34603.41622414105
+Bangladesh,Chittagong,29223.19741890835
+Myanmar,Chin,37282.501493941694
+France,Pyrénées-Atlantiques,7911.75891081252
+Spain,Navarra,10093.48419724612
+Spain,Gipuzkoa,1965.1732905044885
+Spain,Huesca,15528.53486622941
+France,Haute-Garonne,6373.114169350401
+Spain,Lérida,12081.039459263871
+France,Hautes-Pyrénées,4541.401429004546
+France,Ariège,4981.412884874167
+Andorra,Ordino,76.45785851481783
+Andorra,Canillo,74.20391799136031
+France,Pyrénées-Orientales,4234.692980584652
+Andorra,Encamp,71.45310081452978
+Andorra,La Massana,72.49734894402359
+Spain,Gerona,5871.543745709995
+Andorra,Sant Julià de Lòria,76.91898922905797
+Andorra,Escaldes-Engordany,66.22160375511706
+Afghanistan,Badakhshan,43677.014230605346
+Greece,Kentriki Makedonia,19236.1517107397
+Macedonia,Novo Selo,217.04863546447197
+Macedonia,Dojran,137.74426876998157
+Macedonia,Valandovo,327.3526186849973
+Macedonia,Strumitsa,319.4001547008329
+Macedonia,Bogdanci,105.16595522316274
+Macedonia,Gevgelija,471.7300869318297
+Macedonia,Kavadartsi,968.9613304005014
+Macedonia,Novaci,731.003269969946
+Macedonia,Prilep,1167.905030143415
+Macedonia,Bitola,758.8820712092368
+Kosovo,Gnjilane,517.4256013632051
+Macedonia,Lipkovo,259.6558636194215
+Kosovo,Vitina,304.03429576979863
+Macedonia,Čučer Sandevo,255.80947681724408
+Kosovo,Kačanik,283.322519016285
+Macedonia,Gjorče Petrov,66.20249165913964
+Macedonia,Saraj,233.24826799573924
+Macedonia,Jegunovce,183.7042912256531
+Kosovo,Štrpce,243.86858163608142
+Macedonia,Tearce,150.44935988626247
+Macedonia,Tetovo,303.9247430725333
+Macedonia,Bogovinje,139.27056170292659
+Macedonia,Vrapcište,161.77928554047057
+Republic of Serbia,Pcinjski,3454.7286202124355
+Macedonia,Kriva Palanka,510.57837213917685
+Macedonia,Rankovce,270.16594653499556
+Macedonia,Staro Nagoričane,491.05619320851946
+Macedonia,Kumanovo,510.78550932706685
+Bulgaria,Vidin,3245.3291071803083
+Republic of Serbia,Borski,3759.1070275083493
+Republic of Serbia,Zajecarski,3523.3621499222704
+Republic of Serbia,Pirotski,2670.2089096576206
+Bulgaria,Pernik,2402.1883045626278
+Bulgaria,Sofia,7107.041594439172
+Bulgaria,Montana,3840.2749932082565
+Republic of Serbia,Jablanicki,2766.268542083161
+Bulgaria,Kyustendil,3174.811160622181
+Macedonia,Delčevo,465.56870253756733
+Macedonia,Makedonska Kamenica,211.0441021428604
+Bulgaria,Blagoevgrad,6704.806194829598
+Macedonia,Berovo,578.9120720312053
+Macedonia,Pehčevo,213.13442877452243
+Croatia,Dubrovacko-Neretvanska,1444.9090148799314
+Montenegro,Herceg Novi,238.15982295180936
+Bosnia and Herzegovina,Herzegovina-Neretva,4770.927388302932
+Bosnia and Herzegovina,Trebinje,3197.7963395126485
+Uganda,Ntungamo,1927.1932529672572
+Uganda,Isingiro,2752.713359361335
+Rwanda,Northern,3239.5771399607324
+Uganda,Kabale,1651.4265364427508
+Uganda,Kisoro,838.9093423132033
+US Naval Base Guantanamo Bay,Guantanamo Bay USNB,65.35489291565173
+Cuba,Guantánamo,6151.648103140469
+India,Uttarakhand,52639.25387404692
+Kosovo,Leposavić,574.1381302403217
+Republic of Serbia,Raški,3759.1448438713787
+Republic of Serbia,Pomoravski,2643.456781001133
+Republic of Serbia,Toplicki,2299.65669545183
+Kosovo,Podujevo,573.7784571929275
+Kosovo,Zubin Potok,364.3336188020597
+Kosovo,Zvečan,134.2674979723184
+Kosovo,Istok,474.4690478348175
+Kosovo,Priština,560.009672400017
+Kosovo,Kosovska Kamenica,550.1925914128208
+Montenegro,Rožaje,393.82300995252825
+Kosovo,Peć,608.4954665924189
+Montenegro,Berane,735.5607556345523
+Montenegro,Plav,507.848284321129
+Montenegro,Pljevlja,1325.083183025347
+Republic of Serbia,Zlatiborski,6132.632214153877
+Montenegro,Bijelo Polje,778.9259654368424
+Honduras,Ocotepeque,1679.90604092724
+El Salvador,Chalatenango,1857.4587154204323
+Honduras,Lempira,4295.116772922945
+El Salvador,Cabañas,1079.4367457981314
+Honduras,Intibucá,3138.4837535644265
+El Salvador,Morazán,1303.5112122073094
+Honduras,La Paz,2602.1552151092965
+El Salvador,San Miguel,2097.49499840715
+El Salvador,La Unión,1890.9207769698914
+Honduras,Valle,1596.4432162438
+Nicaragua,Atlántico Norte,32411.78916208257
+Honduras,Olancho,23893.565447058816
+Honduras,Gracias a Dios,16043.22560477065
+Nicaragua,Jinotega,9454.053609791748
+Honduras,El Paraíso,7625.981556621846
+Nicaragua,Nueva Segovia,3321.556504943038
+Nicaragua,Chinandega,4799.352534971377
+Honduras,Choluteca,4481.5193803860375
+Nicaragua,Madriz,1603.364355153834
+Ecuador,Esmeraldas,15867.211244757136
+Colombia,Nariño,30932.891033276137
+Ecuador,Carchi,3659.501926225849
+Ecuador,Sucumbios,18089.098544015123
+Colombia,Putumayo,25391.341544233004
+Suriname,Nickerie,5166.669515524619
+Suriname,Marowijne,4597.8103209213305
+Bolivia,Tarija,36650.990119090835
+Paraguay,Boquerón,88343.76792344618
+Argentina,Formosa,75916.84915997674
+Paraguay,Presidente Hayes,73738.25994017016
+Paraguay,Central,2610.2597448389947
+Paraguay,Asunción,164.34126710144986
+Paraguay,Alto Paraná,14016.742683657629
+Argentina,Misiones,29432.492909488406
+Paraguay,Itapúa,15472.31610132317
+Paraguay,Ñeembucú,11784.21236068759
+Argentina,Chaco,99291.93615584563
+Argentina,Corrientes,89089.44536858964
+Paraguay,Misiones,8695.299308011166
+Bolivia,Santa Cruz,362070.8197312714
+Brazil,Mato Grosso do Sul,356041.50987319974
+Paraguay,Alto Paraguay,79419.56993114058
+Paraguay,Concepción,18633.253563582504
+Paraguay,Amambay,12220.229567191665
+Paraguay,Canindeyú,14892.057571339634
+Brazil,Paraná,198665.9538889359
+Brazil,Santa Catarina,95097.10617441506
+Netherlands,Zeeland,1897.3622950976749
+Belgium,East Flanders,2979.198475989204
+Netherlands,Noord-Brabant,5201.144048158312
+Belgium,Antwerp,2768.9403659432733
+Belgium,Limburg,2364.551248421832
+Germany,Baden-Württemberg,36123.3468288782
+Switzerland,Schaffhausen,329.2791488623354
+Switzerland,Thurgau,943.3059158545744
+Switzerland,Zürich,1738.612283381244
+Switzerland,Aargau,1424.7802866099937
+Switzerland,Basel-Stadt,39.940854204539924
+Switzerland,Basel-Landschaft,549.339864682087
+France,Bas-Rhin,4637.121311708736
+France,Haute-Rhin,3410.406398211675
+Switzerland,Sankt Gallen,2032.5546662290274
+Liechtenstein,Vaduz,14.223494437760651
+Liechtenstein,Gamprin,7.083136046413839
+Switzerland,Solothurn,773.0369820757592
+Switzerland,Jura,848.0784268632925
+France,Territoire de Belfort,658.5295574824034
+France,Doubs,5207.130193257068
+Switzerland,Genève,278.1878692595321
+France,Ain,5666.633006683989
+Switzerland,Vaud,3312.1533288438013
+France,Jura,4947.969199341515
+Switzerland,Neuchâtel,845.9690641015865
+Spain,Badajoz,21990.12731188161
+Portugal,Évora,7230.097545271891
+Portugal,Portalegre,5969.262119037033
+Slovenia,Rogašovci,46.829249505834134
+Austria,Steiermark,16439.731279067233
+Slovenia,Cankova,85.14615127460456
+Slovenia,Gornja Radgona,79.73884199630183
+Slovenia,Apace,54.62404559063065
+Slovenia,Šentilj,73.90657358843829
+Slovenia,Kungota,50.18016515533811
+Slovenia,Maribor,155.05557978777136
+Slovenia,Selnica ob Dravi,61.18169877116375
+Slovenia,Radlje ob Dravi,80.59818995907656
+Slovenia,Muta,27.707801243421404
+Slovenia,Dravograd,95.67600062987762
+Slovenia,Podvelka,93.5160853563616
+Slovenia,Ravne na Koroškem,61.270247560727775
+Slovenia,Prevalje,64.28522135096794
+Slovenia,Mežica,32.040026828881324
+Slovenia,Črna na Koroškem,158.33418426750498
+Slovenia,Tržič,143.6695508222453
+Slovenia,Žirovnica,42.244337333953844
+Slovenia,Jesenice,60.34326527640009
+Slovenia,Solcava,111.77421551496083
+Slovenia,Jezersko,55.14214078117538
+Bosnia and Herzegovina,Foča,2784.1323561623426
+Montenegro,Žabljak,462.08908253016875
+Montenegro,Plužine,879.2117712059065
+Montenegro,Nikšic,2061.567544372551
+Montenegro,Kotor,292.47147020564125
+Croatia,Sisacko-Moslavacka,5064.10655065446
+Bosnia and Herzegovina,Banja Luka,8888.070752545464
+Croatia,Brodsko-Posavska,1842.585032770864
+Bosnia and Herzegovina,Una-Sana,4831.6159319249355
+Croatia,Karlovacka,3294.185137329072
+Croatia,Zadarska,6068.288123682286
+Bosnia and Herzegovina,Doboj,2329.531744250418
+Bosnia and Herzegovina,Posavina,595.0669971164912
+Croatia,Vukovarsko-Srijemska,2348.3461661518127
+Bosnia and Herzegovina,Brčko Distrikt,153.52766129980458
+Bosnia and Herzegovina,Bijeljina,1284.30610365721
+Bosnia and Herzegovina,West Bosnia,5261.7186766369105
+Croatia,Splitsko-Dalmatinska,4200.905087340948
+Bosnia and Herzegovina,West Herzegovina,1509.192392419765
+Republic of Serbia,Sremski,3426.9458600109765
+Republic of Serbia,Macvanski,3220.646396520486
+Bosnia and Herzegovina,Vlasenica,2205.696687027983
+Republic of Serbia,Južno-Backi,4266.288334335339
+Slovakia,Bratislavský,2095.280869541223
+Slovakia,Trnavský,4098.829597444576
+Slovakia,Trenciansky,4515.003410320455
+Czech Republic,Zlínský,3932.2342644467435
+Hungary,Borsod-Abaúj-Zemplén,6743.474537038442
+Slovakia,Banskobystrický,9430.071864754445
+Hungary,Nógrád,2367.677385915132
+Hungary,Salgótarján,110.81623210264826
+Slovakia,Nitriansky,6166.809816091939
+Hungary,Komárom-Esztergom,2281.3610248334667
+Hungary,Pest,6292.106649261209
+Poland,Lubusz,13962.053369124815
+Germany,Brandenburg,30037.641829671997
+Poland,West Pomeranian,23652.064604063373
+Germany,Mecklenburg-Vorpommern,23207.60556033978
+Romania,Mehedinti,4932.389841540199
+Romania,Dolj,7045.311597192325
+Bulgaria,Silistra,3059.6645241426254
+Romania,Calarasi,4767.020263533079
+Bulgaria,Ruse,2837.1273497371767
+Romania,Teleorman,5884.777936271012
+Romania,Giurgiu,3345.519517936654
+Romania,Constanta,7247.508456954259
+Bulgaria,Dobrich,4658.783041070396
+Bulgaria,Vratsa,4410.136480170581
+Romania,Olt,5225.591235051249
+Bulgaria,Pleven,4434.737486742995
+Bulgaria,Veliko Tarnovo,4739.009897850571
+Republic of Serbia,Srednje-Banatski,3117.7824348175936
+Republic of Serbia,Južno-Banatski,4063.0278144336744
+Romania,Caras-Severin,8399.38285950328
+Republic of Serbia,Branicevski,4195.741998909749
+Greece,Anatoliki Makedonia kai Thraki,14078.335456853083
+Bulgaria,Kardzhali,4073.906702756615
+Bulgaria,Smolyan,3654.9125432062265
+Albania,Shkodër,3593.7675971000644
+Montenegro,Andrijevica,334.25815173210066
+Montenegro,Podgorica,1437.2914913557968
+Montenegro,Bar,574.6711077903244
+Montenegro,Ulcinj,296.5173867181124
+Romania,Botosani,5447.5949269099365
+Moldova,Briceni,750.4942649062124
+Moldova,Edineţ,940.8462434929567
+Moldova,Rîşcani,1061.1665907121544
+Moldova,Glodeni,795.6673156709892
+Moldova,Făleşti,1139.1027367677104
+Romania,Iasi,5546.152008001164
+Moldova,Ungheni,1094.4169018034763
+Moldova,Nisporeni,834.7333547494748
+Moldova,Hîncesti,1261.1258388268786
+Romania,Vaslui,5150.98917584511
+Moldova,Leova,746.6893808273023
+Moldova,Cantemir,874.8363633922302
+Moldova,Cahul,1437.4116046969627
+Romania,Galati,4238.353352432151
+Ukraine,Chernivtsi,8153.252973680168
+Romania,Suceava,8835.642450774607
+Romania,Maramures,6440.396971562012
+Ukraine,Ivano-Frankivs'k,13905.37278896991
+Ukraine,Odessa,33171.55777796769
+Romania,Tulcea,7679.322768554297
+Moldova,Ocniţa,648.5008242189904
+Ukraine,Vinnytsya,26666.57321903685
+Moldova,Donduseni,856.8569928729871
+Moldova,Soroca,819.5097807208639
+Moldova,Camenca,667.2714963858292
+Moldova,Rezina,734.2633757774892
+Moldova,Stîngă Nistrului,614.9187030025768
+Moldova,Grigoriopol,681.5870779860902
+Moldova,Bender,921.2978022619409
+Moldova,Ștefan Vodă,1115.4959122885575
+Moldova,Causeni,1237.7608536867224
+Moldova,Cimişlia,1213.9786573686365
+Moldova,Basarabeasca,458.18966306555154
+Moldova,Taraclia,792.2995157854018
+Moldova,Comrat,1717.1575449150516
+Poland,Lublin,24679.79071283985
+Ukraine,L'viv,21876.665992703976
+Latvia,Dagdas,889.8882072945697
+Latvia,Kraslavas,1037.8686808118066
+Russia,Kaliningrad,13449.364544750035
+Lithuania,Taurages,3831.1716844150055
+Russia,Smolensk,50319.327175071885
+Belarus,Mogilev,28730.925775478503
+Russia,Bryansk,35232.94105606504
+Ukraine,Sumy,23421.54501934889
+Russia,Kursk,30127.05933538097
+Russia,Belgorod,27728.857272371937
+Ukraine,Kharkiv,31389.304409645363
+Ukraine,Luhans'k,26310.214323624707
+Russia,Voronezh,52276.65056887587
+Russia,Rostov,101463.66195454
+Ukraine,Donets'k,26598.993740139853
+Iran,East Azarbaijan,46442.570354786025
+Turkey,Kars,10510.785328966123
+Armenia,Aragatsotn,2720.521089264199
+Armenia,Armavir,1247.0241135871267
+Iran,Ardebil,20182.36964488148
+Azerbaijan,İmişli,1986.164991956861
+Azerbaijan,Biləsuvar,1394.1146727050464
+Azerbaijan,Cəlilabad,1625.507730407966
+Azerbaijan,Yardımlı,856.1604939099141
+Azerbaijan,Lerik,1158.8071770036481
+Azerbaijan,Cəbrayıl,850.4446881733325
+Azerbaijan,Füzuli,1248.481270335998
+Azerbaijan,Beyləqan,1053.2009933687273
+Azerbaijan,Astara,481.8247609513721
+Iran,Gilan,14414.163307865727
+Russia,Buryat,352968.4452227354
+Mongolia,Hövsgöl,100388.78425374837
+Russia,Tuva,169381.78489274916
+Mongolia,Bulgan,48351.138038659716
+Mongolia,Uvs,69167.38941954903
+Mongolia,Selenge,41839.4112719403
+Russia,Chita,432406.6568613933
+Mongolia,Dzavhan,81974.81148016322
+Mongolia,Hentiy,81003.57697088328
+China,Heilongjiang,452258.06040796096
+Russia,Amur,360962.1731760835
+Russia,Yevrey,35907.619046401334
+Russia,Khabarovsk,787075.5161526195
+Russia,Primor'ye,165297.03696534323
+China,Jilin,191022.49796832728
+North Korea,Hamgyŏng-bukto,17341.46430621523
+North Korea,Rasŏn,740.9468813602326
+North Korea,Ryanggang,13888.273886425548
+North Korea,Chagang-do,15822.070696755945
+China,Liaoning,146514.77232813544
+North Korea,P'yŏngan-bukto,12237.555328214836
+Uzbekistan,Sirdaryo,4835.899250785645
+Uzbekistan,Jizzakh,20873.241164511295
+Uzbekistan,Samarkand,16511.806290297478
+Uzbekistan,Kashkadarya,29156.36508370304
+Uzbekistan,Surkhandarya,19416.215128856416
+Tajikistan,Khatlon,24147.726036879212
+Afghanistan,Takhar,12214.438875856718
+Afghanistan,Kunduz,8004.850621178481
+Afghanistan,Balkh,16022.522387087034
+Turkmenistan,Chardzhou,93283.39547256567
+Afghanistan,Jawzjan,11268.349312108294
+Afghanistan,Faryab,20729.504378700763
+Turkmenistan,Mary,85263.99004864962
+Afghanistan,Badghis,20596.224141084003
+Afghanistan,Hirat,55431.241659672494
+Turkmenistan,Ahal,100509.73520933348
+Syria,Hasaka (Al Haksa),22364.962332276136
+Turkey,Mardin,10095.29678043515
+Syria,Ar Raqqah,18285.203691923074
+Turkey,Sanliurfa,19934.41680951068
+Syria,Aleppo,18921.056301393462
+Turkey,Kilis,1352.241524914764
+Turkey,Gaziantep,7321.19435921079
+Turkey,Hatay,5580.2577329743835
+Syria,Idlib,5636.566041855021
+Syria,Lattakia,2406.6417179886716
+Iraq,As-Sulaymaniyah,17218.393956009575
+Iran,Kordestan,29631.149227568534
+Iran,Kermanshah,23448.33348767412
+Iraq,Diyala,19801.55946170068
+Iran,Ilam,18802.388607371708
+Iraq,Wasit,17662.046398541606
+Iraq,Maysan,16141.90030535304
+Iran,Khuzestan,63839.15789153557
+Jordan,Irbid,1798.7175914849242
+Jordan,Madaba,1263.1743375030844
+Jordan,Karak,3475.3086491462604
+Jordan,Tafilah,2180.966692877091
+Jordan,Aqaba,6492.054082090026
+Jordan,Balqa,1140.3725110373616
+Nepal,Karnali,21185.538387073975
+Nepal,Mahakali,7207.208625744005
+Nepal,Seti,12726.505522464611
+Nepal,Dhawalagiri,7789.7153143637
+Nepal,Gandaki,11963.272627848362
+Nepal,Bagmati,9045.114439333676
+Nepal,Janakpur,9704.769664215883
+Nepal,Sagarmatha,10666.654453863584
+Nepal,Bhojpur,9493.255462389297
+Nepal,Mechi,7844.754973664129
+Myanmar,Kachin,87970.87103486397
+Myanmar,Sagaing,96689.77013343445
+India,Nagaland,16271.567557246432
+India,Manipur,21668.90183466585
+India,Mizoram,21242.487652187687
+Thailand,Chiang Rai,11273.894546519361
+Myanmar,Shan,154583.17322107038
+Thailand,Chiang Mai,22759.57270830297
+Thailand,Mae Hong Son,13593.044005547594
+Myanmar,Kayah,11411.117807193958
+Myanmar,Kayin,29390.646028145944
+Thailand,Tak,16377.292517557722
+Thailand,Kanchanaburi,19956.551494959444
+Myanmar,Mon,10668.408826277695
+Myanmar,Tanintharyi,38459.30144185698
+Thailand,Prachuap Khiri Khan,6928.837700786273
+Thailand,Phetchaburi,6513.379248003973
+Thailand,Ratchaburi,5420.3066444145325
+Thailand,Chumphon,5755.730973452862
+Thailand,Ranong,3444.4753528839583
+Laos,Bokeo,6950.46469165243
+Laos,Xaignabouri,16596.824029384545
+Thailand,Phayao,5994.450947585338
+Thailand,Nan,11721.881519269788
+Thailand,Uttaradit,7610.7065023175355
+Thailand,Phitsanulok,10507.31335411409
+Thailand,Loei,10424.396728872649
+Thailand,Bueng Kan,3987.346869647254
+Laos,Bolikhamxai,15435.245297757645
+Thailand,Nong Khai,3440.2892586859557
+Thailand,Nakhon Phanom,5721.9676100546785
+Laos,Khammouan,15999.148311299448
+Laos,Savannakhét,21113.03113384126
+Thailand,Mukdahan,4091.1973311692454
+Thailand,Amnat Charoen,3932.6806134475287
+Laos,Saravan,10001.540692140075
+Laos,Vientiane [prefecture],3504.8770433721643
+Laos,Vientiane,20138.03977642743
+Laos,Champasak,15115.790163979824
+Vietnam,Điện Biên,11765.797225311137
+Laos,Louangphrabang,19801.64664422175
+Laos,Houaphan,17265.798581160234
+Vietnam,Son La,14618.7435747978
+Vietnam,Thanh Hóa,11002.638052739549
+Vietnam,Nghệ An,17048.64602895013
+Laos,Xiangkhoang,12400.30551614275
+Vietnam,Ha Tinh,6290.36959762231
+Vietnam,Quảng Bình,8314.36817823698
+Vietnam,Quảng Trị,4994.916961183972
+Vietnam,Thừa Thiên - Huế,4695.940538517566
+Laos,Xékong,8039.719581624603
+Vietnam,Quàng Nam,10990.820405201017
+Laos,Attapu,9182.229071411108
+South Africa,KwaZulu-Natal,94007.7925519859
+Lesotho,Mokhotlong,3835.8168404973717
+South Africa,Free State,129714.47154748222
+Lesotho,Butha-Buthe,1717.9655427704208
+Lesotho,Leribe,2703.5615854099597
+South Africa,Eastern Cape,169346.40662583278
+Lesotho,Qacha's Nek,2022.6381818087457
+Lesotho,Thaba-Tseka,5053.082364735469
+Lesotho,Berea,2066.3108086693937
+Lesotho,Maseru,3836.826586706388
+Lesotho,Mafeteng,2685.7411708379163
+Lesotho,Mohale's Hoek,3339.0962731862924
+Lesotho,Quthing,2845.478524562439
+South Africa,Limpopo,125667.62544431932
+Botswana,Kgatleng,7685.619744695204
+South Africa,North West,105088.72461868948
+Botswana,South-East,1616.5792414931357
+Botswana,Southern,26982.09033194975
+Botswana,Kgalagadi,105425.45752108704
+Zimbabwe,Masvingo,55900.086777734934
+Zambia,Lusaka,21747.541885181443
+Zimbabwe,Mashonaland West,57321.94501564727
+Zimbabwe,Mashonaland Central,27708.86534722706
+Zambia,Southern,85011.19701450334
+Central African Republic,Kémo,16398.059834406296
+Central African Republic,Ouaka,49187.04202194927
+Central African Republic,Basse-Kotto,16764.691175739594
+Central African Republic,Mbomou,59915.88948860539
+Central African Republic,Ombella-M'Poko,31712.382569262958
+Central African Republic,Bangui,93.15148013220039
+Central African Republic,Lobaye,18734.988083551238
+United Republic of Tanzania,Kagera,29968.560609134915
+Burundi,Cankuzo,1799.2607668705746
+Burundi,Ruyigi,2189.601905341433
+Burundi,Rutana,1680.536887597515
+Burundi,Makamba,2448.0472701744834
+Burundi,Bubanza,1116.9533057224728
+Burundi,Bujumbura Rural,1372.0211530310278
+Burundi,Bujumbura Mairie,466.1666762794093
+Burundi,Bururi,3366.383342848994
+Democratic Republic of the Congo,Nord-Kivu,59658.556467913295
+Ethiopia,Amhara,156171.70603099273
+Sudan,Gedarif,58670.16193529752
+Ethiopia,Tigray,49212.84231356564
+Ethiopia,Benshangul-Gumaz,50073.09622629243
+Sudan,Blue Nile,44385.57174444077
+Sudan,Sennar,36191.758273861626
+Ethiopia,Gambela Peoples,25484.177107384225
+S. Sudan,Upper Nile,76044.25456984954
+Ethiopia,Oromiya,325607.9868374795
+S. Sudan,Jonglei,120901.81288195138
+Chad,Sila,37379.637684803216
+Chad,Salamat,69970.64724499332
+Central African Republic,Bamingui-Bangoran,58096.3018432783
+Chad,Moyen-Chari,41808.1188771181
+Central African Republic,Ouham,53416.11589366771
+Chad,Mandoul,17265.38184180569
+Chad,Logone Oriental,22921.33431567849
+Central African Republic,Ouham-Pendé,31850.382022706137
+Cameroon,Sud,47451.88972722372
+Gabon,Wouleu-Ntem,37883.34430324022
+Republic of the Congo,Sangha,57566.43384481409
+Gabon,Ogooué-Ivindo,42836.00686705851
+Republic of the Congo,Cuvette-Ouest,25451.171129036728
+Gabon,Haut-Ogooué,33773.737827656834
+Gabon,Ogooué-Lolo,28988.997122179015
+Gabon,Ngounié,37435.11096834677
+Republic of the Congo,Lékoumou,20904.062838624384
+Gabon,Nyanga,20052.110371358172
+Chad,Hadjer-Lamis,30293.455170893223
+Cameroon,Extrême-Nord,34791.36053993229
+Chad,Chari-Baguirmi,46081.870913193685
+Chad,Ville de N'Djamena,119.99219557937154
+Chad,Mayo-Kebbi Est,18072.882433429753
+Chad,Mayo-Kebbi Ouest,13270.464555922928
+Cameroon,Nord,66697.12810520556
+Nigeria,Adamawa,33614.578826212
+Cameroon,Adamaoua,61895.466106710235
+Nigeria,Taraba,60455.64028288361
+Cameroon,Nord-Ouest,17066.772190246993
+Cameroon,Sud-Ouest,24720.37052060299
+Nigeria,Benue,31470.759247089252
+Nigeria,Cross River,21009.36955914115
+Nigeria,Sokoto,31392.299499527715
+Niger,Tahoua,104840.06930594161
+Niger,Dosso,31450.85918095956
+Niger,Diffa,145073.3525989117
+Niger,Maradi,39441.50573343657
+Nigeria,Zamfara,34367.26946476715
+Nigeria,Yobe,45947.75493168318
+Niger,Zinder,146172.75021119806
+Nigeria,Katsina,23938.79315223017
+Nigeria,Jigawa,24022.60180857207
+Niger,Tillabéri,91434.24439888573
+Burkina Faso,Tapoa,14240.571241046544
+Benin,Atakora,21249.836029837617
+Burkina Faso,Kompienga,7048.529750147898
+Togo,Savanes,8653.483426029521
+Ghana,Upper East,8599.115520993773
+Ghana,Northern,69420.28640117311
+Togo,Kara,11588.570285168402
+Togo,Centre,13227.81419589488
+Togo,Plateaux,17212.58740590786
+Ghana,Volta,20002.500435747806
+Togo,Maritime,6180.966545461679
+Ivory Coast,Zanzan,37841.52317582695
+Ghana,Brong Ahafo,39807.17675213717
+Ivory Coast,Comoe,6783.542173782427
+Ghana,Western,25118.66831539731
+Ivory Coast,Sud-Comoé,5601.1438743747485
+Burkina Faso,Léraba,3204.363598129687
+Ivory Coast,Savanes,40107.30280950129
+Burkina Faso,Komoé,15296.547110549822
+Burkina Faso,Poni,8085.8283134561625
+Burkina Faso,Noumbiel,2326.6373944124684
+Burkina Faso,Oudalan,10000.97169946303
+Mali,Gao,173190.72081408522
+Burkina Faso,Soum,12785.43730097419
+Mali,Mopti,82006.75516633062
+Burkina Faso,Loroum,3628.4267659266206
+Burkina Faso,Yatenga,7195.056487932391
+Burkina Faso,Sourou,6189.810935657578
+Burkina Faso,Kossi,7419.480380167971
+Mali,Ségou,61432.994408934755
+Burkina Faso,Banwa,5933.162163901417
+Mali,Sikasso,70918.55358538943
+Burkina Faso,Houet,11436.851653714037
+Burkina Faso,Kénédougou,8426.825030725793
+Liberia,Nimba,11322.014082204698
+Ivory Coast,Cavally,14437.361382802876
+Liberia,Grand Gedeh,11045.688091679589
+Ivory Coast,Bas-Sassandra,26179.947727575924
+Liberia,River Gee,5022.561727119531
+Liberia,Maryland,2366.6329169278247
+Guinea,Macenta,8960.539039244879
+Guinea,Yomou,4070.943223520193
+Liberia,Bong,8838.305422030664
+Guinea,Nzérékoré,3797.29986860646
+Guinea,Gaoual,11054.379915285363
+Guinea Bissau,Gabú,8829.992712456959
+Guinea,Boke,10834.163354206905
+Guinea Bissau,Tombali,3142.5081171761353
+Guinea,Siguiri,17704.635572848394
+Mali,Koulikoro,91470.60772187053
+Guinea,Koubia,3366.5991180744522
+Guinea,Tougué,4477.480708387281
+Guinea,Dinguiraye,12967.331309162815
+Cambodia,Stœng Trêng,11364.210814999418
+Vietnam,Hà Giang,7926.157997838434
+China,Guangxi,237306.7114856131
+Vietnam,Cao Bằng,6206.921614094066
+Vietnam,Lào Cai,7926.5349692270365
+Vietnam,Lai Chau,5886.122818323946
+Vietnam,Lạng Sơn,7625.127460488859
+Vietnam,Quảng Ninh,5316.48584416423
+Brunei,Brunei and Muara,566.3017713557763
+Brunei,Tutong,1081.5987211354295
+Brunei,Belait,2769.8596237040765
+India,Tripura,10745.431479994068
+Bangladesh,Sylhet,11968.857587244824
+India,Meghalaya,23120.975839553834
+Bangladesh,Dhaka,30548.738048903168
+Bangladesh,Rangpur,15392.667910048269
+Bangladesh,Rajshahi,18843.742086216163
+Bangladesh,Khulna,21822.389534202885
+Mozambique,Cabo Delgado,77842.496729961
+United Republic of Tanzania,Mtwara,17752.485886866543
+Mozambique,Niassa,129469.46793946174
+Gibraltar,Gibraltar,3.6923712188715934
+Spain,Cádiz,7428.548720444223
+United States of America,Washington,174112.51271420153
+Canada,British Columbia,945611.3656046328
+United States of America,Idaho,216253.46080103057
+United States of America,Montana,379494.62776258186
+Canada,Alberta,663753.2911718575
+Canada,Saskatchewan,650876.0089575372
+United States of America,North Dakota,182745.36219336838
+Canada,Manitoba,652605.081913499
+United States of America,Minnesota,224777.77504115476
+Canada,Ontario,1077594.7673410254
+United States of America,Michigan,250045.66667776764
+United States of America,Ohio,116044.30539598066
+United States of America,Pennsylvania,119356.87514217503
+United States of America,New York,136933.13360024936
+Canada,Québec,1505508.7446592487
+United States of America,Vermont,24636.67282373966
+United States of America,New Hampshire,24266.468662063853
+United States of America,Maine,84258.08068131615
+Canada,New Brunswick,72782.75524898985
+United States of America,Arizona,295065.6444627596
+Mexico,Sonora,179183.0825653794
+Mexico,Baja California,72907.66162736232
+United States of America,California,409742.7270570178
+United States of America,New Mexico,315076.6359232654
+Mexico,Chihuahua,247981.95453294838
+United States of America,Texas,685340.5559012723
+Mexico,Coahuila,150977.87838875546
+Mexico,Tamaulipas,79582.83904051158
+Mexico,Nuevo León,64983.982098794906
+Belize,Cayo,5249.661042697022
+Guatemala,Petén,36060.073916386704
+Belize,Orange Walk,4713.963603193905
+Belize,Corozal,1973.6571739816948
+Mexico,Quintana Roo,43875.493718721846
+Mexico,Campeche,57141.86936758551
+Mexico,Tabasco,24056.31335141341
+Mexico,Chiapas,73384.09297608271
+Guatemala,San Marcos,3626.4542898122977
+Guatemala,Huehuetenango,7292.815169766468
+Guatemala,Quiché,7053.924067724046
+Guatemala,Alta Verapaz,9913.241349515754
+Costa Rica,Guanacaste,10281.131985699536
+Nicaragua,Rivas,5256.098016199051
+Guatemala,Izabal,8636.475489691065
+Honduras,Cortés,3971.286688148903
+Honduras,Santa Bárbara,5084.581209698763
+Honduras,Copán,3283.2000495722946
+Guatemala,Zacapa,2578.016912945573
+Panama,Bocas del Toro,4678.848612384937
+Costa Rica,Limón,9366.851394896024
+Costa Rica,Puntarenas,11131.382225933803
+Panama,Chiriquí,6693.294335858057
+Panama,Kuna Yala,2544.2578829116123
+Colombia,Chocó,46828.62111317509
+Panama,Emberá,4014.2663886225805
+Panama,Darién,11616.47613732731
+Guyana,Barima-Waini,19799.79992277506
+Venezuela,Delta Amacuro,35665.723934616944
+Venezuela,Bolívar,251203.9705473749
+Brazil,Amazonas,1565684.5373440015
+Colombia,Guainía,71308.1774698657
+Colombia,Vaupés,51750.11184051572
+Colombia,Amazonas,109254.31301928616
+Peru,Loreto,373776.85688604816
+Ecuador,Orellana,21252.478219189845
+Ecuador,Pastaza,29129.953153574064
+Ecuador,Morona Santiago,23444.364627189996
+Peru,Amazonas,40724.50991747102
+Ecuador,Zamora Chinchipe,10264.392351536828
+Peru,Cajamarca,34148.158134107805
+Ecuador,Loja,11467.538703177572
+Peru,Tumbes,4550.111913279864
+Ecuador,El Oro,6206.5329001150785
+Peru,Piura,36218.841312109274
+Venezuela,Amazonas,179872.74495054048
+Bolivia,Chuquisaca,51666.445210766
+Peru,Ucayali,103654.8754898727
+Bolivia,Pando,63705.118010340026
+Brazil,Rondônia,237942.4548143754
+Bolivia,El Beni,210226.47011643424
+Brazil,Mato Grosso,902951.7829706868
+Peru,Puno,71762.42727862773
+Argentina,Catamarca,101392.52064299796
+Chile,Atacama,79310.18435000644
+Argentina,La Rioja,90435.85523574869
+Argentina,San Juan,87851.28044153067
+Chile,Coquimbo,37405.74937654003
+Argentina,Mendoza,150803.95448547992
+Chile,Región Metropolitana de Santiago,16079.735421865813
+Chile,Valparaíso,16822.99815103301
+Chile,Maule,28926.724938697353
+Chile,Libertador General Bernardo O'Higgins,16639.527672816956
+Argentina,Neuquén,94685.52690784639
+Chile,Ñuble,13533.910280160513
+Chile,La Araucanía,33905.191796012376
+Chile,Bío-Bío,24209.648153332302
+Chile,Los Ríos,16260.488786948732
+Argentina,Chubut,225213.46581678969
+Chile,Los Lagos,47390.00742994643
+Argentina,Río Negro,202639.84042154803
+Chile,Aisén del General Carlos Ibáñez del Campo,103823.99415485661
+Argentina,Santa Cruz,242733.5471321286
+Chile,Magallanes y Antártica Chilena,121833.67490602449
+Argentina,Tierra del Fuego,21079.34751829402
+Venezuela,Zulia,44976.46131877427
+Colombia,La Guajira,20500.32596374537
+Colombia,Cesar,22128.580104479264
+Colombia,Norte de Santander,21866.475239700405
+Venezuela,Táchira,10238.96984498683
+Venezuela,Apure,75110.61337769701
+Colombia,Arauca,23790.20120043992
+Colombia,Boyacá,22897.971539491755
+Colombia,Vichada,98613.78241239069
+Poland,Pomeranian,18650.634521590044
+Indonesia,Papua,312595.7283456045
+Papua New Guinea,Sandaun,37163.71117394834
+Papua New Guinea,Western,99813.45374126936
+Turkmenistan,Balkan,118612.80026556292
+Kazakhstan,Mangghystau,164748.243986462
+Kazakhstan,Qyzylorda,223071.03031476832
+Uzbekistan,Karakalpakstan,165299.45453424216
+Kazakhstan,Aqtöbe,301697.5333868936
+Uzbekistan,Navoi,110059.78394818025
+Turkmenistan,Tashauz,73180.47814930911
+Uzbekistan,Khorezm,7097.61221413468
+Uzbekistan,Bukhoro,40173.69110409161
+Iran,North Khorasan,25134.213598263705
+Iran,Golestan,20741.229403804424
+Iran,Razavi Khorasan,136915.97148416503
+Iran,South Khorasan,83074.17077252292
+Afghanistan,Nimroz,42089.80528719102
+Iran,Sistan and Baluchestan,174611.38401065508
+Afghanistan,Farah,49394.0398575336
+Pakistan,K.P.,74954.46372915465
+Pakistan,F.A.T.A.,27423.211078753502
+Afghanistan,Kunar,4657.256061502434
+Afghanistan,Nuristan,8879.914847662092
+Afghanistan,Nangarhar,7338.301521845
+Afghanistan,Khost,4033.5659567685393
+Afghanistan,Paktya,5409.327264249996
+Pakistan,Baluchistan,347995.7587954909
+Afghanistan,Paktika,18819.883046105195
+Afghanistan,Zabul,17129.451741372657
+Afghanistan,Kandahar,53484.30473866313
+Afghanistan,Hilmand,57299.60944584543
+Kazakhstan,North Kazakhstan,98587.91606761566
+Russia,Tyumen',159798.72615914026
+Russia,Kurgan,72163.9176082089
+Russia,Omsk,141496.2838234154
+Kazakhstan,Qostanay,200803.4396116776
+Kazakhstan,Pavlodar,124097.07461909905
+Russia,Novosibirsk,177922.7943487889
+Russia,Chelyabinsk,88572.57269791339
+Russia,Altay,171593.6131178124
+Russia,Orenburg,125108.32106734999
+Kazakhstan,West Kazakhstan,153898.17895587662
+Russia,Saratov,102087.06786334049
+Russia,Astrakhan',46089.67155702908
+Russia,Volgograd,113147.7333893649
+Kazakhstan,Atyrau,112422.5248276729
+Jordan,Mafraq,26723.105402212226
+Syria,As Suwayda',6630.0268270911365
+Syria,Dar`a,3955.340573120871
+Egypt,Shamal Sina',27263.34636460518
+Saudi Arabia,Al Hudud ash Shamaliyah,124375.52025219711
+Iraq,Al-Anbar,138194.5172805954
+Iraq,An-Najaf,29238.539885648446
+Saudi Arabia,Al Jawf,117530.64670156028
+Jordan,Ma`an,32890.985082537496
+Jordan,Amman,7863.5643518742945
+Jordan,Zarqa,4210.910774473142
+Kuwait,Al Ahmadi,4812.86277812297
+Iraq,Ninawa,37866.9402694621
+Syria,Dayr Az Zawr,26722.578575176696
+Yemen,Hadramawt,167837.8553737926
+Oman,Dhofar,128289.89576593462
+Yemen,Al Mahrah,63792.8319175509
+Oman,Al Wusta,65007.92069708574
+Saudi Arabia,Najran,89529.54792680185
+Yemen,Sa`dah,13444.372769529231
+Saudi Arabia,`Asir,77379.3993709851
+Yemen,Hajjah,8902.84305067791
+Saudi Arabia,Jizan,14965.137254572832
+Yemen,Al Jawf,38761.62209330748
+Libya,Al Kufrah,422905.6915471328
+Chad,Ennedi,191079.7659355937
+Chad,Borkou,248512.40600349093
+Libya,Murzuq,283344.89439205796
+Chad,Tibesti,119840.11145982295
+Niger,Agadez,622215.5509033068
+Algeria,Tamanghasset,609370.6450969549
+Mauritania,Tiris Zemmour,257981.50711810985
+Algeria,Tindouf,152328.8633055405
+Chad,Kanem,67989.05939902113
+Sudan,Northern,362808.91205788153
+Egypt,Aswan,15554.864272866795
+Egypt,Al Bahr al Ahmar,191409.3637703195
+Sudan,River Nile,126471.70840002528
+Kenya,Eastern,157333.23163019758
+Kenya,North-Eastern,126581.06037498303
+Algeria,Béchar,165035.31115163915
+Morocco,Meknès - Tafilalet,58937.951235538916
+Morocco,Souss - Massa - Draâ,71933.93331035759
+Mauritania,Dakhlet Nouadhibou,17061.660950654503
+Mauritania,Adrar,222379.61659743488
+Tunisia,Jendouba,3275.6516689198734
+Algeria,El Tarf,2733.230316914863
+Tunisia,Kebili,22530.782987951123
+Algeria,El Oued,46301.29397606639
+Tunisia,Tozeur,6731.8036042319645
+Algeria,Tébessa,13465.638314745258
+Tunisia,Gafsa,7269.297666542508
+Tunisia,Kassérine,8403.750471864658
+Tunisia,Le Kef,5254.696033103781
+Algeria,Souk Ahras,4032.3476417753363
+Algeria,Ouargla,211120.86561221175
+Mali,Kidal,146451.83790204852
+Sudan,North Darfur,291611.9331924667
+Sudan,Western Darfur,46341.020544273495
+Chad,Ouaddaï,31018.77190431301
+Chad,Wadi Fira,54868.53178184843
+Libya,Al Butnan,79147.31789321592
+Egypt,Matruh,158819.17991025376
+Libya,Ajdabiya,197293.1209577331
+Egypt,Al Wadi at Jadid,453139.1089757015
+Guinea Bissau,Bafatá,5962.784571624892
+Guinea Bissau,Oio,5365.730363487762
+Senegal,Sédhiou,6969.70813321699
+Guinea Bissau,Cacheu,4603.445230190153
+Senegal,Ziguinchor,6988.34304807749
+Somalia,Jubbada Hoose,48659.631440785815
+Kenya,Coast,82268.28912688718
+United Republic of Tanzania,Mara,28552.402179432556
+Kenya,Nyanza,16577.55001347371
+United Republic of Tanzania,Arusha,38611.946188439426
+United Republic of Tanzania,Kilimanjaro,13065.34632859363
+United Republic of Tanzania,Tanga,27975.83008899185
+Uganda,Rakai,3916.6213020197188
+Uganda,Kalangala,8857.401714906819
+Uganda,Buvuma,7659.331048918644
+Uganda,Mayuge,3811.774631845838
+Uganda,Namayingo,4587.5834160309505
+Equatorial Guinea,Litoral,7192.964893001669
+Equatorial Guinea,Kié-Ntem,3312.7498562824253
+Equatorial Guinea,Centro Sur,8332.519354359105
+Equatorial Guinea,Wele-Nzás,5833.671390864936
+Gabon,Estuaire,19691.35701728395
+Mauritania,Brakna,33132.506970251496
+Senegal,Saint-Louis,19000.46648572429
+Mauritania,Trarza,69075.95220505823
+Mauritania,Gorgol,13680.062963807026
+Senegal,Matam,30199.52822934056
+Mauritania,Guidimaka,10473.260011101327
+Mauritania,Hodh ech Chargui,185467.15264138958
+Mauritania,Hodh el Gharbi,50156.59405989577
+Mauritania,Assaba,35895.64240575903
+Zambia,Western,128754.08602522299
+Angola,Cuando Cubango,197795.31104389657
+Angola,Moxico,199093.6231962728
+Zambia,North-Western,125398.2006084823
+Angola,Namibe,58005.15854449655
+Namibia,Kunene,116008.12286234173
+Angola,Cunene,77029.98754308117
+Namibia,Omusati,26620.126779332622
+Namibia,Ohangwena,10940.711776765398
+Namibia,Kavango,43214.78672001314
+Namibia,Caprivi,20017.758815812216
+Mozambique,Tete,100679.33408497974
+Zimbabwe,Mashonaland East,32623.900605476207
+Mozambique,Manica,63742.91293321604
+Zimbabwe,Manicaland,34772.02649765349
+Mozambique,Gaza,76303.95116694429
+Angola,Zaire,36334.598054675065
+Angola,Uíge,62069.60782185814
+Democratic Republic of the Congo,Kasaï-Occidental,153084.33744430923
+Angola,Lunda Norte,105282.15673023024
+Angola,Malanje,85140.11709774309
+Angola,Lunda Sul,77678.95567176172
+Namibia,Hardap,110226.17846269412
+Namibia,Otjozondjupa,104336.708699983
+Namibia,Omaheke,83463.51781707503
+Botswana,Ghanzi,114834.04757429643
+Gambia,Central River,3035.3592298244953
+Senegal,Kaffrine,11024.759308357341
+Gambia,North Bank,2144.0785667587634
+Senegal,Kaolack,4859.364763550707
+Gambia,Upper River,1976.8865478503744
+Gambia,Lower River,1472.786797119166
+Senegal,Fatick,7067.340964741139
+Gambia,West Coast,1663.1599712435686
+Algeria,Illizi,196083.74698752546
+Libya,Ash Shati',96389.44379959765
+Libya,Ghat,51336.088982507266
+Burkina Faso,Séno,6743.3645068027145
+Burkina Faso,Yagha,6380.584664768104
+Burkina Faso,Komondjari,4914.163743077325
+Central African Republic,Sangha-Mbaéré,18015.82996817731
+Cameroon,Est,108808.19402198769
+Central African Republic,Nana-Mambéré,27282.90887310089
+Central African Republic,Mambéré-Kadéï,30104.94997341489
+Uganda,Kaabong,7148.4609337561915
+Uganda,Kitgum,4255.819878602454
+Uganda,Lamwo,5731.959939818733
+Uganda,Amuru,3745.867645702113
+Uganda,Adjumani,3070.570603312491
+Uganda,Moyo,1674.7646782354138
+Uganda,Yumbe,2705.147042056947
+Uganda,Koboko,638.140286035957
+South Africa,Mpumalanga,75532.14664900847
+Swaziland,Hhohho,3575.1057969580247
+Swaziland,Manzini,4229.265319980063
+Swaziland,Shiselweni,3838.698142117247
+Zambia,Luapula,49465.910493621064
+Zambia,Copperbelt,31148.727092707675
+Zambia,Central,95381.70728941594
+Burkina Faso,Koulpélogo,4963.771391025867
+Burkina Faso,Boulgou,6671.703920786988
+Benin,Donga,11005.037298139176
+Benin,Zou,5087.346343304405
+Benin,Kouffo,2740.522201830838
+Benin,Mono,1726.890606621619
+Burkina Faso,Nahouri,3608.6155921439477
+Burkina Faso,Sissili,6937.241117967582
+Ghana,Upper West,18518.078759803662
+Burkina Faso,Ioba,2690.4163068425573
+Malawi,Nkhotakota,7927.19299657949
+Malawi,Salima,4163.259725097666
+Malawi,Mangochi,8623.914243737629
+Malawi,Machinga,3922.4180357264727
+Malawi,Dedza,4105.829234489299
+Malawi,Lilongwe,6327.294547178812
+Malawi,Nsanje,1995.5753607553186
+Malawi,Chikwawa,5132.186401995552
+Malawi,Mwanza,888.4625891198017
+Malawi,Neno,1716.0649704893017
+Malawi,Ntcheu,3712.8007816371965
+Malawi,Zomba,3017.8805401473164
+Mozambique,Zambezia,102775.08769176903
+Malawi,Phalombe,1442.5047929980542
+Malawi,Mulanje,1799.8938823530066
+Malawi,Thyolo,1614.094655177075
+Uganda,Moroto,2305.602248255112
+Kenya,Western,8329.218223222777
+Uganda,Kapchorwa,511.156057458288
+Uganda,Bukwa,426.4679226835693
+Uganda,Amudat,1530.5856205307007
+Uganda,Busia,728.0572123965118
+Uganda,Tororo,1185.1088616170177
+Uganda,Manafwa,589.7048203563577
+Uganda,Bududa,203.17805141289557
+Uganda,Maracha,553.3567172095445
+Uganda,Arua,4233.228271574685
+Uganda,Zombo,1084.0826938526236
+Uganda,Nebbi,2204.905356507924
+Uganda,Buliisa,2002.4563349909788
+Uganda,Hoima,5779.615870545949
+Uganda,Ntoroko,1410.483486443836
+Uganda,Bundibugyo,1153.7811412221401
+Uganda,Kabarole,2278.400395410316
+Uganda,Kasese,2849.9652844499333
+Uganda,Rubirizi,1642.7059183015754
+Uganda,Rukungiri,1822.9993120346444
+Uganda,Kanungu,1394.2590276461472
+Eritrea,Debub,32948.54632607229
+Sudan,Red Sea,200286.0869592223
+Eritrea,Semenawi Keyih Bahri,22374.06973907215
+Eritrea,Gash Barka,33686.6257673006
+Sudan,Kassala,50672.04634775274
+Eritrea,Maekel,9557.614402890575
+Estonia,Ida-Viru,3907.284492701355
+Estonia,Põlva,2255.034030125781
+Estonia,Tartu,3710.625405862982
+Estonia,Jõgeva,2964.2838537849016
+Pakistan,Punjab,203843.51902291653
+India,Punjab,50378.090390027486
+India,Rajasthan,343082.5213265679
+Pakistan,Sind,140649.14591152524
+India,Gujarat,184427.78917504632
+United States of America,Alaska,1505331.9656233636
+Canada,Yukon,484475.87161256117
+Sudan,White Nile,38561.502826897464
+Sudan,South Kordufan,138894.4077560466
+S. Sudan,Unity,35573.741221997865
+Hong Kong S.A.R.,North,131.6945824127655
+China,Guangdong,175489.85136012753
+Vatican,Vatican,0.012203831331480295
+S. Sudan,Northern Bahr el Ghazal,37908.24936016145
+Sudan,Eastern Darfur,57017.67788554571
+Algeria,Naâma,30768.95548007959
+Algeria,Tlemcen,9555.87770834386
+India,Himachal Pradesh,55397.5505506202
+Northern Cyprus,Northern Cyprus,3319.511179424283
+Cyprus,Famagusta,194.7541306012152
+Cyprus,Nicosia,1967.9461103935782
+Siachen Glacier,Kashmir,2085.854558320033
+Baykonur Cosmodrome,Baykonur lease in Qyzylorda,6501.491997963558
+Syria,Quneitra,307.2242315092537
+Akrotiri Sovereign Base Area,Akrotiri,98.67641592567298
+Cyprus,Limassol,1272.2958527058345
+Belize,Toledo,4350.230078117558
+Bhutan,Thimphu,1894.8657476762096
+Bhutan,Paro,1258.3199927813248
+Bhutan,Gasa,4413.883433678665
+India,Jammu and Kashmir,42553.897165246344
+Russia,Crimea,26346.39152775382
+Ukraine,Kherson,26176.82147997715
+India,Bihar,94689.61586106596
+Nepal,Narayani,8930.086635210311
+Nepal,Lumbini,9054.061302932425
+India,Uttar Pradesh,240261.8186575647
+Nepal,Rapti,10639.6797669012
+Nepal,Bheri,10854.873382305033
+Uruguay,Salto,14309.195825550996
+Uruguay,Rivera,9371.140918633617
+Uruguay,Rocha,10830.505233027823
+Uruguay,Treinta y Tres,9590.87958391607
+Uruguay,Cerro Largo,13810.384499002143
+Costa Rica,Heredia,2695.1393249358825
+Slovenia,Črenšovci,29.760162084411977
+Slovenia,Ljutomer,107.89468055958982
+Slovenia,Razkrižje,2.9752607711048573
+Slovenia,Ormož,202.24984257772613
+Croatia,Varaždinska,1190.082856055555
+Slovenia,Zavrc,12.49447406082797
+Slovenia,Gorišnica,72.96092084036296
+Slovenia,Videm,90.20317646877194
+Slovenia,Podlehnik,50.585499896484194
+Slovenia,Žetale,43.83468445637564
+Croatia,Krapinsko-Zagorska,1274.148535538744
+Slovenia,Rogatec,35.437015018978016
+Slovenia,Rogaška Slatina,66.80570032136636
+Slovenia,Bistrica ob Sotli,34.55869236914457
+Slovenia,Podcetrtek,18.98280579819604
+Slovenia,Brežice,197.8865527728045
+Croatia,Zagrebacka,2679.372088599109
+Slovenia,Krško,344.137181596534
+Slovenia,Šentjernej,104.13257725570614
+Slovenia,Novo Mesto,320.0946156791214
+Slovenia,Metlika,56.10882835466707
+Slovenia,Crnomelj,313.87460702251934
+Croatia,Primorsko-Goranska,3392.5460516873536
+Slovenia,Kocevje,590.6713938031513
+Slovenia,Kostel,114.54290575875444
+Slovenia,Loški Potok,154.16856385256972
+Slovenia,Loška dolina,158.16378786562802
+Slovenia,Ilirska Bistrica,489.78379201104906
+Israel,Jerusalem,635.2531891486327
+Pakistan,Azad Kashmir,11962.404599402
+Spain,Orense,7386.019215901744
+Portugal,Viana do Castelo,2177.533946212036
+Spain,Cáceres,20115.012688584982
+Portugal,Castelo Branco,6400.0510455343065
+Portugal,Guarda,5474.390355352774
+Spain,Salamanca,12578.642070012735
+Portugal,Bragança,6297.376737420868
+Spain,Zamora,10655.088464667058
+Portugal,Vila Real,4200.9948442882405
+Portugal,Braga,2698.676788402568
+Spain,Pontevedra,4416.767724208066
+Spain,Huelva,10133.223458518707
+Portugal,Faro,4965.335321401486
+Portugal,Beja,10252.36863899105
+United Kingdom,Flintshire,453.86833281091884
+United Kingdom,Cheshire West and Chester,940.4667970829393
+United Kingdom,Wrexham,656.1413645634775
+United Kingdom,Shropshire,3188.9765552074296
+United Kingdom,Powys,5091.1963964994575
+United Kingdom,Herefordshire,2132.68578558219
+United Kingdom,Monmouthshire,807.5917763080224
+United Kingdom,Gloucestershire,2644.1651325178746
+United Kingdom,Scottish Borders,4670.257393819935
+United Kingdom,Northumberland,5097.8690674559775
+United Kingdom,Cumbria,6827.180574212909
+United Kingdom,Dumfries and Galloway,6404.538816298323
+Belgium,Brussels,164.53417711987777
+Belgium,Flemish Brabant,2123.6874013197234
+Belgium,Walloon Brabant,1099.717549052596
+Bosnia and Herzegovina,Central Bosnia,3416.8956125398017
+Bosnia and Herzegovina,Zenica-Doboj,3424.635922683477
+Bosnia and Herzegovina,Tuzla,3053.0898585020946
+Bosnia and Herzegovina,Sarajevo-romanija,2169.2984138283186
+Bosnia and Herzegovina,Sarajevo,1408.410470655113
+Bosnia and Herzegovina,Bosnian Podrinje,542.6209983349438
+Republic of Serbia,Grad Beograd,3358.5036389164893
+Republic of Serbia,Podunavski,1393.347875244715
+Georgia,Guria,1925.757998552241
+Iraq,Sala ad-Din,25513.760437389003
+Iraq,At-Ta'mim,10516.962979064205
+Antarctica,Antarctica,12335385.988989947
+New Zealand,Auckland Islands,516.864461868724
+Argentina,Buenos Aires,306094.2758391299
+Brazil,Maranhão,326134.4610149575
+Brazil,Piauí,252011.27127824418
+Brazil,Ceará,150227.55974809712
+Brazil,Rio Grande do Norte,52811.737259802576
+Brazil,Paraíba,56515.81075422226
+Brazil,Pernambuco,97630.22073125231
+Brazil,Alagoas,27618.91459647977
+Brazil,Sergipe,21606.364292545863
+Brazil,Bahia,560049.793064827
+Brazil,Espírito Santo,45805.99342002679
+Brazil,Rio de Janeiro,43978.053313896315
+Brazil,São Paulo,248638.3150727847
+Uruguay,Maldonado,4813.753088715988
+Uruguay,Canelones,4570.797904675037
+Uruguay,Montevideo,539.7719224390431
+Uruguay,San José,4914.187830589289
+Uruguay,Colonia,6191.309972686696
+Uruguay,Soriano,9028.804552171716
+Uruguay,Río Negro,9486.799980859294
+Argentina,Ciudad de Buenos Aires,376.5051768821249
+New Caledonia,Nord,9511.660667709168
+Australia,Western Australia,2528141.3305917946
+Australia,Northern Territory,1348472.0108937665
+Madagascar,Boeny,30279.837549807293
+Madagascar,Sofia,50971.38752337039
+Madagascar,Diana,19335.640915485772
+Madagascar,Sava,23941.123135501817
+Madagascar,Analanjirofo,22172.38750176319
+Madagascar,Atsinanana,22188.147280664023
+Madagascar,Vatovavy-Fitovinany,21362.201893253983
+Madagascar,Atsimo-Atsinanana,16150.13931635307
+Madagascar,Anosy,30573.832725514287
+Madagascar,Androy,15788.800813221933
+Madagascar,Atsimo-Andrefana,69058.32256742785
+Madagascar,Menabe,49696.37092327961
+Madagascar,Melaky,41630.45793685
+Australia,South Australia,983869.1249267968
+Australia,Queensland,1730150.2676246762
+Australia,New South Wales,801923.9026143613
+Australia,Jervis Bay Territory,75.98249328263175
+Australia,Victoria,227944.8800733698
+Angola,Cuanza Sul,55248.464812909486
+Angola,Benguela,39715.48367170649
+Namibia,Erongo,64066.884307557906
+South Africa,Western Cape,129675.58770519505
+Mozambique,Maputo,99.36536280356717
+Mozambique,Inhambane,68082.84665092033
+Mozambique,Sofala,67234.89718012666
+Mozambique,Nampula,78197.72852089931
+United Republic of Tanzania,Lindi,66417.30412617851
+United Republic of Tanzania,Pwani,31634.312533828743
+United Republic of Tanzania,Dar-Es-Salaam,1639.102437203655
+Indonesia,Jawa Timur,47248.61476843758
+Indonesia,Maluku,44947.891255573966
+Indonesia,Nusa Tenggara Barat,19644.700689943482
+Indonesia,Sulawesi Selatan,46805.68571787189
+Indonesia,Jawa Tengah,34058.277811359985
+Indonesia,Jawa Barat,37096.94731875032
+Indonesia,Jakarta Raya,816.028332815191
+Indonesia,Banten,9514.96776470549
+Indonesia,Yogyakarta,3041.0309556003886
+Indonesia,Sulawesi Tenggara,34782.34148849292
+Indonesia,Papua Barat,95324.85673256716
+Ecuador,Guayas,14981.20296057779
+Indonesia,Sulawesi Tengah,60730.32238186303
+Indonesia,Maluku Utara,31363.86245742009
+Ecuador,Galápagos,7713.325479756334
+Papua New Guinea,East Sepik,42435.74159270564
+Papua New Guinea,Madang,29559.247528145926
+Papua New Guinea,Morobe,34344.38907621578
+Papua New Guinea,Northern,23051.098687189675
+Papua New Guinea,Milne Bay,13737.984577023715
+Papua New Guinea,Central,29367.93091636725
+Papua New Guinea,National Capital District,237.7876780112644
+Papua New Guinea,Gulf,34409.25353902181
+Indonesia,Kepulauan Riau,6809.085001585278
+Indonesia,Riau,88265.4737098683
+Indonesia,Gorontalo,11906.958967239381
+Indonesia,Sulawesi Utara,14866.115258435288
+Indonesia,Sulawesi Barat,16636.64988695589
+Colombia,Cauca,30706.236205710622
+Peru,Moquegua,15178.722697541516
+Peru,Arequipa,62904.76990854628
+Peru,Ica,20906.446937971697
+Peru,Lima,32501.46779730741
+Peru,Lima Province,2714.8531598264094
+Peru,Callao,56.75681190492943
+Peru,Áncash,35843.31499675479
+Peru,La Libertad,24447.743026910826
+Peru,Lambayeque,13578.021875020151
+Ecuador,Santa Elena,4174.988311209095
+Ecuador,Manabi,19258.9507060634
+Colombia,Valle del Cauca,20876.520717483818
+Panama,Panama,11686.065978447934
+Panama,Coclé,4868.401168883499
+Philippines,Sulu,1179.8464749077373
+Indonesia,Jambi,50932.569095631174
+Indonesia,Sumatera Selatan,84701.43830359851
+Indonesia,Lampung,32924.8852493544
+Indonesia,Bengkulu,20999.43622248092
+Indonesia,Sumatera Barat,41654.559514521934
+Indonesia,Sumatera Utara,73123.78316750763
+Indonesia,Aceh,55919.15582735754
+Guyana,Demerara-Mahaica,3184.1122306813922
+Indonesia,Kalimantan Tengah,152035.0054393545
+Indonesia,Kalimantan Selatan,38632.51942402509
+Philippines,Davao del Norte,3489.173162664118
+Panama,Veraguas,11104.544602174625
+Philippines,Zamboanga Sibugay,2403.6791947530087
+Philippines,Palawan,11866.574130803432
+Vietnam,Sóc Trăng,2998.331295533021
+Philippines,Surigao del Norte,2568.094386700623
+Philippines,Surigao del Sur,5154.3795410166085
+Philippines,Agusan del Norte,2308.088495312933
+Philippines,Butuan,556.7340159634357
+Philippines,Misamis Oriental,2943.419657223402
+Philippines,Cagayan de Oro,587.1714418668734
+Philippines,Iligan,673.3312847794217
+Philippines,Lanao del Norte,2205.312498876021
+Philippines,Zamboanga del Sur,3993.6950373006075
+Philippines,Misamis Occidental,2034.9390377232721
+Philippines,Zamboanga del Norte,6681.3777610680945
+Philippines,Zamboanga,1268.6195922496233
+Philippines,Lanao del Sur,3878.0181668988453
+Philippines,Maguindanao,4738.191653961464
+Philippines,Cotabato,132.99453538543355
+Philippines,Sultan Kudarat,4481.154420986376
+Philippines,Sarangani,3012.4279974636083
+Philippines,General Santos,591.7968382668582
+Philippines,Davao del Sur,3877.144112850913
+Philippines,Davao,2047.2447691980747
+Philippines,Compostela Valley,4195.444386420125
+Philippines,Davao Oriental,5393.5377396209415
+Sri Lanka,Trikuṇāmalaya,2719.6414981571725
+Sri Lanka,Mulativ,2542.8135596361344
+Sri Lanka,Yāpanaya,988.1974305342402
+Sri Lanka,Kilinŏchchi,1286.5092046050374
+Sri Lanka,Mannārama,1980.342021498201
+Sri Lanka,Puttalama,3234.228723682554
+Sri Lanka,Gampaha,1422.9083760691208
+Sri Lanka,Kŏḷamba,679.6527745557293
+Sri Lanka,Kaḷutara,1669.8234610867023
+Sri Lanka,Gālla,1634.4584008892862
+Sri Lanka,Mātara,1306.8240148802245
+Sri Lanka,Hambantŏṭa,2651.9191771462683
+Sri Lanka,Ampāra,4656.586536069174
+Sri Lanka,Maḍakalapuva,2613.325328910258
+Philippines,Southern Leyte,1733.2053235774556
+Vietnam,Tiền Giang,2202.0827669444257
+Vietnam,Bà Rịa - Vũng Tàu,1783.1765956990344
+Cambodia,Krong Preah Sihanouk,1375.2309472793813
+Vietnam,Hồ Chí Minh city,1908.349227316926
+Philippines,Leyte,5318.7304164250545
+Philippines,Eastern Samar,4124.665306583376
+Philippines,Biliran,463.81895508449264
+Philippines,Samar,5579.651110517651
+Vietnam,Khánh Hòa,4890.910524808945
+Curaçao,Curaçao,463.25021954296363
+Panama,Colón,5099.825659944017
+Colombia,Antioquia,63351.5782273054
+Colombia,Córdoba,25158.772195799338
+Colombia,Sucre,10885.165929688397
+Colombia,Bolívar,26463.599131838615
+Colombia,Atlántico,3342.718995991654
+Colombia,Magdalena,23025.164899230575
+Venezuela,Mérida,11595.926668808577
+Venezuela,Trujillo,8543.63043500997
+Venezuela,Falcón,28102.408499504836
+Venezuela,Yaracuy,6161.726683134907
+Venezuela,Carabobo,5046.261657505718
+Venezuela,Aragua,6796.675558973916
+Venezuela,Vargas,1135.9608653075925
+Venezuela,Miranda,9063.964514061168
+Venezuela,Anzoátegui,46551.66253549031
+Venezuela,Sucre,10856.838851765404
+Venezuela,Monagas,27871.0808381189
+Guyana,Cuyuni-Mazaruni,5565.517906675342
+Guyana,Upper Takutu-Upper Essequibo,16497.315235565566
+Guyana,East Berbice-Corentyne,2116.0188457153477
+Guyana,Essequibo Islands-West Demerara,3829.6928952271387
+Suriname,Coronie,3780.013650122811
+Suriname,Saramacca,3901.439950365074
+Suriname,Wanica,435.39952437900183
+Suriname,Paramaribo,146.4946355981643
+Suriname,Commewijne,2111.125478885961
+Aruba,Aruba,169.76642238017848
+India,Andhra Pradesh,160581.1262068953
+Haiti,Sud,2667.611586068978
+Nigeria,Ondo,14522.39820614036
+Nigeria,Delta,16288.75500505855
+Nigeria,Bayelsa,9884.416010380912
+Nigeria,Rivers,8437.096219344696
+Nigeria,Akwa Ibom,6654.156357669139
+Cameroon,Littoral,20114.97690239385
+Gabon,Ogooué-Maritime,21451.088234605617
+Republic of the Congo,Pointe Noire,66.21074416349357
+Angola,Bengo,33991.59118090527
+Angola,Luanda,2802.4932468682364
+Libya,Surt,46273.81725071285
+Libya,Misratah,49723.48050721692
+Libya,Al Marqab,8028.767375049179
+Libya,Tajura' wa an Nawahi al Arba,2618.3726516498555
+Libya,Az Zawiyah,3385.5199339760643
+Tunisia,Gabès,7183.6392357910345
+Tunisia,Sfax,7070.864746906947
+Tunisia,Mahdia,2911.0694341365324
+Tunisia,Monastir,1005.4184276441639
+Tunisia,Sousse,2667.953469428123
+Tunisia,Nabeul,2917.128755379964
+Tunisia,Ben Arous (Tunis Sud),749.0954550026073
+Tunisia,Tunis,279.3105574291887
+Tunisia,Manubah,1633.3207456016812
+Tunisia,Bizerte,3600.7598711942505
+Tunisia,Béja,3692.807598641641
+Algeria,Annaba,1459.7645284150356
+Algeria,Skikda,4097.031998650489
+Algeria,Jijel,2406.968101048119
+Algeria,Béjaïa,3541.589560194261
+Algeria,Tizi Ouzou,2826.0452165457154
+Algeria,Boumerdès,1231.7841510556877
+Algeria,Alger,194.81917811027816
+Algeria,Tipaza,1973.2579812397094
+Algeria,Chlef,4308.959304451799
+Algeria,Mostaganem,2229.1827151986804
+Algeria,Oran,2511.9182268595505
+Algeria,Aïn Témouchent,1957.0427252236634
+Morocco,Taza - Al Hoceima - Taounate,22203.50889942495
+Morocco,Gharb - Chrarda - Béni Hssen,8937.060802410575
+Morocco,Rabat - Salé - Zemmour - Zaer,9531.130358679446
+Morocco,Chaouia - Ouardigha,16504.764280366235
+Morocco,Grand Casablanca,816.1019808287457
+Morocco,Doukkala - Abda,14071.71086196549
+Morocco,Marrakech - Tensift - Al Haouz,32085.723616245166
+Mauritania,Inchiri,44648.56260015207
+Mauritania,Nouakchott,1524.8081120112568
+Senegal,Louga,25180.483218799007
+Senegal,Thiès,6648.260465136506
+Senegal,Dakar,571.779375223539
+Gambia,Banjul,208.62592590307844
+Guinea Bissau,Biombo,854.2536843625599
+Guinea Bissau,Bissau,127.69556384736514
+Guinea Bissau,Quinara,2560.367824872769
+Guinea Bissau,Bolama,1382.8500112406223
+Guinea,Boffa,5098.964331179178
+Guinea,Dubréka,3644.8886118190503
+Guinea,Conakry,24.800277680760473
+Guinea,Coyah,1427.7700590627455
+Sierra Leone,Western,649.8016938094256
+Liberia,Bomi,2072.210284222508
+Liberia,Montserrado,1777.883873319284
+Liberia,Margibi,2343.788391652815
+Liberia,Grand Bassa,7672.243189211679
+Liberia,River Cess,5275.956720169727
+Liberia,Sinoe,9059.28596481517
+Liberia,Grand Kru,3985.3300662392126
+Ivory Coast,Sud-Bandama,10783.98718755463
+Ivory Coast,Lagunes,13592.735893824503
+Ghana,Central,9861.222606405343
+Ghana,Greater Accra,3209.5249870826606
+Benin,Atlantique,3137.8123766990066
+Benin,Littoral,57.744701427817226
+Mexico,Colima,5878.1833739315725
+Haiti,Grand'Anse,1882.33827171624
+Philippines,Aurora,3305.5115314549325
+Philippines,Quezon,8318.217214446226
+Philippines,Camarines Norte,2050.3719274818604
+Philippines,Camarines Sur,5108.142517456971
+Philippines,Albay,2411.439080064952
+Philippines,Sorsogon,2020.3535439653945
+Philippines,Lucena,109.30285549904656
+Philippines,Batangas,3258.11696989815
+Philippines,Cavite,1305.4016621721373
+Philippines,Las Pinas,35.783913478538466
+Philippines,Paranaque,50.433677318803994
+Philippines,Pasay,17.73949805451092
+Philippines,Manila,49.163912321896554
+Philippines,Navotas,12.057680239536404
+Philippines,Bulacan,2616.849739505424
+Philippines,Pampanga,2011.240123251674
+Philippines,Bataan,1218.3539806642082
+Philippines,Olongapo,190.00753523250063
+Philippines,Zambales,3487.333474681069
+Philippines,Pangasinan,5193.916925068571
+Philippines,Dagupan,96.56769492699075
+Philippines,La Union,1594.3201980544882
+Philippines,Ilocos Sur,2711.4485932980506
+Philippines,Ilocos Norte,3498.5988487959994
+Philippines,Cagayan,8821.00770115739
+Philippines,Isabela,9982.497352402796
+Haiti,Nord-Ouest,2099.6158390965393
+China,Hainan,33840.6435120566
+Mexico,Nayarit,27164.784328770715
+The Bahamas,Inagua,1715.4268365373891
+Turks and Caicos Islands,Providenciales and West Caicos,120.99382493816913
+Turks and Caicos Islands,South Caicos and East Caicos,73.16202523405488
+Turks and Caicos Islands,Middle Caicos,134.23381636909062
+Turks and Caicos Islands,North Caicos,97.78192396149338
+The Bahamas,Mayaguana,287.0875713561125
+The Bahamas,Acklins,507.113184749865
+China,Fujian,120723.71035443271
+Mexico,Baja California Sur,72126.93709000146
+Somalia,Jubbada Dhexe,18853.661406372838
+Somalia,Shabeellaha Hoose,25672.39483028028
+Somalia,Banaadir,203.49858493416002
+Somalia,Shabeellaha Dhexe,18558.536357855686
+Djibouti,Djibouti,179.2844675271855
+Egypt,As Suways,9029.390782411212
+Egypt,Janub Sina',28964.413084692147
+Saudi Arabia,Tabuk,99209.3110634197
+Saudi Arabia,Al Madinah,144289.5060990169
+Saudi Arabia,Makkah,138263.65324848256
+Yemen,Al Hudaydah,14587.76588703709
+Yemen,Ta`izz,10395.57431345388
+Yemen,Lahij,12328.887628839237
+Yemen,`Adan,548.1131120148051
+Yemen,Abyan,17046.87549918752
+Yemen,Shabwah,38220.71420835763
+Oman,Ash Sharqiyah South,17436.67111204333
+Oman,Ash Sharqiyah North,15982.984336609774
+Oman,Muscat,4620.556152602554
+Oman,Al Batnah South,4307.783038826924
+United Arab Emirates,Umm Al Qaywayn,750.5576056387541
+United Arab Emirates,Ajman,150.2605711284453
+Qatar,Al Wakrah,1638.6204479941243
+Qatar,Ad Dawhah,119.55475531059766
+Qatar,Al Daayen,277.7833113971457
+Qatar,Al Khawr,1484.0374425280347
+Qatar,Madinat ach Shamal,1012.4739248440846
+Kuwait,Mubarak Al-Kabeer,70.18405553030381
+Kuwait,Hawalli,59.41430467498839
+Kuwait,Al Asimah,110.95658658912468
+Taiwan,Taoyuan,1280.2609365096082
+Taiwan,Hsinchu,1380.5046410615876
+Taiwan,Hsinchu City,153.9173173368402
+Taiwan,Miaoli,1865.095032317846
+Taiwan,Taichung City,2223.8754211652495
+Taiwan,Changhua,1189.754316816849
+Taiwan,Yunlin,1272.8999544360495
+Taiwan,Chiayi,1976.6589394407401
+Taiwan,Tainan City,2201.501481475614
+Taiwan,Kaohsiung City,3022.033457077325
+Taiwan,Pingtung,2846.102930407123
+Taiwan,Taitung,3388.0203794337303
+Taiwan,Hualien,4501.548400870532
+Taiwan,Yilan,2075.361132775798
+Taiwan,New Taipei City,1937.147864451425
+Taiwan,Keelung City,107.7596758177329
+Mexico,Sinaloa,57716.041097834655
+United States of America,Louisiana,119548.27971994673
+United States of America,Mississippi,123806.35039786238
+United States of America,Alabama,133835.04635463262
+United States of America,Florida,146719.90314420147
+United States of America,Georgia,152164.05985389528
+United States of America,South Carolina,80163.73636432298
+United States of America,North Carolina,127661.48630172783
+United States of America,Virginia,103724.75523981344
+United States of America,District of Columbia,162.2437103324613
+United States of America,Maryland,25462.148044013535
+United States of America,Delaware,5171.647543303071
+United States of America,New Jersey,19667.496641763242
+United States of America,Connecticut,12704.67733197319
+United States of America,Rhode Island,2832.3605846927444
+United States of America,Massachusetts,21161.44831566487
+Panama,Ngöbe Buglé,6133.106701421607
+Nicaragua,Atlántico Sur,25688.564400708347
+Honduras,Colón,8305.123304335764
+Honduras,Atlántida,4519.454350798584
+Belize,Stann Creek,2458.642504589637
+Belize,Belize,3553.2619520852704
+Mexico,Yucatán,38385.04485293104
+Mexico,Veracruz,70966.32055786588
+Mexico,Jalisco,80000.12638208766
+Mexico,Michoacán,58881.081236545695
+Mexico,Guerrero,64694.566016495075
+Mexico,Oaxaca,92157.30735067444
+Guatemala,Retalhuleu,1994.1980110703796
+Guatemala,Suchitepéquez,2307.198563714484
+Guatemala,Escuintla,4799.122843120214
+Guatemala,Santa Rosa,3093.8823079988624
+El Salvador,Sonsonate,1250.8146473417603
+El Salvador,La Libertad,1706.970582414727
+El Salvador,La Paz,1150.8942834612644
+El Salvador,San Vicente,1181.786156611991
+El Salvador,Usulután,2057.9879055879346
+Nicaragua,León,5328.208354889781
+Nicaragua,Managua,4231.87893304854
+Nicaragua,Carazo,1225.3572353089505
+Panama,Los Santos,3724.1745662181643
+Panama,Herrera,2367.954437556147
+China,Zhejiang,101337.32073407642
+China,Shanghai,6746.102338621465
+Japan,Kagoshima,7702.476363593245
+China,Jiangsu,100090.85302328125
+Iran,Bushehr,23671.15151737649
+Iran,Hormozgan,67323.5713764864
+Israel,Tel Aviv,177.95184922671538
+Egypt,Bur Sa`id,400.2609676923151
+Egypt,Ad Daqahliyah,3622.242891142558
+Egypt,Ash Sharqiyah,4917.445608286902
+Egypt,Al Isma`iliyah,5707.434925099202
+Egypt,Dumyat,670.5911261281152
+Egypt,Kafr ash Shaykh,3459.840170617414
+Egypt,Al Buhayrah,11763.618422797279
+Egypt,Al Iskandariyah,2304.3781588690126
+Libya,Al Qubbah,21194.51916884917
+Libya,Al Jabal al Akhdar,8442.664671736082
+Libya,Al Marj,14849.225017809045
+Libya,Benghazi,9827.29348877141
+Japan,Ōita,6550.494014066506
+Japan,Fukuoka,5051.344891281157
+Japan,Saga,2447.179402148514
+Japan,Nagasaki,3990.7939872078396
+Japan,Kumamoto,7253.898638709609
+Japan,Miyazaki,7856.470802627437
+Japan,Tokushima,4248.24347327367
+Japan,Kagawa,1853.387867892173
+Japan,Ehime,5631.611546788828
+Japan,Kōchi,7088.74143487654
+Japan,Shimane,6877.516154654355
+South Korea,South Chungcheong,7516.317946892187
+Japan,Yamaguchi,6021.481149436889
+Japan,Tottori,3704.165273652287
+Japan,Hyōgo,8381.81023473483
+Japan,Kyōto,4611.043633383226
+Japan,Fukui,4220.600465568239
+Japan,Ishikawa,4114.098153288467
+Japan,Toyama,4368.655445826239
+Japan,Niigata,12452.998102836444
+Japan,Yamagata,9244.492495690089
+Japan,Akita,11722.091731913099
+Japan,Aomori,9656.592380476815
+Japan,Iwate,15473.63902503531
+Japan,Miyagi,7502.226297674271
+Japan,Fukushima,13986.122055185648
+Japan,Ibaraki,6335.985069021996
+Japan,Chiba,5111.425059184151
+Japan,Tokyo,2183.3087522186565
+Japan,Kanagawa,2384.2244294706693
+Japan,Shizuoka,7668.514124813751
+Japan,Aichi,4939.492808061761
+Japan,Mie,5819.46936625567
+Japan,Wakayama,4428.5873737040765
+Japan,Ōsaka,1854.9984786542411
+Japan,Okayama,6934.878595641604
+Japan,Hiroshima,8302.01097099973
+United States of America,Oregon,251885.23790738036
+Canada,Nunavut,2079890.8997620633
+Canada,Newfoundland and Labrador,403321.92547793797
+Canada,Nova Scotia,55108.372265445396
+Japan,Hokkaidō,78783.12235222697
+Saint Pierre and Miquelon,Saint-Pierre,29.986422975059988
+Saint Pierre and Miquelon,Miquelon-Langlade,212.76342678621495
+India,Odisha,155188.0522650489
+Bangladesh,Barisal,9104.102520046225
+Myanmar,Ayeyarwady,33333.40024733506
+Myanmar,Yangon,9717.932701000595
+Myanmar,Bago,36317.84037658051
+Thailand,Phangnga,4055.4209291326606
+Thailand,Krabi,4389.433595370652
+Thailand,Trang,4700.61960896741
+Malaysia,Pulau Pinang,1018.2982656688669
+Malaysia,Selangor,7729.678071000145
+Malaysia,Negeri Sembilan,6693.638618752728
+Malaysia,Melaka,1685.3725444488387
+Malaysia,Johor,19192.869793082915
+Malaysia,Pahang,35889.424739357164
+Malaysia,Terengganu,13096.191680419985
+Thailand,Pattani,2001.5700381218905
+Thailand,Phatthalung,3193.9137284488515
+Thailand,Nakhon Si Thammarat,10296.500050468358
+Thailand,Surat Thani,13447.248306114498
+Thailand,Samut Songkhram,414.8779775110097
+Thailand,Samut Sakhon,842.8096598714915
+Thailand,Bangkok Metropolis,1563.7661959087427
+Thailand,Samut Prakan,899.7222859817936
+Thailand,Chachoengsao,5549.793540620329
+Thailand,Chon Buri,4333.054698575477
+Thailand,Rayong,3660.6760027030164
+Cambodia,Kep,133.7346452502335
+Vietnam,Cà Mau,5148.466841091033
+Vietnam,Bạc Liêu,2380.8452970484736
+Vietnam,Hau Giang,2137.226993158409
+Vietnam,Vĩnh Long,1393.3944515676415
+Vietnam,Trà Vinh,2013.3148652543298
+Vietnam,Bến Tre,2116.690430099918
+Vietnam,Đông Nam Bộ,5874.142427547212
+Vietnam,Bình Thuận,7579.059070986596
+Vietnam,Ninh Thuận,3306.821926241548
+Vietnam,Phú Yên,5099.944749042193
+Vietnam,Bình Định,6254.617726044838
+Vietnam,Quảng Ngãi,4592.672625020369
+Vietnam,Đà Nẵng,723.1546173988847
+Vietnam,Ninh Bình,1268.3095745024038
+Vietnam,Nam Định,1537.5486546214042
+Vietnam,Thái Bình,1577.7017311382206
+Vietnam,Hải Phòng,976.2313183626679
+China,Shandong,155914.81847087937
+China,Hebei,188969.15319135465
+China,Tianjin,11475.394782355737
+North Korea,P'yŏngan-namdo,12354.881125183629
+North Korea,Hwanghae-namdo,8185.176873929022
+South Korea,Incheon,367.21885017328555
+South Korea,North Jeolla,8248.010720141801
+South Korea,South Jeolla,11469.770623482016
+South Korea,South Gyeongsang,10131.72126667124
+South Korea,Busan,282.09613799325757
+South Korea,Ulsan,1035.805017439665
+South Korea,North Gyeongsang,18623.142960874702
+North Korea,Hamgyŏng-namdo,18531.460671379926
+Russia,Maga Buryatdan,464037.83517251024
+India,Dadra and Nagar Haveli and Daman and Diu,574.2377444731738
+India,Maharashtra,306563.31276317086
+India,Goa,3420.6175280170055
+India,Karnataka,191841.2407160517
+India,Kerala,37724.10780431982
+India,Puducherry,526.3082450472258
+India,Tamil Nadu,130683.60667249862
+Russia,Sakhalin,85964.64329583225
+Ireland,Dublin,110.90197754863883
+Ireland,Dún Laoghaire–Rathdown,136.49464207798985
+Ireland,Wicklow,1983.000163854202
+Ireland,Wexford,2338.443846305105
+Ireland,Kilkenny,2054.8176997225787
+Ireland,Waterford,1794.1980510864591
+Ireland,Cork,7197.310257641417
+Ireland,Cork,60.77861164122295
+Ireland,Kerry,4798.754580093172
+Ireland,Limerick,2688.2298347356545
+Ireland,Clare,3236.056765213929
+Ireland,Galway,6016.435761962113
+Ireland,Galway,67.52299684306881
+Ireland,Mayo,5552.331119522157
+Ireland,Sligo,1833.9833516195683
+United Kingdom,Limavady,610.9404793312775
+United Kingdom,Coleraine,491.700319288091
+United Kingdom,Moyle,512.0060427369137
+United Kingdom,Larne,346.9464139345337
+United Kingdom,Carrickfergus,81.70063271783805
+United Kingdom,Newtownabbey,139.79465553256122
+United Kingdom,Belfast,109.5804833365586
+United Kingdom,North Down,92.35300610908138
+United Kingdom,Ards,394.42956320431216
+United Kingdom,Down,652.0943481761718
+Ireland,Meath,2344.709115083196
+Ireland,Fingal,419.86081050388265
+Ukraine,Zaporizhzhya,27080.6000012898
+Russia,Sevastopol,749.6392628835039
+Ukraine,Mykolayiv,23547.394416320796
+Bulgaria,Varna,3924.7822331926623
+Turkey,Istanbul,4807.897089361891
+Turkey,Tekirdag,6993.89572008258
+Turkey,Çanakkale,9587.914668320236
+United Kingdom,Clackmannanshire,157.77153075824003
+United Kingdom,Stirling,2288.464189550361
+United Kingdom,Falkirk,262.5140411493034
+United Kingdom,West Lothian,417.2914581416148
+United Kingdom,Edinburgh,291.37105082334534
+United Kingdom,Midlothian,344.77564421161304
+United Kingdom,East Lothian,733.6060784742995
+United Kingdom,North Tyneside,73.59702141928649
+United Kingdom,South Tyneside,80.63516143265987
+United Kingdom,Sunderland,141.2469199017452
+United Kingdom,Durham,2236.862383227369
+United Kingdom,Hartlepool,114.45915511573764
+United Kingdom,Redcar and Cleveland,297.3721237735312
+United Kingdom,North Yorkshire,7982.161056857669
+United Kingdom,East Riding of Yorkshire,2447.4360655731475
+United Kingdom,Kingston upon Hull,56.915323317320585
+United Kingdom,North Lincolnshire,863.6960683782745
+United Kingdom,North East Lincolnshire,177.21825271497465
+United Kingdom,Lincolnshire,5947.41008273812
+United Kingdom,Norfolk,5414.216103595444
+United Kingdom,Suffolk,3765.458980122338
+United Kingdom,Essex,3386.579158903418
+United Kingdom,Southend-on-Sea,44.174088955468775
+United Kingdom,Thurrock,153.9571261577189
+United Kingdom,Kent,3550.060506767026
+United Kingdom,Medway,196.92562529501043
+United Kingdom,East Sussex,1671.9149113708324
+United Kingdom,Brighton and Hove,88.09309695905812
+United Kingdom,West Sussex,1970.8276101060235
+United Kingdom,Hampshire,3642.4303902912225
+United Kingdom,Portsmouth,47.35438156950599
+United Kingdom,Southampton,57.16975593836534
+United Kingdom,Dorset,2559.9435288202703
+United Kingdom,Bournemouth,23.31226864105791
+United Kingdom,Poole,40.63394948090524
+United Kingdom,Devon,6587.935020146194
+United Kingdom,Torbay,107.54846295353084
+United Kingdom,Plymouth,61.771364949960315
+United Kingdom,Cornwall,3521.0732783077833
+United Kingdom,Somerset,3437.3395125158145
+United Kingdom,North Somerset,364.5805500375817
+United Kingdom,Bristol,122.05400700508869
+United Kingdom,South Gloucestershire,552.9337862685971
+United Kingdom,Newport,173.23793594894389
+United Kingdom,Cardiff,108.94659876617183
+United Kingdom,Vale of Glamorgan,286.6571860985037
+United Kingdom,Bridgend,287.9944431419951
+United Kingdom,Neath Port Talbot,440.8919700557723
+United Kingdom,Swansea,367.17121381875273
+United Kingdom,Carmarthenshire,2367.8571124524747
+United Kingdom,Pembrokeshire,1555.5658514215222
+United Kingdom,Ceredigion,1869.7928846010363
+United Kingdom,Gwynedd,2587.4476159975848
+United Kingdom,Conwy,1131.6069427729794
+United Kingdom,Denbighshire,828.7434562115936
+United Kingdom,Halton,167.63136887135266
+United Kingdom,Halton,88.36685392415727
+United Kingdom,Knowsley,137.8197657110448
+United Kingdom,Liverpool,111.06482945042515
+United Kingdom,Sefton,136.4449793109563
+United Kingdom,Lancashire,2814.0037331594795
+United Kingdom,Blackpool,103.10615545001889
+United Kingdom,South Ayrshire,1257.6931469802912
+United Kingdom,North Ayshire,468.6112352300098
+United Kingdom,Inverclyde,172.0120235759597
+United Kingdom,Renfrewshire,270.5096306131537
+United Kingdom,West Dunbartonshire,199.4867339334145
+United Kingdom,Argyll and Bute,7591.109545407568
+United Kingdom,Highland,25810.232509953974
+United Kingdom,Moray,2235.112107044249
+United Kingdom,Aberdeenshire,6342.883044697321
+United Kingdom,Aberdeen,225.27445607568598
+United Kingdom,Angus,2116.0951273369137
+United Kingdom,Dundee,83.18019739634299
+United Kingdom,Perthshire and Kinross,5433.826812511484
+United Kingdom,Fife,1323.3211647424873
+Russia,Chukchi Autonomous Okrug,716836.0658118991
+Iceland,Austurland,21433.912600674666
+Iceland,Suðurland,24965.350395070815
+Iceland,Suðurnes,881.6057462798743
+Iceland,Reykjavík,354.9693006630082
+Iceland,Höfuðborgarsvæði,617.7147081259833
+Iceland,Vesturland,9597.69531126133
+Iceland,Vestfirðir,9598.847400746054
+Iceland,Norðurland vestra,12599.156478814873
+Iceland,Norðurland eystra,22340.832916889867
+Russia,Yamal-Nenets,686468.5938232732
+Russia,Nenets,177360.5966796299
+Canada,Northwest Territories,1348367.49103502
+Russia,Sakha (Yakutia),3073324.669225821
+Latvia,Nicas,323.4546738421888
+Latvia,Liepāja,59.370478499499214
+Latvia,Grobinas,489.02951803132794
+Latvia,Pavilostas,519.1313637447797
+Latvia,Ventspils,2434.4663716185373
+Latvia,Ventspils,69.8372103399558
+Latvia,Dundagas,715.3511910792224
+Latvia,Rojas,234.82955251710223
+Latvia,Talsi,1746.9498880542733
+Latvia,Mersraga,121.19572986956167
+Latvia,Engures,442.8279152493515
+Latvia,Jurmala,117.98430129516781
+Latvia,Riga,318.07015332394207
+Latvia,Carnikavas,93.29946468757971
+Latvia,Saulkrastu,56.82010488836768
+Latvia,Limbaži,1176.293339153149
+Estonia,Lääne,2379.072442941673
+Estonia,Harju,4504.277429003692
+Estonia,Lääne-Viru,3503.3284809851007
+Russia,City of St. Petersburg,2024.8929570393632
+Finland,Uusimaa,9037.293516471627
+Finland,Finland Proper,9719.90107675976
+Finland,Satakunta,8404.882247935664
+Finland,Ostrobothnia,7316.2949251326645
+Finland,Central Ostrobothnia,5328.649817801069
+Sweden,Västernorrland,22874.99007929885
+Sweden,Gävleborg,19477.847750493795
+Sweden,Uppsala,7006.3286591449505
+Sweden,Stockholm,6318.4430193908765
+Sweden,Södermanland,6990.924015010115
+Sweden,Östergötland,11942.292354466179
+Sweden,Kalmar,11029.116741160835
+Sweden,Blekinge,3020.4750864489274
+Sweden,Skåne,11482.212020590196
+Sweden,Halland,5906.302024554325
+Norway,Oslo,783.0592188351591
+Norway,Buskerud,15168.895531481288
+Norway,Vestfold,2151.8909398243463
+Norway,Telemark,15204.78675572417
+Norway,Aust-Agder,9199.399389026328
+Norway,Vest-Agder,7505.097713686699
+Norway,Rogaland,9181.259218066582
+Norway,Hordaland,14789.948310553204
+Norway,Sogn og Fjordane,18034.590054722485
+Norway,Møre og Romsdal,14615.292933676777
+Turkey,Rize,3778.034925153037
+Turkey,Trabzon,5006.387035454347
+Turkey,Giresun,6763.757491256367
+Turkey,Ordu,5867.172798248761
+Turkey,Samsun,9468.564605975833
+Turkey,Sinop,6224.77480926383
+Turkey,Kastamonu,13130.61782443849
+Turkey,Bartın,2105.427125373247
+Turkey,Zinguldak,3264.3669766944345
+Turkey,Düzce,2571.5137709246183
+Turkey,Sakarya,4256.703937769316
+Turkey,Kocaeli,3989.180417446922
+Turkey,Yalova,687.8390273577917
+Turkey,Bursa,10906.657865335988
+Turkey,Balikesir,14542.477148902863
+Turkey,Izmir,12897.96775624837
+Turkey,Aydin,7944.501669154551
+Turkey,Mugla,12856.831056526375
+Turkey,Antalya,21198.743625622392
+Turkey,Mersin,15291.997249667786
+Turkey,Adana,15351.939168224057
+Lebanon,Mount Lebanon,2012.9500706526928
+Lebanon,Beirut,28.19148463752515
+Russia,Arkhangel'sk,403856.96059592627
+Russia,Krasnoyarsk,2329234.92717754
+Greece,Ayion Oros,334.9140130335921
+Greece,Thessalia,14132.89351732222
+Greece,Stereá Elláda,15479.005854905365
+Greece,Attiki,3797.844050111103
+Greece,Peloponnisos,15523.84875120811
+Greece,Dytiki Ellada,10936.427027711918
+Albania,Fier,1821.8742240573265
+Albania,Tiranë,1630.6715339148707
+Albania,Durrës,805.6374223255569
+Albania,Lezhë,1626.9713942822998
+Montenegro,Budva,122.85087031163359
+Montenegro,Tivat,32.956815715695235
+Croatia,Šibensko-Kninska,1761.7540524435803
+Croatia,Licko-Senjska,3761.9907177112855
+Slovenia,Izola,20.702347398202775
+Italy,Venezia,2128.2980795287267
+Italy,Padova,2069.595568519384
+Italy,Rovigo,1801.505328547247
+Italy,Ferrara,2681.249188265787
+Italy,Ravenna,1860.9278177625115
+Italy,Forlì-Cesena,2355.211917745317
+Italy,Ancona,2012.2460893979355
+Italy,Macerata,2775.061151845547
+Italy,Fermo,886.7497787466436
+Italy,Ascoli Piceno,1192.1675508393787
+Italy,Teramo,1991.5525509910644
+Italy,Pescara,1223.8126397589467
+Italy,Chieti,2581.071551062606
+Italy,Campobasso,2974.4591844031293
+Italy,Foggia,6926.898539367453
+Italy,Barletta-Andria Trani,1604.4549861555518
+Italy,Bari,3884.3132592592196
+Italy,Brindisi,1853.2188303561989
+Italy,Lecce,2776.905533027406
+Italy,Taranto,2406.952983635568
+Italy,Matera,3435.3939282422493
+Italy,Cosenza,6714.513379912303
+Italy,Crotene,1737.7608673833474
+Italy,Catanzaro,2363.911574234686
+Italy,Reggio Calabria,3148.109791011475
+Italy,Vibo Valentia,1156.5166848897857
+Italy,Potenza,6625.975558345301
+Italy,Salerno,4875.357806287772
+Italy,Napoli,1148.350222256072
+Italy,Caserta,2658.90339195086
+Italy,Latina,2188.5018371560886
+Italy,Roma,5355.722649901039
+Italy,Viterbo,3628.6613650892054
+Italy,Grosseto,4488.097752121975
+Italy,Livorno,1217.913699882335
+Italy,Pisa,2433.058718674003
+Italy,Lucca,1759.1995373592601
+Italy,Massa-Carrara,1172.870628764253
+Italy,La Spezia,828.7823540712365
+Italy,Genova,1854.8252762899258
+Italy,Savona,1575.356780429211
+France,Var,6021.65214817337
+France,Bouches-du-Rhône,5182.2577515405565
+France,Gard,5875.4869218422355
+France,Hérault,6181.153094142203
+France,Aude,6359.986692174456
+Spain,Barcelona,7752.916461073297
+Spain,Tarragona,6265.2327308760205
+Spain,Castellón,6688.123976229464
+Spain,Valencia,10770.37476307278
+Spain,Alicante,5808.136348112282
+Spain,Murcia,11309.560487503008
+Spain,Almería,8753.098152189294
+Spain,Granada,12681.836205724068
+Spain,Málaga,7348.679715443202
+Spain,Sevilla,14006.56536325711
+Portugal,Setúbal,5120.838665992103
+Portugal,Lisboa,2741.086916918016
+Portugal,Santarém,6743.975092447051
+Portugal,Leiria,3509.604664498507
+Portugal,Coimbra,3959.8280931419026
+Portugal,Aveiro,2767.0615904632605
+Portugal,Porto,2310.3356528057393
+Spain,La Coruña,7935.806499578383
+Spain,Lugo,9854.620285841107
+Spain,Asturias,10677.630537681318
+Spain,Cantabria,5347.6725009827605
+Spain,Bizkaia,2202.6346812203687
+France,Landes,9401.265103801832
+France,Gironde,10154.84326256801
+France,Charente-Maritime,6775.841821835881
+France,Vendée,6569.546276837085
+France,Loire-Atlantique,6747.705998765184
+France,Morbihan,6734.297598463693
+France,Finistère,6754.863933881298
+France,Côtes-d'Armor,7117.419090015321
+France,Ille-et-Vilaine,6732.765300616036
+France,Manche,6039.8907340601345
+France,Calvados,5661.921463053858
+France,Eure,6045.685199267414
+France,Seine-Maritime,6210.266589926244
+France,Somme,6237.024787888607
+France,Pas-de-Calais,6760.549084116192
+Netherlands,Zuid-Holland,3195.0016420237243
+Netherlands,Noord-Holland,3486.0144890720862
+Netherlands,Friesland,3925.363313348542
+Germany,Bremen,385.66114908551526
+Germany,Hamburg,773.7106240592201
+Denmark,Midtjylland,13190.925577666925
+Denmark,Nordjylland,7920.666706480706
+Greenland,Kommuneqarfik Sermersooq,544616.1204053683
+Greenland,Nationalparken,876430.2452552721
+Greenland,Qaasuitsup Kommunia,578417.2683028777
+Greenland,Pituffik,661.3289799179176
+Greenland,Qeqqata Kommunia,104503.59927818044
+Greenland,Kommune Kujalleq,49750.78791228757
+Antarctica,None,22788.366630234836
+Pitcairn Islands,Pitcairn Islands,42.56975589157465
+French Polynesia,Tuamotu-Gambier,665.8181792667091
+French Polynesia,Windward Islands,1157.705818892326
+French Southern and Antarctic Lands,Iles Eparses de l'ocean Indien,25.08338357619442
+French Polynesia,Leeward Islands,326.7207257149539
+Seychelles,Outer Islands,178.64093385602908
+Seychelles,La Digue and Inner Islands,41.057667543281035
+Kiribati,Kiribati,918.8653816373928
+Marshall Islands,Railik Chain,81.48256867291964
+Marshall Islands,Ratak Chain,83.33981341381133
+India,Lakshadweep,34.11832383420496
+Venezuela,Nueva Esparta,1107.265460262216
+Trinidad and Tobago,Tunapuna/Piarco,520.1037431495447
+Trinidad and Tobago,San Juan-Laventille,214.44954943093518
+Trinidad and Tobago,Diego Martin,126.49209113487196
+Trinidad and Tobago,Port of Spain,14.524153506149531
+Trinidad and Tobago,Chaguanas,58.35454441664439
+Trinidad and Tobago,Couva-Tabaquite-Talparo,718.753273426706
+Trinidad and Tobago,San Fernando,20.595907999728425
+Trinidad and Tobago,Penal-Debe,239.0247569451661
+Trinidad and Tobago,Siparia,517.2098669807868
+Trinidad and Tobago,Point Fortin,26.904523535687776
+Trinidad and Tobago,Princes Town,586.398026335042
+Trinidad and Tobago,Rio Claro-Mayaro,880.3760938955405
+Trinidad and Tobago,Sangre Grande,898.8851586430886
+Venezuela,Dependencias Federales,306.6657908061514
+Trinidad and Tobago,Eastern Tobago,150.75819597601202
+Trinidad and Tobago,Western Tobago,140.07441445019435
+Grenada,Saint George,83.46600120985919
+Grenada,Saint David,41.125566724748715
+Grenada,Saint Andrew,75.45092292966076
+Grenada,Saint Patrick,41.08793749080479
+Grenada,Saint Mark,23.519641067372323
+Grenada,Saint John,48.48775044831486
+India,Andaman and Nicobar,7106.466778793934
+Caribbean Netherlands,Bonaire,269.1306703888365
+Grenada,Carriacou and Petite Martinique,34.12319819152923
+Colombia,San Andrés y Providencia,38.00435474393485
+Saint Vincent and the Grenadines,Grenadines,38.22253652791634
+Barbados,Saint Joseph,25.22441191763491
+Barbados,Saint Andrew,36.017718788356305
+Barbados,Saint Peter,30.32339871047859
+Barbados,Saint Lucy,37.75380955185515
+Barbados,Saint James,42.513322198914906
+Barbados,Saint Michael,40.11023993308194
+Barbados,Christ Church,57.43145272538754
+Barbados,Saint Philip,64.68165630809811
+Barbados,Saint John,31.22535042591601
+Saint Vincent and the Grenadines,Saint Andrew,33.66110627791908
+Saint Vincent and the Grenadines,Saint George,55.39210563082325
+Saint Vincent and the Grenadines,Charlotte,102.97215688931566
+Saint Vincent and the Grenadines,Saint David,91.86815700705286
+Saint Vincent and the Grenadines,Saint Patrick,45.61061667432409
+Saint Lucia,Gros Islet,46.30445183746791
+Saint Lucia,Castries,77.91720251879349
+Saint Lucia,Anse-la-Raye,77.54330677878285
+Saint Lucia,Soufrière,93.51627454627706
+Saint Lucia,Choiseul,37.62417961982335
+Saint Lucia,Laborie,34.234433144321805
+Saint Lucia,Vieux Fort,41.46954627141116
+Saint Lucia,Micoud,34.919563731155876
+Saint Lucia,Praslin,53.57313822713721
+Saint Lucia,Dennery,61.51881754036716
+Saint Lucia,Dauphin,46.51187133640972
+France,Martinique,1097.4593531167416
+Dominica,Saint Patrick,74.08363829318635
+Dominica,Saint David,117.34442918301272
+Dominica,Saint Andrew,198.26939720821449
+Dominica,Saint John,65.04981657026589
+Dominica,Saint Peter,31.237805720777885
+Dominica,Saint Joseph,115.04742366640639
+Dominica,Saint Paul,61.72406704889726
+Dominica,Saint George,53.529654519559074
+Dominica,Saint Luke,3.448954273979213
+Dominica,Saint Mark,10.579754806195218
+France,Guadeloupe,1657.2913940215442
+Honduras,Islas de la Bahía,257.37407887682974
+United States Minor Outlying Islands,Johnston Atoll,2.4556773142072856
+Montserrat,Saint Peter,31.932445377095103
+Montserrat,Saint Anthony,50.44542282680529
+Montserrat,Saint Georges,17.219069091289192
+Antigua and Barbuda,Saint Paul,50.729224808767675
+Antigua and Barbuda,Saint Philip,37.943465552351235
+Antigua and Barbuda,Saint Peter,31.64265697281581
+Antigua and Barbuda,Saint George,27.87214377790606
+Antigua and Barbuda,Saint John,75.76177494626171
+Antigua and Barbuda,Saint Mary,57.99220020336035
+Saint Kitts and Nevis,Saint Paul Charlestown,4.183405141682386
+Saint Kitts and Nevis,Saint John Figtree,17.019855398414613
+Saint Kitts and Nevis,Saint George Gingerland,16.937844603688447
+Saint Kitts and Nevis,Saint James Windward,32.49136349110604
+Saint Kitts and Nevis,Saint Thomas Lowland,17.959264108172654
+Saint Kitts and Nevis,Saint Paul Capesterre,12.6226543439475
+Saint Kitts and Nevis,Saint Anne Sandy Point,16.541636495880486
+Saint Kitts and Nevis,Saint Thomas Middle Island,29.670049974122048
+Saint Kitts and Nevis,Trinity Palmetto Point,14.684360065452696
+Saint Kitts and Nevis,Saint George Basseterre,34.978774271778
+Saint Kitts and Nevis,Saint Peter Basseterre,15.008324931889772
+Saint Kitts and Nevis,Saint Mary Cayon,9.570300984926284
+Saint Kitts and Nevis,Christ Church Nichola Town,21.212352335592985
+Saint Kitts and Nevis,Saint John Capesterre,21.243548824980945
+Netherlands,St. Eustatius,19.03472091694802
+Antigua and Barbuda,Barbuda,169.53872261586315
+United States Virgin Islands,Saint Croix,213.4338491899697
+Saint Barthelemy,Saint Barthélemy,24.42326117141223
+Puerto Rico,Puerto Rico,9005.9764956586
+Dominican Republic,La Altagracia,3190.1218919485423
+Anguilla,East End,12.897209515820865
+Anguilla,Stoney Ground,7.651503443530072
+Anguilla,North Side,7.026354437126666
+Anguilla,The Valley,3.1983017437554597
+Anguilla,North Hill,2.8806054844595046
+Anguilla,Sandy Ground,1.1451569926068932
+Anguilla,South Hill,7.942520904349256
+Anguilla,West End,10.445910678124823
+Anguilla,Blowing Point,10.265530060062355
+Anguilla,The Farrington,6.201211358023789
+Anguilla,Sandy Hill,11.589815878822327
+Anguilla,Island Harbour,0.7609687591637969
+United States Virgin Islands,Saint John,59.42856403537798
+United States Virgin Islands,Saint Thomas,81.88603885517276
+British Virgin Islands,British Virgin Islands,144.94117606829508
+Jamaica,Saint Ann,1251.025189102224
+Jamaica,Trelawny,911.6792157965177
+Jamaica,Saint James,663.2066210233227
+Jamaica,Hanover,489.5227263143674
+Jamaica,Westmoreland,742.5169916675791
+Jamaica,Saint Elizabeth,1154.5273167811154
+Jamaica,Manchester,816.8580296371563
+Jamaica,Clarendon,1201.9671000350334
+Jamaica,Saint Catherine,1154.76196347044
+Jamaica,Saint Andrew,438.9902679247585
+Jamaica,Kingston,29.874733720315486
+Jamaica,Saint Thomas,714.1386197857164
+Jamaica,Portland,828.7638792848713
+Jamaica,Saint Mary,635.0698484118228
+Cayman Islands,Cayman Islands,309.19646688270655
+Dominican Republic,El Seybo,1850.679362125151
+Dominican Republic,Hato Mayor,1380.1908628952924
+Dominican Republic,Samaná,963.5874703776514
+Dominican Republic,María Trinidad Sánchez,1347.230855246986
+Dominican Republic,Espaillat,860.5843157773721
+Dominican Republic,Puerto Plata,1813.877782204424
+Haiti,Nord,2049.8390847193823
+Haiti,L'Artibonite,4954.8198947230585
+Haiti,Nippes,1203.4313797348839
+Dominican Republic,Barahona,1617.6492897805201
+Dominican Republic,Azua,2596.569617590598
+Dominican Republic,Peravia,773.6594663966823
+Dominican Republic,San Cristóbal,1201.6047290020556
+Dominican Republic,Santo Domingo,1260.0371357093873
+Dominican Republic,Distrito Nacional,77.81410180335844
+Dominican Republic,San Pedro de Macorís,1178.0056017977379
+Dominican Republic,La Romana,522.7432836357922
+Cuba,Camagüey,15543.463421709552
+Cuba,Ciego de Ávila,6896.043815094459
+Cuba,Holguín,9221.580337483487
+Turks and Caicos Islands,Grand Turk,14.001401733696163
+Cuba,Isla de la Juventud,2364.3888560568607
+The Bahamas,Crooked Island and Long Cay,345.7106325562583
+Cuba,Sancti Spíritus,6692.686556540725
+Cuba,Villa Clara,8303.171987630149
+Cuba,Matanzas,11761.75978437527
+The Bahamas,Exuma,217.23017730095273
+The Bahamas,Long Island,458.95479051964173
+The Bahamas,Rum Cay,91.52710046394597
+The Bahamas,Black Point,55.464449754433915
+The Bahamas,San Salvador,156.6576163152253
+The Bahamas,Central Andros,1235.2682685677325
+The Bahamas,Mangrove Cay,439.4243044636495
+The Bahamas,South Andros,963.8688842132815
+The Bahamas,Cat Island,426.07911716028826
+The Bahamas,New Providence,193.12465277741694
+The Bahamas,North Andros,2474.903362797685
+The Bahamas,Central Eleuthera,138.91144077247125
+The Bahamas,North Eleuthera,178.41476203111176
+The Bahamas,South Eleuthera,230.30947884551466
+The Bahamas,Berry Islands,25.788762961338282
+The Bahamas,Moore's Island,14.041401189199537
+The Bahamas,City of Freeport,14.369019976264
+The Bahamas,West Grand Bahama,577.4424776906428
+The Bahamas,East Grand Bahama,485.2403662590307
+The Bahamas,Central Abaco,551.9449591803963
+The Bahamas,South Abaco,517.2431857376504
+The Bahamas,North Abaco,253.46316977118684
+Bermuda,Hamilton,6.386743872841119
+Bermuda,Smith's,4.8133949616224765
+Bermuda,Devonshire,6.6811441298364995
+Bermuda,Pembroke,3.875012543533453
+Bermuda,City of Hamilton,0.6887121267538583
+Bermuda,Paget,5.847931451058745
+Bermuda,Warwick,6.780694094785094
+Bermuda,Southampton,6.119042040977299
+Bermuda,Sandys,5.800639701340854
+Bermuda,Saint George's,14.531230066146613
+Russia,Kalmyk,73387.67663857642
+Azerbaijan,Dəvəçi,1247.6934909484428
+Azerbaijan,Siyəzən,869.262732851932
+Azerbaijan,Xizı,1885.150679152846
+Azerbaijan,Sumqayıt,123.2152502698133
+Azerbaijan,Bakı,2364.786377602661
+Azerbaijan,Salyan,1828.089571676418
+Azerbaijan,Neftçala,1455.4389080980468
+Azerbaijan,Lankaran,990.617433915088
+Azerbaijan,Masallı,807.8016410981162
+Azerbaijan,Lankaran,15.583663641945213
+Iran,Mazandaran,24754.00999480984
+Heard Island and McDonald Islands,Heard Island and McDonald Islands,394.86313236679615
+French Southern and Antarctic Lands,Archipel des Kerguelen,6986.814575586458
+French Southern and Antarctic Lands,Archipel des Crozet,205.27535604187108
+Saint Helena,Tristan da Cunha,152.8294131904707
+France,La Réunion,2582.425078299236
+Mauritius,Rivière du Rempart,145.70932743930365
+Mauritius,Pamplemousses,196.2242933802977
+Mauritius,Port Louis city,15.288090995833189
+Mauritius,Rivière Noire,318.31778176121674
+Mauritius,Savanne,237.66739047867853
+Mauritius,Grand Port,221.42305704691546
+Mauritius,Flacq,302.1571308625691
+Saint Helena,Saint Helena,124.9231758803404
+France,Mayotte,394.8986552831764
+Comoros,Moûhîlî,198.96071856003033
+Comoros,Andjouân,448.5898948862465
+Comoros,Andjazîdja,1024.676307081335
+Mauritius,Agaléga,14.022009921389476
+Saint Helena,Ascension,88.90813702550159
+United Republic of Tanzania,Zanzibar South and Central,873.1150881767957
+United Republic of Tanzania,Kaskazini-Unguja,454.5418094655109
+United Republic of Tanzania,Zanzibar West,248.05998320615518
+United Republic of Tanzania,Kusini-Pemba,469.8716029009542
+United Republic of Tanzania,Kaskazini-Pemba,453.5329303772327
+Seychelles,Grand'Anse,16.64882743519466
+Seychelles,Anse Boileau,13.94828164512357
+Seychelles,Baie Lazare,13.920418434006455
+Seychelles,Takamaka,11.091064981093835
+Seychelles,Anse Royale,8.040228146513686
+Seychelles,Au Cap,11.448198675405399
+Seychelles,Anse aux Pins,1.8642317906302064
+Seychelles,Pointe La Rue,1.7204570090733469
+Seychelles,Cascade,5.659496969428539
+Seychelles,Roche Caïman,1.6128882541699932
+Seychelles,Plaisance,4.142531582240611
+Seychelles,Mont Fleuri,6.394341439850588
+Seychelles,Bel Air,7.775534108263211
+Seychelles,English River,3.450136591798432
+Seychelles,Anse Etoile,6.8035790046644955
+Seychelles,Glacis,5.8425664104877715
+Seychelles,Beau Vallon,5.829763446749493
+Seychelles,Bel Ombre,10.047327965032741
+Seychelles,Port Glaud,28.965910362285726
+Seychelles,Baie Sainte Anne,23.46654131382158
+Seychelles,Grand'Anse Praslin,22.98180381112975
+Equatorial Guinea,Annobón,14.181752948292408
+Sao Tome and Principe,São Tomé,880.8892902448524
+Sao Tome and Principe,Príncipe,156.26684637040353
+Equatorial Guinea,Bioko Norte,635.8066755167351
+Equatorial Guinea,Bioko Sur,1349.7968800147798
+Cape Verde,Brava,59.78201077284016
+Cape Verde,Santa Catarina do Fogo,70.71832089369344
+Cape Verde,Mosteiros,98.02069868813336
+Cape Verde,São Filipe,291.4927503482639
+Cape Verde,Tarrafal,134.41394536960757
+Cape Verde,Santa Catarina,278.66001512352574
+Cape Verde,Ribeira Grande de Santiago,139.72285222283168
+Cape Verde,Praia,55.369821434331655
+Cape Verde,São Domingos,112.95901601250976
+Cape Verde,Santa Cruz,97.8633748515569
+Cape Verde,São Miguel,70.19574251838007
+Cape Verde,Maio,268.8251838254017
+Cape Verde,Boa Vista,635.5724245425089
+Cape Verde,Ribeira Brava,229.73691597491765
+Cape Verde,Tarrafal de São Nicolau,106.04191711417967
+Cape Verde,Sal,199.18677736374045
+Cape Verde,São Vicente,264.2833467111576
+Cape Verde,Ribeira Grande,161.13799806804997
+Cape Verde,Porto Novo,543.1311994698923
+Cape Verde,Paul,37.39345080454165
+Spain,Santa Cruz de Tenerife,3386.4404738764943
+Spain,Las Palmas,4048.776452565506
+Portugal,Madeira,811.3153080089911
+Greece,Kriti,8314.719831093316
+Greece,Notio Aigaio,5037.983403169387
+Cyprus,Paphos,1365.0643362018704
+Malta,Kalkara,2.173779606836349
+Malta,Valletta,1.4792648779873847
+Malta,Sliema,3.3755823343582376
+Malta,San Giljan,3.299653722215295
+Malta,Pembroke,5.013648651027933
+Malta,Naxxar,15.292497409426526
+Malta,San Pawl il-Bahar,20.51578955455841
+Malta,Mellieħa,26.94634560974875
+Malta,Mġarr,15.30985225169982
+Malta,Rabat,22.368790801516816
+Malta,Dingli,5.526292633561045
+Malta,Siġġiewi,19.944056754531534
+Malta,Qrendi,5.205071655204534
+Malta,Żurrieq,9.293605611221656
+Malta,Birżebbuġa,8.247811907555342
+Malta,Marsaxlokk,3.896174901150465
+Malta,Marsaskala,4.8510238986413325
+Malta,Żabbar,4.93340120252055
+Malta,Xgħajra,1.2494716935998202
+Malta,San Lawrenz,5.457795561009526
+Malta,Kerċem,6.3167082315023695
+Malta,Munxar,3.144554808911681
+Malta,Sannat,3.3747994795966147
+Malta,Għajnsielem,2.592992428043693
+Malta,Qala,3.885405969625443
+Malta,Nadur,7.9119942887007895
+Malta,Xagħra,8.694300139887243
+Malta,Żebbuġ,7.680930057203174
+Malta,Għasri,3.911186941512257
+Malta,Għarb,3.642956840956837
+Italy,Trapani,2484.500825011022
+Portugal,Azores,2607.9365291241706
+Greece,Voreio Aigaio,3809.5166685182903
+Greece,Ionioi Nisoi,2239.0810959225664
+Italy,Messina,3295.356845430839
+Italy,Palermo,5070.947504476189
+Italy,Agrigento,3003.8701863776273
+Italy,Caltanissetta,2116.6780710040366
+Italy,Ragusa,1614.0147968455963
+Italy,Siracusa,2164.404380550977
+Italy,Catania,3560.676393737021
+Spain,Baleares,5116.76045805967
+Italy,Carbonia-Iglesias,1494.0324094236569
+Italy,Sassari,4319.818072615125
+Italy,Nuoro,3937.549645419261
+Italy,Olbia-Tempio,3387.2787811196254
+Italy,Oristrano,3050.0263127669086
+Italy,Medio Campidano,1536.7669582809463
+Italy,Cagliari,4517.387429575936
+Italy,Ogliastra,1870.9180844284076
+France,Haute-Corse,4693.042771633603
+France,Corse-du-Sud,3973.2891163005047
+Jersey,Jersey,119.05032234364525
+Guernsey,Sark,72.92455568533646
+United Kingdom,Isle of Wight,403.47956652190317
+United Kingdom,Anglesey,712.82015082022
+Isle of Man,Isle of Man,577.2841847459315
+Denmark,Sjaælland,7176.09637581064
+Denmark,Hovedstaden,2529.825718041318
+United Kingdom,Eilean Siar,2891.3570517423896
+Sweden,Gotland,3101.0316778625333
+United Kingdom,Orkney,934.7216791753442
+United Kingdom,Shetland Islands,1361.9510652933468
+Aland,Lumparland,30.147230120659827
+Aland,Eckerö,77.99748971778753
+Aland,Vårdö,22.855796616251244
+Aland,Kumlinge,36.19397010924023
+Aland,Jomala,121.44447664291087
+Aland,Mariehamn,8.601615014817954
+Faroe Islands,Eysturoyar,1328.5215887339002
+Australia,Tasmania,68115.06473834954
+Indian Ocean Territories,Cocos (Keeling) Islands,13.208011216955796
+Indonesia,Bali,5585.229610161764
+British Indian Ocean Territory,British Indian Ocean Territory,49.06066588631712
+Singapore,South West,200.2240484414185
+Singapore,Central Singapore,108.62111417109006
+Singapore,South East,78.54873827146838
+Singapore,North East,27.510549248466077
+Singapore,North West,95.59847021877812
+Malaysia,Labuan,90.36213913168056
+Thailand,Phuket,557.0384931374724
+United States of America,Hawaii,16848.029994671306
+Japan,Okinawa,3296.6392105413993
+Taiwan,Kinmen,154.0406248669709
+South Korea,Jeju,1867.8535158999807
+Russia,Kamchatka,463775.6086839828
+Estonia,Saare,2981.6026916455194
+Estonia,Hiiu,1073.2727969485259
+Aland,Kökar,18.705869933983728
+Aland,Föglö,75.75109150154573
+Aland,Sottunga,8.682536325586558
+Norway,Svalbard,62080.918643914905
+Australia,Macquarie Island,119.10349474811774
+New Zealand,Campbell Islands,134.6707526037084
+New Zealand,Antipodes Islands,79.02785182851326
+New Zealand,Chatham Islands Territory,817.4034101622432
+Australia,Lord Howe Island,14.249631922266722
+New Zealand,Kermadec Islands,39.18380392071879
+Norfolk Island,Norfolk Island,41.14649734721555
+French Polynesia,Austral Islands,111.86971700571016
+Cook Islands,Mangaia,38.64826534047258
+Cook Islands,Mitiaro,20.182333919283895
+Fiji,Eastern,1405.9832912120999
+Tonga,Vava'u,131.28794240790856
+Wallis and Futuna,Sigave,33.734583323792876
+Wallis and Futuna,Alo,59.570806371079264
+Samoa,Gaga'emauga,254.38575786152362
+Samoa,Gaga'ifomauga,411.9059216169145
+Samoa,Vaisigano,119.9421903887969
+Samoa,Satupa'itea,143.27931947741294
+Samoa,Palauli,514.842010506952
+Samoa,Fa'asaleleaga,231.42316836343298
+Solomon Islands,Rennell and Bellona,669.6426696396982
+French Polynesia,Marquesas Islands,1074.4333059486928
+Solomon Islands,Makira,3096.2406642494952
+Solomon Islands,Temotu,874.9578871331161
+Solomon Islands,Malaita,4414.354911203217
+Solomon Islands,Capital Territory (Honiara),30.30145260376434
+Solomon Islands,Guadalcanal,5316.595349514995
+Solomon Islands,Central,559.6894802883372
+Cook Islands,Penrhyn,11.418731341135501
+Solomon Islands,Western,5191.775021445089
+Tuvalu,Tuvalu,23.01850035026006
+Solomon Islands,Isabel,4041.8635254484566
+East Timor,Ainaro,848.7724540360266
+East Timor,Manufahi,1292.2658441586887
+East Timor,Manatuto,1758.4681630967912
+East Timor,Viqueque,1889.0035734789324
+East Timor,Lautém,1865.77314375682
+East Timor,Baucau,1570.7718638334873
+East Timor,Dili,400.86299295533786
+East Timor,Liquica,538.2589981964933
+Kiribati,None,30.998069684461456
+Papua New Guinea,North Solomons,9403.814302991575
+Papua New Guinea,West New Britain,20586.067125195324
+Papua New Guinea,East New Britain,15432.38992239025
+Papua New Guinea,New Ireland,9337.440186486552
+Indonesia,Bangka-Belitung,16539.274221949352
+Papua New Guinea,Manus,1941.1323940189013
+Maldives,Addu,11.888625790034178
+Nauru,Anetan,0.6486212564471466
+Nauru,Ewa,1.1067838815978448
+Nauru,Baiti,1.6568445230648028
+Nauru,Uaboe,1.3133104670696891
+Nauru,Nibok,3.4808704613789496
+Nauru,Denigomodu,1.1631843096582293
+Nauru,Aiwo,1.086819668961362
+Nauru,Boe,0.5763010573345833
+Nauru,Yaren,1.7315220704877339
+Nauru,Meneng,4.618889710194401
+Nauru,Anibare,5.720782856320291
+Nauru,Ijuw,1.6099776127144154
+Nauru,Anabar,1.4127833914638506
+Maldives,Gnaviyani,1.2844088302905086
+Maldives,Gaafu Dhaalu,2.4699751644529484
+Maldives,Gaafu Alifu,1.1828462431000268
+Maldives,Alifu Dhaalu,3.0982194372913363
+Maldives,Kaafu,2.926475291844533
+Maldives,Alifu Alifu,2.4621268851111906
+Maldives,Baa,1.3713427692121332
+Maldives,Lhaviyani,4.065109003238528
+Philippines,Tawi-Tawi,780.3785586180793
+Federated States of Micronesia,Kosrae,113.68770577214795
+Maldives,Raa,3.2418674966536862
+Maldives,Shaviyani,3.1507010361615673
+Philippines,Basilan,1071.0958999447946
+Federated States of Micronesia,Pohnpei,398.270398663013
+Federated States of Micronesia,Chuuk,71.65132379146102
+Philippines,Camiguin,241.32993777078457
+Philippines,Siquijor,326.2842355794097
+Philippines,Bohol,3887.4085095539444
+Philippines,Guimaras,572.3849400571391
+Philippines,Bacolod,151.27075906539054
+Philippines,Negros Occidental,7401.943673039009
+Philippines,Negros Oriental,5337.449856090907
+Philippines,Cebu,126.20559343804001
+Philippines,Mandaue,44.38459014455813
+Philippines,Cebu,4445.712385263444
+Philippines,Puerto Princesa,2178.35674570419
+Philippines,Tacloban,107.13617919595502
+Philippines,Ormoc,217.54731386257936
+Philippines,Aklan,1846.085379171107
+Philippines,Antique,2498.8588276123533
+Philippines,Iloilo,4558.712156861626
+Philippines,Iloilo,133.54844005847085
+Philippines,Capiz,2630.1035997073327
+Philippines,Romblon,1236.9822166350732
+Philippines,Northern Samar,3112.7581318707453
+Philippines,Masbate,3928.2713283627986
+Philippines,Mindoro Oriental,4191.226346637531
+Philippines,Mindoro Occidental,5937.835320106816
+Philippines,Marinduque,890.4840827274453
+Philippines,Catanduanes,1487.039681170229
+Philippines,Batanes,195.56647999985265
+South Georgia and the Islands,South Georgia and the South Sandwich Islands,3958.1065164211223
+Norway,Bouvet Island,55.20925508781314
+Falkland Islands,Falkland Islands,11597.223908055772
+French Southern and Antarctic Lands,Iles Saint-Paul et Nouvelle-Amsterdam,62.92563312805367
+New Caledonia,Sud,7312.978445048628
+New Caledonia,Îles Loyauté,2016.2650032426818
+Tonga,Eua,78.73467380528793
+Cook Islands,Rarotonga,64.16480069365154
+Tonga,Tongatapu,259.68063746539224
+Vanuatu,Tafea,1627.1483239702764
+Tonga,Ha'apai,92.28939825601607
+Mauritius,Rodrigues,99.2611404758706
+Niue,Niue,220.57123711598035
+Fiji,Western,6579.324530802355
+Fiji,Central,4567.37085170384
+Vanuatu,Shefa,1463.6832467679733
+Fiji,Northern,6337.862440586167
+Vanuatu,Malampa,2852.230292079764
+Vanuatu,Sanma,4327.589295263432
+Tonga,Niuas,56.12654017633189
+Vanuatu,Penama,1214.2448022195595
+American Samoa,Western,77.11191348272637
+American Samoa,Eastern,54.34156024245241
+American Samoa,Manu's,45.9673853248418
+Vanuatu,Torba,811.7081424792577
+Samoa,Atua,267.51424801377453
+Samoa,Va'a-o-Fonoti,51.33507707096767
+Samoa,Tuamasaga,444.1640294098986
+Samoa,A'ana,292.3456525208938
+Samoa,Aiga-i-le-Tai,49.27721416001749
+Wallis and Futuna,`Uvea,75.98511366696614
+Fiji,Rotuma,39.54123520658535
+Solomon Islands,Choiseul,3003.3737787183736
+Palau,Peleliu,22.24303857078087
+Palau,Koror,58.383462071712316
+Palau,Ngeremlengui,71.24519629369601
+Palau,Ngatpang,38.686264091222796
+Palau,Aimeliik,44.075728100320624
+Palau,Airai,48.51112460025612
+Palau,Ngchesar,31.59226622429502
+Palau,Melekeok,16.44428852761504
+Palau,Ngiwal,22.660988237565697
+Palau,Ngaraard,31.392068477753224
+Palau,Ngarchelong,13.35442821582049
+Palau,Ngardmau,33.06129640297607
+Federated States of Micronesia,Yap,94.62571358577488
+Guam,Guam,564.2033872133358
+Northern Mariana Islands,Rota,96.98637807717049
+Northern Mariana Islands,Tinian,109.96584039878563
+Northern Mariana Islands,Saipan,132.438081958621
+China,Paracel Islands,5.3469925881147535
+Northern Mariana Islands,Northern Islands,239.9141091422778
+Cuba,Las Tunas,6515.0305020655605
+Cuba,Mayabeque,3768.4040254975353
+Cuba,Ciudad de la Habana,701.5703601609573
+Cuba,Artemisa,2024.6667218592218
+Cuba,Pinar del Río,11082.663928716078
+Cuba,Cienfuegos,4190.713989605841
+Cuba,Granma,8540.991348074116
+Cuba,Santiago de Cuba,6170.414921474459
+Taiwan,Penghu,102.63697204762228
+Bahrain,Al Manāmah,35.38603541911049
+Bahrain,Ash Shamālīyah,143.48155800934933
+Bahrain,Al Janūbīyah,395.23894796040383
+Bahrain,Al Wusţá,81.90539154594833
+Canada,Prince Edward Island,5732.958087027299
+Coral Sea Islands,Coral Sea Islands,0.8514266291828007
+Cook Islands,Mauke,12.640332411372393
+Cook Islands,Atiu,20.971006123070776
+Cook Islands,Aitutaki,3.2939149211424885
+American Samoa,Rose Atoll,1.0177168081914485
+American Samoa,Swain's Island,1.8665217416676878
+Cook Islands,Pukapuka,1.408729096013844
+Indian Ocean Territories,Christmas Island,98.72061398044279
+Cook Islands,Manihiki,2.4233589249161183
+Cook Islands,Rakahanga,1.4321098390278966
+New Zealand,Tokelau,4.234968297391407
+United States Minor Outlying Islands,Jarvis Island,2.3369173038523106
+United States Minor Outlying Islands,Baker Island,0.7148729878239977
+United States Minor Outlying Islands,Howland Island,0.4789541946463088
+Maldives,Laamu,6.744466373247441
+Maldives,Thaa,5.060504827560789
+Maldives,Dhaalu,1.6744562950294264
+Maldives,Meemu,1.3818924301675064
+Palau,Hatobohei,28.06887406765382
+Maldives,Faafu,1.5638363115172074
+Maldives,Vaavu,0.15900978335663582
+Colombia,None,7.6593141642014455
+Maldives,Malé,34.93124423510974
+Palau,Sonsorol,1.4177640783309937
+Maldives,Noonu,2.447453702205386
+Maldives,Haa Dhaalu,9.706529398004784
+Maldives,Haa Alifu,7.931063733600391
+Palau,Angaur,17.561702603692233
+Spratly Is.,Spratly Islands,11.937648749714095
+Venezuela,None,0.6005398263175935
+Anguilla,None,3.0224172253952175
+United States Minor Outlying Islands,Wake Atoll,3.916044719687462
+The Bahamas,Bimini,21.83009563362792
+United States Minor Outlying Islands,Midway Islands,3.507673862276554
+United Kingdom,Isles of Scilly,6.012195025887847
+Cook Islands,Palmerston,14.54830970238453
+Clipperton Island,Clipperton Island,5.001951555546552
+Netherlands,Saba,7.064324344346523
+United States Minor Outlying Islands,Navassa Island,4.829564830424174
+Turks and Caicos Islands,Salt Cay,5.044507454208135
+Macau S.A.R,Macau,30.076684159861532
+The Bahamas,Ragged Island,15.908793470570892
+Hong Kong S.A.R.,Islands,151.72592549132048
+Hong Kong S.A.R.,Southern,47.10758923935595
+Hong Kong S.A.R.,Central and Western,11.295626641925484
+Hong Kong S.A.R.,Wan Chai,6.038392173744798
+Hong Kong S.A.R.,Eastern,17.09205763667011
+Hong Kong S.A.R.,Tsuen Wan,69.82235642316985
+Mexico,None,133.29875906649005
+Hong Kong S.A.R.,Tai Po,133.25468754833926
+Hong Kong S.A.R.,Sha Tin,63.828747242188335
+Hong Kong S.A.R.,Sai Kung,111.46018597834825
+Hong Kong S.A.R.,Kwun Tong,12.836101036439418
+Hong Kong S.A.R.,Kowloon City,13.042836075813234
+Hong Kong S.A.R.,Yau Tsim Mong,3.9201166380532086
+Hong Kong S.A.R.,Sham Shui Po,5.5249783709369895
+Hong Kong S.A.R.,Kwai Tsing,12.498958780327678
+Hong Kong S.A.R.,Tuen Mun,64.22584854739482
+Hong Kong S.A.R.,Yuen Long,172.40564108947694
+Aland,Lemland,78.71195054346609
+Aland,Brändö,5.260724581965446
+Russia,None,37.86069718244928
+New Zealand,The Snares,15.714350484398262
+New Zealand,Southland,30454.844276139986
+New Zealand,Marlborough District,10782.472419634005
+New Zealand,Nelson City,390.95893225674297
+New Zealand,Tasman District,9645.04692131582
+New Zealand,West Coast,22401.299263184108
+New Zealand,Otago,32919.6924367668
+New Zealand,Canterbury,45860.728363399736
+New Zealand,Auckland,4628.064672119175
+New Zealand,Waikato,24211.162644376487
+New Zealand,Three Kings Islands,6.1623795508723855
+New Zealand,Wellington,8327.652512623981
+New Zealand,Manawatu-Wanganui,22172.866030897647
+New Zealand,Taranaki,7392.083800256797
+New Zealand,Northland,12263.390836400687
+New Zealand,Bay of Plenty,12398.157025167739
+New Zealand,Gisborne District,8401.999168870756
+New Zealand,Hawke's Bay,14637.10507345781
+Ashmore and Cartier Islands,Ashmore and Cartier Islands,2.6954928661797495
+United States Minor Outlying Islands,Palmyra Atoll,7.051589839554518
+Palau,Kayangel,13.233773988680364
+Philippines,Lapu-Lapu,53.14246371735147
+Antigua and Barbuda,Redonda,0.3691296109705083
+The Bahamas,Harbour Island,3.417849635272503
+The Bahamas,Spanish Wells,7.825152901410103
+Bahrain,Al Muḩarraq,32.09937735486353
+Zimbabwe,Midlands,48990.81187946143
+Zimbabwe,Harare,929.1684338095957
+Zimbabwe,Bulawayo,457.2996013423181
+Yemen,Ma'rib,17089.242944224465
+Yemen,Sana'a,11651.756207600212
+Yemen,Raymah,1867.37307316654
+Yemen,Al Bayda',9133.360438692536
+Yemen,Amran,7851.305804817216
+Yemen,Al Dali',3920.2391657860967
+Yemen,Ibb,5328.32961081713
+Yemen,Al Mahwit,2277.3498006127616
+Yemen,Dhamar,7697.846823921673
+Vietnam,Hòa Bình,4236.011255355428
+Vietnam,Tuyên Quang,6111.095192301618
+Vietnam,Yên Bái,6663.132725512927
+Vietnam,Vĩnh Phúc,1359.0410000613708
+Vietnam,Phú Thọ,3425.403180838035
+Vietnam,Ha Noi,3303.218133920748
+Vietnam,Đông Bắc,4745.666732610376
+Vietnam,Đồng Bằng Sông Hồng,895.1670060961332
+Vietnam,Bắc Ninh,801.3445772939391
+Vietnam,Bắc Giang,3903.9839235552595
+Vietnam,Thái Nguyên,3448.303070281976
+Vietnam,Hải Dương,1726.8275191124117
+Vietnam,Hà Nam,935.7060520417177
+Vietnam,Bình Dương,2556.8668769380574
+Vietnam,Lâm Đồng,9938.830059046333
+Vietnam,Can Tho,1661.4061291811497
+Uruguay,Tacuarembó,15945.791298275379
+Uruguay,Durazno,12004.657369123994
+Uruguay,Flores,5127.809928906162
+Uruguay,Florida,10425.391412529998
+Uruguay,Lavalleja,10143.11348718886
+Venezuela,Guárico,64845.467536194985
+Venezuela,Cojedes,13859.034709890024
+Venezuela,Distrito Capital,369.3024736584239
+Venezuela,Barinas,36839.488531531606
+Venezuela,Lara,18868.236412997336
+Venezuela,Portuguesa,17693.692954735765
+Ukraine,Poltava,28378.8326512357
+Ukraine,Khmel'nyts'kyy,20458.034362033297
+Ukraine,Ternopil',13983.8111038333
+Ukraine,Dnipropetrovs'k,31816.260478923847
+Ukraine,Cherkasy,21268.26638271388
+Ukraine,Kirovohrad,24485.383473562262
+Tunisia,Siliana,4539.858799841344
+Tunisia,Sidi Bou Zid,7497.668057686273
+Tunisia,Kairouan,6648.550004793365
+Tunisia,Zaghouan,2874.389527629799
+Switzerland,Bern,5921.9223088141225
+Switzerland,Lucerne,1462.5623764819409
+Switzerland,Zug,238.29579647230213
+Switzerland,Uri,1070.6249237266634
+Switzerland,Schwyz,908.8323043643609
+Switzerland,Glarus,672.6450565158689
+Switzerland,Nidwalden,271.65045617595325
+Switzerland,Fribourg,1645.7449821395996
+Switzerland,Obwalden,483.04094184471063
+Slovenia,Pesnica,75.69868601724399
+Slovenia,Duplek,40.90438835819143
+Slovenia,Miklavž na Dravskem polju,10.965104282411337
+Slovenia,Hoce-Slivnica,55.27479138069189
+Slovenia,Lenart,128.19260570788944
+Slovenia,Sveta Ana,39.68538007303682
+Slovenia,Lovrenc na Pohorju,93.52534604894264
+Slovenia,Ribnica na Pohorju,61.15081639920291
+Slovenia,Slovenj Gradec,174.51281715700972
+Slovenia,Vuzenica,50.66603594706893
+Papua New Guinea,Chimbu,6224.436620256366
+Papua New Guinea,Enga,12687.911815344212
+Papua New Guinea,Western Highlands,8765.784148931734
+Papua New Guinea,Southern Highlands,25362.75116152602
+Papua New Guinea,Eastern Highlands,11285.049410961403
+Moldova,Criuleni,805.5554907942602
+Moldova,Străşeni,768.2590863794427
+Moldova,Anenii Noi,829.8545305299205
+Moldova,Orhei,1078.2988456648734
+Moldova,Transnistria,17.106106137301833
+Moldova,Chişinău,176.22388974926884
+Moldova,Teleneşti,875.3315360868363
+Moldova,Şoldăneşti,551.9410454557058
+Moldova,Floreşti,786.9120341017256
+Moldova,Rezina,656.5624328287595
+Moldova,Ialoveni,646.126635114302
+Turkey,Bolu,8575.33326250535
+Turkey,Ankara,25685.965024853907
+Turkey,Bilecik,5288.455796728387
+Turkey,Eskisehir,13727.463066512852
+Turkey,Çankiri,7680.5799778776845
+Turkey,Karabük,3965.385982300305
+India,Jharkhand,77947.88844510865
+India,Delhi,1482.3971329073881
+India,Chandigarh,118.74002524255951
+India,Madhya Pradesh,309518.6292675301
+United States of America,Utah,219762.35183648675
+United States of America,Wyoming,253484.02607039147
+United States of America,Nevada,287085.6448560526
+United States of America,Colorado,269201.2894735868
+United States of America,South Dakota,199304.94719517947
+United States of America,Nebraska,200968.37557404334
+United States of America,Kansas,212824.85703340144
+United States of America,Oklahoma,180638.80756381922
+United States of America,Iowa,145449.2581821283
+United States of America,Missouri,180474.72026322957
+Trinidad and Tobago,Arima,10.03465614848329
+Thailand,Khon Kaen,10696.342724648743
+Thailand,Sakon Nakhon,9556.575645792596
+Thailand,Suphan Buri,5415.58905036874
+Thailand,Sing Buri,850.9095789323962
+Thailand,Chai Nat,2480.762695056082
+Thailand,Ang Thong,971.708006479556
+Thailand,Saraburi,3019.018513311194
+Thailand,Nakhon Ratchasima,20760.08152081768
+Thailand,Nakhon Nayok,2196.6283421816274
+Thailand,Pathum Thani,1478.075029100162
+Thailand,Uthai Thani,6537.009385019946
+Thailand,Kalasin,6843.62863526432
+Thailand,Roi Et,7718.191308606114
+Thailand,Maha Sarakham,5736.841105236327
+Thailand,Nong Bua Lam Phu,4244.839590323638
+Thailand,Lop Buri,6480.46631363653
+Thailand,Udon Thani,10868.306802553354
+Thailand,Phra Nakhon Si Ayutthaya,2486.4761337300024
+Thailand,Nonthaburi,592.3749957284059
+Thailand,Nakhon Pathom,2103.932867423477
+Thailand,Kamphaeng Phet,8747.93516033695
+Thailand,Lampang,12521.52727169576
+Thailand,Sukhothai,7066.710661301544
+Thailand,Nakhon Sawan,9759.329104128066
+Thailand,Phetchabun,12433.821490532204
+Thailand,Phichit,4244.785414967714
+Thailand,Chaiyaphum,13171.754367187525
+Thailand,Phrae,6595.532257449759
+Thailand,Lamphun,4065.3042831646944
+Thailand,Prachin Buri,4619.430406100328
+Thailand,Yasothon,4089.048914899866
+East Timor,Ermera,708.4268780194786
+East Timor,Aileu,772.8580737605588
+Taiwan,Nantou,4153.784864777129
+Turkey,Tokat,9413.058509003378
+Turkey,Sivas,28116.822187782633
+Turkey,Çorum,12518.539197990842
+Turkey,Amasya,6226.695461425697
+United Republic of Tanzania,Morogoro,68769.92569969821
+United Republic of Tanzania,Dodoma,42304.09401406269
+United Republic of Tanzania,Manyara,45149.92133965478
+Iran,Semnan,90398.70164205843
+Iran,Zanjan,22205.207081416556
+Iran,Qazvin,15640.126829994299
+Taiwan,Taipei City,288.0099295966787
+Taiwan,Chiayi City,76.85514014113224
+Syria,Hamah,10204.46926817326
+Slovenia,Preddvor,86.82929369758558
+Slovenia,Šenčur,43.54859874627242
+Slovenia,Cerklje na Gorenjskem,78.24912573441493
+Slovenia,Kamnik,270.39154553578726
+Slovenia,Medvode,79.15766837704209
+Slovenia,Kranj,147.9614071083773
+Slovenia,Škofja Loka,147.4064934951721
+Slovenia,Železniki,167.11617058439273
+Slovenia,Bohinj,338.793118079041
+Slovenia,Naklo,26.282050141379624
+Slovenia,Radovljica,119.08030554978109
+Slovenia,Šoštanj,94.70904870099646
+Slovenia,Ljubno,77.54318646237704
+Slovenia,Luce,104.8600590454626
+Slovenia,Lukovica,74.96081649573385
+Slovenia,Benedikt,22.722214108279644
+Slovenia,Laško,203.95580115455772
+Slovenia,Dobje,15.4976809343521
+Slovenia,Ruše,52.71533363634938
+Slovenia,Vodice,31.00474843985364
+Slovenia,Komenda,25.87960786500406
+Slovenia,Mengeš,22.58211629640615
+Slovenia,Vrhnika,128.58715987139195
+Slovenia,Horjul,32.145916077715725
+Slovenia,Cerkvenjak,20.358586364430668
+Slovenia,Trzin,10.37882485015893
+Slovenia,Puconci,108.61371087936902
+Slovenia,Grad,38.65333304220572
+Slovenia,Murska Sobota,62.09100553220022
+Slovenia,Sveti Andraž v Slovenskih Goricah,17.550871408828407
+Slovenia,Brezovica,92.80690546679935
+Slovenia,Dobrova-Polhov Gradec,120.93752493358647
+Slovenia,Gorenja vas-Poljane,146.756529722608
+Slovenia,Logatec,173.65144396320983
+Slovenia,Trnovska vas,22.993404751454324
+Slovenia,Destrnik,32.324987494647026
+Slovenia,Race-Fram,48.81410892912789
+Slovenia,Starše,34.13901362212026
+Slovenia,Vransko,55.68363187347603
+Slovenia,Velenje,87.27441586847847
+Slovenia,Polzela,33.960804276804986
+Slovenia,Šmartno ob Paki,17.984700672875583
+Slovenia,Mozirje,82.87152977830007
+Slovenia,Vitanje,62.38879726888366
+Slovenia,Vojnik,75.94744952862045
+Slovenia,Zrece,66.79002267356466
+Slovenia,Mislinja,115.1835554429155
+Slovenia,Zasavska,120.69218084139185
+Slovenia,Litija,220.83648099819428
+Slovenia,Gornji Grad,92.61322990266096
+Slovenia,Cerknica,245.80048581728755
+Slovenia,Velike Lašče,107.64224695417309
+Slovenia,Borovnica,43.74812231205606
+Slovenia,Postojna,276.7344053551172
+Slovenia,Pivka,223.53802751968882
+Slovenia,Dobrna,33.68293705188981
+Slovenia,Celje,96.54804500324866
+Slovenia,Nazarje,42.73952804448089
+Slovenia,Domžale,69.79331278325027
+Slovenia,Ivancna Gorica,227.60522512678477
+Slovenia,Ljubljana,276.42612608941477
+Slovenia,Šmartno in Litiji,107.36379193604695
+Slovenia,Ig,98.23101775914616
+Slovenia,Dol pri Ljubljani,34.54961383619666
+Slovenia,Prebold,39.90979948468912
+Slovenia,Moravce,65.67595441946528
+Switzerland,Appenzell Ausserrhoden,239.23481725247885
+Switzerland,Appenzell Innerrhoden,166.37773111052502
+Sweden,Västmanland,7032.83355737406
+Sweden,Jönköping,11196.294692685431
+Sweden,Orebro,9848.155145916631
+Sweden,Kronoberg,9380.03743652249
+Suriname,Para,5753.83002752745
+Suriname,Brokopondo,7666.964089566093
+Sudan,Gezira,25065.517933392766
+Sudan,Khartoum,21109.270594578364
+Sudan,North Kordufan,243498.4839318174
+S. Sudan,Lakes,38280.25409707465
+S. Sudan,Warrap,34681.84992084757
+Spain,Zaragoza,17286.97342925087
+Spain,La Rioja,5331.777184429997
+Spain,Álava,2893.8014161414003
+Spain,Albacete,14919.94576459455
+Spain,Teruel,14809.243012558689
+Spain,Cuenca,17163.902290155827
+Spain,Toledo,15357.031853066377
+Spain,León,15643.454482796242
+Spain,Soria,10267.250025721973
+Spain,Burgos,14493.762118547018
+Spain,Ávila,8096.602173172106
+South Africa,Gauteng,18213.905970105014
+Slovenia,Dobrepolje,98.22771356590367
+Slovenia,Radece,50.66003999831498
+Slovenia,Štore,27.34491515016192
+Slovenia,Slovenske Konjice,104.31971599764228
+Slovenia,Žiri,53.75258226328993
+Slovenia,Oplotnica,31.356235670104326
+Slovenia,Cerkno,133.58913970920588
+Slovenia,Bled,184.2073914669633
+Slovenia,Ajdovščina,250.63892678413325
+Slovenia,Divaca,152.9187002813379
+Slovenia,Idrija,300.0449247309476
+Slovenia,Vipava,108.99213817713118
+Slovenia,Bloke,73.95580426230649
+Slovenia,Šentjur pri Celju,228.48310103985273
+Slovenia,Kozje,91.08807907165414
+Slovenia,Šmarje pri Jelšah,110.68511480539453
+Slovenia,Sevnica,279.0935407049829
+Slovenia,Mirna Pec,50.646809055360286
+Slovenia,Trebnje,320.5308933530308
+Slovenia,Žužemberk,172.9798838030283
+Slovenia,Turnišče,22.565292143944426
+Slovenia,Radenci,38.64667757245332
+Slovenia,Sveti Jurij,52.908519033306334
+Slovenia,Velika Polana,17.07009049034676
+Slovenia,Beltinci,58.85165354338519
+Slovenia,Veržej,18.208872365083455
+Slovenia,Odranci,6.354023529298544
+Senegal,Diourbel,4885.3075772870725
+Saudi Arabia,Ar Riyad,376970.1420356134
+Saudi Arabia,Al Quassim,54378.033214348055
+Saudi Arabia,Ha'il,121299.03693937126
+Saudi Arabia,Al Bahah,10308.026570491018
+Romania,Cluj,6640.134701638714
+Romania,Bistrita-Nasaud,5257.852820381419
+Romania,Salaj,3857.7570113806814
+Romania,Dâmbovita,3882.7938444904257
+Romania,Ilfov,1471.8058258122164
+Romania,Arges,6678.347611373189
+Romania,Gorj,5549.37856092376
+Romania,Hunedoara,6971.903699988198
+Romania,Vâlcea,5641.219997817035
+Romania,Prahova,4646.35575981103
+Romania,Covasna,3685.7529997485008
+Romania,Vrancea,4727.069434215486
+Romania,Buzau,5988.433940017279
+Romania,Brasov,5239.535221923289
+Romania,Sibiu,5570.3611635469915
+Romania,Mures,6544.326249157545
+Romania,Harghita,6576.325068420908
+Romania,Neamt,5635.421611350126
+Romania,Bacau,6735.431329845219
+Romania,Alba,6297.362187265234
+Slovenia,Grosuplje,135.7878299164193
+Slovenia,Škofljica,45.374597955402166
+Slovenia,Hrastnik,58.043457161239985
+Slovenia,Žalec,120.91830598332557
+Slovenia,Trbovlje,89.65537120210932
+Slovenia,Braslovce,60.48964537408617
+Slovenia,Tabor,32.21294910588139
+Slovenia,Krsko,6.652056624404609
+Slovenia,Hajdina,20.75891926708457
+Slovenia,Ptuj,71.67721638470375
+Slovenia,Majšperk,69.59831084849968
+Slovenia,Slovenska Bistrica,347.06595224174737
+Slovenia,Markovci,27.42273031847763
+Slovenia,Kidricevo,75.06771611163497
+Slovenia,Dornava,27.813648406309248
+Slovenia,Križevci,52.4981994171184
+Slovenia,Juršinci,36.04293152913737
+Slovenia,Semic,151.731183557908
+Slovenia,Dolenjske Toplice,107.31106483610439
+Slovenia,Sodražica,51.831339482572886
+Slovenia,Ribnica,158.2280732965191
+Slovenia,Škocjan,57.95350651795885
+Republic of Serbia,Nišavski,2740.9386652201965
+Republic of Serbia,Pomoravski,2599.397364063304
+Republic of Serbia,Šumadijski,2391.3671866004424
+Republic of Serbia,Moravicki,3052.714081057051
+Republic of Serbia,Kolubarski,2522.171702128641
+Norway,Oppland,24914.13317987341
+Malaysia,Kuala Lumpur,239.05544876777608
+Malaysia,Putrajaya,52.13990873852329
+Malawi,Dowa,2766.971588842368
+Malawi,Balaka,2195.250563476985
+Malawi,Chiradzulu,793.1115434438832
+Malawi,Blantyre,2001.2530437502767
+Malawi,Ntchisi,1924.131413449572
+Lithuania,Kauno,8181.753159576384
+Dominican Republic,Valverde,767.2717406327853
+Dominican Republic,Santiago Rodríguez,1096.650499390022
+Dominican Republic,La Vega,2290.828811318638
+Dominican Republic,Hermanas,481.70553484885545
+Dominican Republic,Duarte,1464.5785690028756
+Dominican Republic,Santiago,2789.436016619454
+Dominican Republic,Bahoruco,1300.8844038770817
+Dominican Republic,San Juan,3325.0518616643267
+Azerbaijan,Naxçıvan,94.8034820864849
+Azerbaijan,Şuşa,356.13498485289546
+Azerbaijan,Xocalı,900.6511086933863
+Azerbaijan,Şuşa,7.295421901853263
+Azerbaijan,Ağdam,1067.5783456062745
+Azerbaijan,Tərtər,1261.0635229476115
+Azerbaijan,Goranboy,1846.630608097149
+Azerbaijan,Xocavənd,1520.8979521104138
+Azerbaijan,Hajigabul,1904.3741249878447
+Azerbaijan,Abşeron,1961.1939330885136
+Azerbaijan,Xanlar,997.0714250135976
+Azerbaijan,Kürdəmir,1600.387344640946
+Azerbaijan,Zərdab,695.3525828278337
+Azerbaijan,Sabirabad,1587.8243457880965
+Azerbaijan,Shirvan,53.706364393279834
+Uganda,Kamuli,1432.193749253742
+Uganda,Luuka,901.3302022424177
+Uganda,Buyende,2022.4411860081416
+Uganda,Jinja,1405.7413143991535
+Uganda,Apac,3305.402284210098
+Uganda,Nakasongola,3646.630495599713
+Uganda,Masindi,4246.473312319929
+Uganda,Kayunga,1689.1599235123247
+Uganda,Luweero,2116.3019277270087
+Uganda,Amolatar,1635.1488235985696
+Uganda,Mityana,1569.288247117297
+Uganda,Kiboga,1573.9403584607312
+Uganda,Mpigi,1687.1459499643865
+Uganda,Butambala,464.895727625954
+Uganda,Gomba,1537.7477578743442
+Uganda,Wakiso,2488.2825224978596
+Uganda,Nakaseke,3466.6695425634357
+Uganda,Kyankwanzi,2511.480298423115
+Uganda,Kaberamaido,1828.7701027215408
+Uganda,Dokolo,1160.4600300332975
+Uganda,Kyenjojo,2759.8953541581827
+Uganda,Kamwenge,2488.2494225307637
+Uganda,Kyegegwa,1348.1647688664518
+Uganda,Sembabule,2389.221352907297
+Uganda,Kibale,4267.705019001884
+Uganda,Mubende,4977.195798099074
+Romania,Braila,4773.82933136412
+Romania,Ialomita,4561.562275037616
+Qatar,Umm Salal,228.65977919458103
+Portugal,Viseu,5152.826504701272
+Philippines,Agusan del Sur,7667.356275381948
+Philippines,Bukidnon,8886.810915208061
+Philippines,Cotabato,6439.049675614416
+Philippines,South Cotabato,3712.8118482390946
+Peru,Cusco,74209.51157153238
+Peru,Ayacucho,44181.05007125078
+Peru,Apurímac,20824.441669036434
+Peru,Huancavelica,22119.800455836674
+Peru,San Martín,52693.44796377206
+Peru,Huánuco,36451.52005889995
+Peru,Pasco,23820.239012531893
+Peru,Junín,44105.80042157761
+Paraguay,San Pedro,21063.391964319144
+Paraguay,Caaguazú,12496.395113402057
+Paraguay,Cordillera,4576.918297786526
+Paraguay,Caazapá,9055.56645627085
+Paraguay,Paraguarí,8947.948015478456
+Paraguay,Guairá,3770.5232280415485
+Pakistan,F.C.T.,866.3113931497894
+Nicaragua,Matagalpa,8607.087562610508
+Nicaragua,Boaco,4305.816800198455
+Nicaragua,Chontales,7383.30361894403
+Nicaragua,Estelí,2359.055427195545
+Nicaragua,Granada,2472.580239160971
+Nicaragua,Masaya,557.9824319924337
+Netherlands,Flevoland,2396.1508934066323
+Netherlands,Utrecht,1395.3818359727622
+Morocco,Fès - Boulemane,19815.221281650684
+Morocco,Tadla - Azilal,16469.49354168379
+Montenegro,Mojkovac,372.7590163503107
+Montenegro,Cetinje,967.339667523359
+Montenegro,Šavnik,545.322370241437
+Montenegro,Kolašin,856.35284279052
+Montenegro,Danilovgrad,512.4421060204072
+Moldova,Călărași,749.3664835462503
+Moldova,Drochia,761.2892180986273
+Moldova,Sîngerei,986.4928256750272
+Moldova,Bălţi,101.57419985581613
+Madagascar,Analamanga,16391.396003694674
+Madagascar,Betsiboka,30676.69708956326
+Madagascar,Bongolava,18041.02124448467
+Madagascar,Vakinankaratra,17350.97732103696
+Madagascar,Amoron'i Mania,17057.275891838723
+Madagascar,Alaotra-Mangoro,27684.773247534285
+Latvia,Smiltenes,954.155789740343
+Latvia,Balvu,994.1986163901648
+Latvia,Strencu,399.61938012615946
+Latvia,Beverinas,293.92406891324066
+Latvia,Burtnieku,684.225057089344
+Latvia,Kocenu,499.0214573671819
+Latvia,Rezeknes,2526.0878349197224
+Latvia,Vecpiebalgas,513.6864821520859
+Latvia,Raunas,328.83386336408137
+Latvia,Priekulu,304.6172601289936
+Latvia,Pargaujas,524.7169956878762
+Latvia,Krimuldas,351.3309038399531
+Latvia,Gulbene,1861.5952560480996
+Latvia,Rugaju,538.0842451115944
+Latvia,Jaunpiebalgas,253.8020602693665
+Latvia,Aglonas,442.60733383977725
+Latvia,Riebinu,647.756114410475
+Latvia,Vilanu,243.96005775772554
+Latvia,Babites,221.98075479599524
+Latvia,Garkalnes,155.2396881157341
+Latvia,Kekavas,280.2193427815598
+Latvia,Marupes,105.65426002243423
+Latvia,Olaines,284.1350493735025
+Latvia,Salaspils,131.44214378148908
+Latvia,Stopinu,36.05008510099888
+Latvia,Sejas,218.5856394889246
+Latvia,Malpils,227.57102864622425
+Latvia,Siguldas,373.1130101989473
+Latvia,Madona,2144.749065558296
+Latvia,Lubanas,319.5983223785843
+Latvia,Varaklanu,289.82169041834754
+Latvia,Amatas,702.675569513589
+Latvia,Erglu,405.7158903145916
+Latvia,Cesvaines,196.16546915620947
+Latvia,Ogre,1016.6831287207709
+Latvia,Ropazu,334.14518793205167
+Latvia,Ikskiles,110.54808098263365
+Latvia,Baldones,187.95108341632175
+Latvia,Keguma,512.0874442494539
+Latvia,Iecavas,312.189107955924
+Latvia,Plavinu,394.58973542359377
+Latvia,Kokneses,350.10123384022273
+Latvia,Aizkraukles,90.8106467254787
+Latvia,Skriveru,106.72937724619007
+Latvia,Lielvardes,197.33863403687167
+Latvia,Jaunjelgavas,719.5373937215522
+Latvia,Preilu,369.32857885506417
+Latvia,Livanu,603.3127650091515
+Latvia,Varkavas,272.6735776027415
+Latvia,Jekabpils,921.2684383225263
+Latvia,Krustpils,803.5102822202125
+Latvia,Salas,322.84154732724164
+Latvia,Aizputes,611.2457500414213
+Latvia,Kuldigas,1761.9489852614709
+Latvia,Alsungas,206.73248827609598
+Latvia,Skrundas,555.1003144628389
+Latvia,Kandavas,670.4751620351233
+Latvia,Tukums,1172.3678328761664
+Latvia,Dobele,904.6536150352948
+Latvia,Jaunpils,214.64158300765257
+Latvia,Brocenu,537.3193960161422
+Latvia,Ozolnieku,309.4616264390102
+Kyrgyzstan,Bishkek,111.68301614921772
+Kuwait,Al Farwaniyah,217.71123588571865
+Kosovo,Orahovac,256.44029647201523
+Kosovo,Srbica,354.1294549637524
+Kosovo,Klina,322.0296019330578
+Kosovo,Kosovska Mitrovica,331.84218041061115
+Kosovo,Glogovac,274.2807092801645
+Kosovo,Mališevo,322.69915514988304
+Kenya,Nairobi,762.4565494568268
+Kenya,Central,12989.045149034459
+Jordan,Ajlun,413.8708764420305
+Jordan,Jarash,410.01601553795933
+Japan,Gunma,6336.229580784271
+Japan,Nagano,13696.46618435192
+Japan,Tochigi,6481.980053339833
+Japan,Gifu,10685.659758941914
+Japan,Shiga,4008.7617403946742
+Japan,Saitama,3884.5540703909637
+Japan,Yamanashi,4510.081806711054
+Japan,Nara,3851.0413563876236
+Ivory Coast,Haut-Sassandra,15206.046451615219
+Ivory Coast,Agnéby,9143.65803252354
+Ivory Coast,N'zi-Comoé,19462.518554332335
+Ivory Coast,Marahoué,8605.119013902657
+Ivory Coast,Fromager,6673.78599271916
+Ivory Coast,Vallée du Bandama,28312.52848172085
+Ivory Coast,Lacs,8804.003517169444
+Ivory Coast,Worodougou,22557.21771028259
+Ireland,Kildare,1720.3708545392333
+Ireland,Carlow,906.9256785534258
+Ireland,Laoighis,1703.8955934077148
+Ireland,South Dublin,244.20443055882882
+Ireland,Offaly,2026.2803773144708
+Ireland,Westmeath,1862.0848514560619
+Ireland,Longford,1110.1045160328267
+Ireland,Roscommon,2503.5293560598434
+Ireland,North Tipperary,2177.563793839056
+Ireland,South Tipperary,2122.6471665338963
+Ireland,Waterford,42.30785284713459
+Ireland,Limerick,29.236024695702792
+Honduras,Comayagua,5102.613449988571
+Honduras,Yoro,7768.849971057513
+Honduras,Francisco Morazán,8587.852972744515
+Guinea,Kissidougou,9034.506071264133
+Guinea,Kérouané,5716.340913495577
+Guinea,Télimélé,7633.80322932437
+Guinea,Lélouma,2346.882695774561
+Guinea,Dalaba,3841.978062918746
+Guinea,Labé,2042.2384887756198
+Guinea,Pita,4120.742310060405
+Guinea,Kouroussa,15957.260290171671
+Guinea,Fria,2361.4953817212377
+Guatemala,Chimaltenango,1732.8181522379055
+Guatemala,Sacatepéquez,683.0460647743504
+Guatemala,Guatemala,2207.534950364721
+Guatemala,Jalapa,1987.8994261631851
+Guatemala,El Progreso,1919.2954110210933
+Guatemala,Sololá,1129.5333519848782
+Guatemala,Quezaltenango,1915.1106495616878
+Guatemala,Baja Verapaz,2879.5529730270923
+Guatemala,Totonicapán,1303.7118805450764
+Ghana,Ashanti,24894.51979241683
+Ghana,Eastern,19237.613399108075
+Germany,Hessen,21012.408776574568
+Germany,Thüringen,16067.931788999622
+Germany,Sachsen-Anhalt,20665.21001973773
+Germany,Berlin,889.2554491406585
+Gabon,Moyen-Ogooué,17856.60242643698
+Estonia,Rapla,2929.9136064298764
+Estonia,Järva,2596.209289999437
+Eritrea,Anseba,1561.4272686423844
+El Salvador,Cuscatlán,758.6066061487143
+El Salvador,San Salvador,873.1320250929728
+Egypt,Al Qahirah,3132.758850480987
+Egypt,Al Jizah,37552.28720447691
+Egypt,Al Minya,19336.235394496165
+Egypt,Al Fayyum,6003.733461101674
+Egypt,Bani Suwayf,4790.870351808317
+Egypt,Al Minufiyah,1448.4247211901684
+Egypt,Al Qalyubiyah,1011.1273506128371
+Egypt,Al Gharbiyah,1926.7182412542593
+Egypt,Suhaj,2643.2100044449194
+Egypt,Qina,3593.419374873709
+Egypt,Asyut,2601.9978477051545
+Ecuador,Azuay,8631.009739207144
+Ecuador,Cañar,4041.7876238389445
+Ecuador,Napo,3390.183450764269
+Ecuador,Tungurahua,12575.960313328607
+Ecuador,Chimborazo,5753.793103580074
+Ecuador,Bolivar,4097.537250432673
+Ecuador,Imbabura,4595.352926182913
+Ecuador,Cotopaxi,5986.609632771993
+Ecuador,Los Rios,7125.551735718258
+Ecuador,Pichincha,9377.598702650761
+Ecuador,Santo Domingo de los Tsáchilas,3941.0897626262586
+Dominican Republic,Monseñor Nouel,975.765293341585
+Dominican Republic,Sánchez Ramírez,1195.7620205931794
+Dominican Republic,San José de Ocoa,837.9572811272006
+Dominican Republic,Monte Plata,2652.039348836287
+Croatia,Bjelovarsko-bilogorska,2672.6470400032354
+Croatia,Grad Zagreb,704.3425715229382
+Croatia,Brodsko-Posavska,2393.1179377819712
+Costa Rica,San José,5006.962794664546
+Costa Rica,Cartago,3099.334379945533
+Colombia,Caquetá,90055.56105967384
+Colombia,Huila,19035.54034954884
+Colombia,Guaviare,55038.85814355475
+Colombia,Caldas,7364.711710352242
+Colombia,Casanare,43768.43713118917
+Colombia,Meta,86220.33575164099
+Colombia,Bogota,1669.9932608880122
+Colombia,Santander,30768.117486491363
+Colombia,Tolima,24011.62849263148
+Colombia,Quindío,1885.8592983923938
+Colombia,Cundinamarca,22645.508354264595
+Colombia,Risaralda,3535.1145259788364
+China,Beijing,16251.745054809364
+Democratic Republic of the Congo,Kasaï-Oriental,168855.71969805393
+Democratic Republic of the Congo,Maniema,127389.82608965319
+China,Sichuan,484814.80949751957
+China,Chongqing,82362.78718168158
+China,Guizhou,175156.7940933607
+China,Hunan,211352.32632048707
+China,Ningxia,52134.71557278142
+China,Shaanxi,205731.21979441025
+China,Qinghai,714466.7216810222
+China,Shanxi,156093.67279005374
+China,Jiangxi,167798.32909653327
+China,Henan,166147.00148547988
+China,Hubei,185598.50127372736
+China,Anhui,140193.77480251278
+Chad,Barh El Gazel,56594.87792700508
+Chad,Tandjilé,17289.45766782766
+Chad,Logone Occidental,8798.08690994997
+Chad,Guéra,61879.285258579795
+Chad,Batha,90892.96979724652
+Cameroon,Ouest,14079.939343877571
+Cameroon,Centre,68693.1809276668
+Cambodia,Kâmpóng Chhnang,5289.737657069213
+Cambodia,Kâmpóng Thum,13353.105607707519
+Cambodia,Kâmpóng Spœ,6811.463278620704
+Cambodia,Phnom Penh,396.76534332812327
+Brazil,Goiás,341247.1036145594
+Brazil,Distrito Federal,5792.223524892557
+Brazil,Minas Gerais,586372.1695527509
+Brazil,Tocantins,278973.23895063676
+Botswana,Kweneng,36908.10903607672
+Botswana,Gaborone,285.1263637534591
+Botswana,Jwaneng,339.0971312408439
+Bolivia,Cochabamba,56146.974724049
+Bhutan,Chirang,638.2039760465221
+Bhutan,Wangdi Phodrang,4051.121676516144
+Bhutan,Daga,1397.3354607043698
+Bhutan,Punakha,964.9550445976207
+Bhutan,Mongar,1977.5190839516786
+Bhutan,Tongsa,1805.0832550717569
+Bhutan,Pemagatsel,474.66275674200017
+Belarus,Minsk,39458.26983701692
+Barbados,Saint George,44.139996622786896
+Barbados,Saint Thomas,34.80299261498841
+Azerbaijan,Saatlı,1150.679193612803
+Azerbaijan,Bərdə,1157.4915211834398
+Azerbaijan,Şəmkir,1681.6545265386183
+Azerbaijan,Ağsu,1078.2002681892945
+Central African Republic,Nana-Grébizi,19697.892746041634
+Azerbaijan,Şamaxı,1343.8222759223804
+Azerbaijan,Quba,2561.5513862489274
+Azerbaijan,Ucar,762.967543612279
+Azerbaijan,Qobustan,1479.2457098551206
+Azerbaijan,İsmayıllı,2062.5970233427856
+Azerbaijan,Yevlakh Rayon,1449.228990995995
+Azerbaijan,Gəncə,73.15195275727702
+Azerbaijan,Mingəçevir,38.09698033390427
+Azerbaijan,Göyçay,721.3709889763451
+Azerbaijan,Ağdaş,1040.5185816096982
+Azerbaijan,Ağcabədi,1838.9909647406157
+Australia,Australian Capital Territory,2349.173315129247
+Austria,Wien,409.91278449730186
+Armenia,Kotayk,2123.310974292434
+Armenia,Erevan,216.8950839404344
+Argentina,Santa Fe,132674.48319623934
+Argentina,Tucumán,22832.973364081397
+Argentina,Santiago del Estero,134924.36909231375
+Argentina,San Luis,77364.17216338533
+Argentina,La Pampa,142670.45776012912
+Argentina,Córdoba,168142.39475504993
+Angola,Bié,72138.23151501214
+Angola,Cuanza Norte,23730.06207588868
+Angola,Huíla,78767.03675540944
+Angola,Huambo,33129.68326592288
+Algeria,Sétif,6192.083085172725
+Algeria,Bordj Bou Arréridj,4046.3873047237435
+Algeria,Bouira,4532.684360039091
+Algeria,Blida,1940.9191671100396
+Algeria,Tissemsilt,3023.277208186364
+Algeria,Aïn Defla,4625.765467693524
+Algeria,Relizane,4904.779548201668
+Algeria,El Bayadh,68365.15956107719
+Algeria,Saïda,9260.695221322376
+Algeria,Sidi Bel Abbès,7637.625729573246
+Algeria,Mascara,5773.905948982479
+Algeria,Ghardaïa,75473.67082280798
+Algeria,Laghouat,27120.691129892097
+Algeria,Médéa,9050.204354690968
+Algeria,Tiaret,20277.495024758537
+Algeria,M'Sila,17652.549323395266
+Algeria,Batna,12055.302193461937
+Algeria,Khenchela,9856.02991272552
+Algeria,Guelma,3783.82981995269
+Algeria,Constantine,2119.802004852336
+Algeria,Mila,3550.7663132455964
+Algeria,Oum el Bouaghi,6335.067857183472
+Algeria,Biskra,20805.44110842373
+Algeria,Djelfa,35148.49416510311
+Albania,Berat,1820.0397281033727
+Afghanistan,Uruzgan,11299.452126142523
+Afghanistan,Ghazni,22053.43354050033
+Afghanistan,Parwan,3688.4147414963577
+Afghanistan,Kabul,4419.550537527225
+Afghanistan,Laghman,3894.1351257918277
+Afghanistan,Logar,4458.0271751451055
+Afghanistan,Kapisa,1860.300941199248
+Afghanistan,Wardak,10157.748760730394
+Afghanistan,Bamyan,17728.04936151275
+Afghanistan,Parwan,5611.68349281494
+Afghanistan,Sari Pul,16128.510455764534
+Afghanistan,Ghor,36118.85761644205
+Afghanistan,Baghlan,17859.842437448395
+Afghanistan,Samangan,13207.409935060963
+Afghanistan,Uruzgan,17216.648693127914
+United Kingdom,Caerphilly,294.956075096106
+United Kingdom,"Rhondda, Cynon, Taff",439.8693897353271
+United Kingdom,Blaenau Gwent,95.95233331185221
+Uganda,Oyam,2120.1339487492855
+Uganda,Lira,1392.35264524782
+Uganda,Kole,731.7798471805762
+Uganda,Pader,3663.4096860195837
+Uganda,Ibanda,1156.3169087990104
+Uganda,Mbarara,1845.419263717465
+Uganda,Gulu,3337.9103889300923
+Uganda,Kiryandongo,3557.4627932361855
+Uganda,Iganga,688.179709991455
+Uganda,Lwengo,1244.2819507894467
+Uganda,Bukomansimbi,518.0022383796581
+Uganda,Kalungu,773.9781756011599
+Uganda,Kampala,308.7974972545515
+Uganda,Kaliro,861.7490158304055
+Uganda,Agago,3098.2747733853594
+Uganda,Kotido,3524.802708867722
+Uganda,Abim,2214.7473066751522
+Uganda,Otuke,1619.0961981100245
+Uganda,Alebtong,1796.200263373173
+Uganda,Amuria,2635.7215687890352
+Uganda,Katakwi,2381.4318994973664
+Uganda,Serere,1611.8861668014003
+Uganda,Soroti,1419.9810292630937
+Uganda,Pallisa,1116.4951628056788
+Uganda,Mbarara,4172.665000309946
+Uganda,Lyantonde,1002.6804487928691
+Uganda,Masaka,1993.8844525334964
+United Kingdom,Torfaen,131.93634700114453
+United Kingdom,Merthyr Tydfil,104.73608116848445
+United Kingdom,North Lanarkshire,480.13242841643086
+United Kingdom,East Dunbartonshire,188.07715115033614
+United Kingdom,Glasgow,161.14059804040969
+United Kingdom,East Renfrewshire,149.93124733352798
+United Kingdom,East Ayrshire,1284.2941411034917
+United Kingdom,South Lanarkshire,1750.7169347515694
+United Kingdom,Magherafelt,562.4801392904292
+United Kingdom,Omagh,1162.3272008647953
+United Kingdom,Mid Ulster,611.1118135977424
+United Kingdom,Craigavon,382.6459303139675
+United Kingdom,Banbridge,461.97830860507406
+United Kingdom,Antrim,557.4632964944502
+United Kingdom,Lisburn,451.7317476800598
+United Kingdom,Ballymoney,414.35902450306975
+United Kingdom,Ballymena,644.7325515984311
+United Kingdom,Castlereagh,93.89202791069437
+United Kingdom,Wandsworth,37.06015610184066
+United Kingdom,Merton,36.906526217895895
+United Kingdom,Westminster,17.79776402831772
+United Kingdom,Kensington and Chelsea,11.176767446434086
+United Kingdom,Hounslow,53.12092448875155
+United Kingdom,Ealing,53.83942053922453
+United Kingdom,Hammersmith and Fulham,14.331380700644264
+United Kingdom,Stockton-on-Tees,146.14795247351552
+United Kingdom,Darlington,173.16644480247797
+United Kingdom,Middlesbrough,47.98977402240097
+United Kingdom,Richmond upon Thames,58.435764735428066
+United Kingdom,City,3.116584360884987
+United Kingdom,Tower Hamlets,22.469025850451693
+United Kingdom,Gateshead,165.00147322685467
+United Kingdom,Newcastle upon Tyne,97.89645728088203
+United Kingdom,York,301.71955735664943
+United Kingdom,Merseyside,138.67380294496922
+United Kingdom,Enfield,80.10396000148098
+United Kingdom,Hertfordshire,1633.1428217633027
+United Kingdom,Barnet,93.95758507022289
+United Kingdom,Waltham Forest,36.998808827228814
+United Kingdom,Redbridge,53.57513888677482
+United Kingdom,Havering,120.60908385410194
+United Kingdom,Cambridgeshire,3060.4681247043904
+United Kingdom,Bexley,65.40229622392187
+United Kingdom,Sutton,45.3284153109575
+United Kingdom,Milton Keynes,337.8667881140095
+United Kingdom,Buckinghamshire,1557.4400736247383
+United Kingdom,Hillingdon,113.20905304078742
+United Kingdom,Brent,45.482074546940076
+United Kingdom,Luton,68.73162367587575
+United Kingdom,Harrow,54.941876690835834
+United Kingdom,Central Bedfordshire,693.585652395741
+United Kingdom,Bedford,434.0374837270342
+United Kingdom,Rutland,405.596362240008
+United Kingdom,Nottinghamshire,2080.9950811606263
+United Kingdom,Northamptonshire,2327.0383319319985
+United Kingdom,Camden,23.855802178482882
+United Kingdom,Islington,11.71287499336498
+United Kingdom,Peterborough,311.1070405847674
+United Kingdom,Lambeth,29.1832399606063
+United Kingdom,Southwark,30.926251491928536
+United Kingdom,Doncaster,642.7812354238106
+United Kingdom,Croydon,83.69125110277001
+United Kingdom,Lewisham,32.6356036849115
+United Kingdom,Haringey,29.309373716129677
+United Kingdom,Kingston upon Thames,40.13890190607874
+United Kingdom,Newham,40.76621035463021
+United Kingdom,Greenwich,46.0780345468054
+United Kingdom,Hackney,19.645431399361893
+United Kingdom,Barking and Dagenham,42.17660033392091
+United Kingdom,Leicestershire,2055.5141680870547
+United Kingdom,Cheshire East,1125.93757024307
+United Kingdom,Derbyshire,2581.097099116367
+United Kingdom,Rotherham,278.3334136368884
+United Kingdom,Sheffield,379.3641504421292
+United Kingdom,Stoke-on-Trent,104.01063923305607
+United Kingdom,Telford and Wrekin,295.0283277129482
+United Kingdom,Staffordshire,2606.824437967928
+United Kingdom,Bromley,156.79698116273474
+United Kingdom,Worcestershire,1785.9864227865594
+United Kingdom,Warwickshire,1965.097257592635
+United Kingdom,Oxfordshire,2617.113884528156
+United Kingdom,Wigan,203.54273057500697
+United Kingdom,Stockport,120.71628887374234
+United Kingdom,Warrington,176.76471002732987
+United Kingdom,West Berkshire,644.0914556209132
+United Kingdom,Wokingham,191.59892472433077
+United Kingdom,Bracknell Forest,113.75682134159041
+United Kingdom,Royal Borough of Windsor and Maidenhead,194.47605334393512
+United Kingdom,Slough,51.54993534964669
+United Kingdom,Reading,45.57343674120021
+United Kingdom,Surrey,1683.0091282277328
+United Kingdom,Blackburn with Darwen,139.65047368195388
+United Kingdom,Swindon,255.3763329945427
+United Kingdom,Bath and North East Somerset,309.1798265976479
+United Kingdom,Wiltshire,3178.3462543901023
+United Kingdom,Calderdale,423.0818682133928
+United Kingdom,Kirklees,432.96740067760896
+United Kingdom,Nottingham,81.95130345777059
+United Kingdom,Leicester,65.37797067525673
+United Kingdom,Derby,76.31747842872953
+Uganda,Mukono,2585.705865399069
+Uganda,Buikwe,2577.8445892034565
+Uganda,Nakapiripirit,4333.170069916975
+Uganda,Kween,743.4237791059732
+Uganda,Buhweju,835.3624118958713
+Uganda,Sheema,546.4682609051304
+Uganda,Mitooma,505.2169880578849
+Uganda,Bushenyi,811.0422135393688
+Uganda,Bulambuli,672.0651463531251
+Uganda,Sironko,404.2152791921872
+Uganda,Bugiri,1024.0964479973147
+Uganda,Nwoya,4549.255929477614
+Uganda,Mbale,539.688379563538
+Uganda,Budaka,517.5998419807892
+Uganda,Butaleja,636.917375357249
+Uganda,Kibuku,387.1345603085381
+Uganda,Napak,6046.008452354872
+Uganda,Kumi,1140.8496808128205
+Uganda,Ngora,644.2982273163991
+Uganda,Bukedea,979.1292583248432
+Uganda,Namutumba,802.7725019819903
+Turkey,Kütahya,12062.461373675158
+Turkey,Konya,40261.54003687861
+Turkey,Karaman,8987.833753101515
+Turkey,Nigde,6656.56249932963
+Turkey,Kayseri,17541.632049488042
+Turkey,Isparta,8772.992864192873
+Turkey,Manisa,12932.522866638645
+Turkey,Denizli,11112.943012716869
+Turkey,Burdur,7234.872637486846
+Turkey,Aksaray,7757.067430968733
+Turkey,Nevsehir,5296.5953887739
+Turkey,Yozgat,13764.7780349216
+Turkey,Kirsehir,6371.847184177712
+Turkey,Usak,4447.817389542795
+Turkey,Erzincan,11313.822018549314
+Turkey,Tunceli,7902.599741096178
+Turkey,Afyonkarahisar,14758.381494127325
+Turkey,Kinkkale,4665.16039232563
+Turkey,K. Maras,14439.527146122442
+Turkey,Mus,7751.401075791428
+Turkey,Erzurum,23804.61019101077
+Turkey,Malatya,11831.347607745492
+Turkey,Elazig,9304.09568409455
+Turkey,Bitlis,8985.880819046917
+Turkey,Bingöl,8425.874296547125
+Nigeria,Abia,4705.405561330741
+Nigeria,Ebonyi,6186.544470390282
+Nigeria,Anambra,4706.9691746195995
+Nigeria,Edo,19769.489167640164
+Nigeria,Bauchi,49035.82360509368
+Nigeria,Plateau,27570.577825465745
+Nigeria,Nassarawa,26155.1371516938
+Nigeria,Gombe,18171.59874178114
+Nigeria,Enugu,7699.963450143729
+Nigeria,Kogi,29030.674012792788
+Nigeria,Osun,9224.517654978588
+Nigeria,Imo,5289.425181649702
+Turkey,Osmaniye,2910.6538267548312
+Turkey,Adiyaman,7170.902486182949
+Turkey,Diyarbakir,15096.73404610417
+Turkey,Batman,4116.727102469319
+Turkey,Siirt,6465.369496174341
+Turkey,Bayburt,3541.4415306393853
+Turkey,Gümüshane,6319.04902157032
+United Republic of Tanzania,Singida,48939.35714680257
+United Republic of Tanzania,Tabora,76666.33505357365
+United Republic of Tanzania,Iringa,38604.30486022666
+United Republic of Tanzania,Mwanza,26801.55291182229
+United Republic of Tanzania,Simiyu,24528.413672621165
+United Republic of Tanzania,Geita,23752.313680244384
+United Republic of Tanzania,Shinyanga,20122.433591474044
+Sri Lanka,Ratnapura,3305.1988102188093
+Sri Lanka,Mŏṇarāgala,5743.917115413299
+Sri Lanka,Kægalla,1669.1156046721756
+Sri Lanka,Badulla,2840.8242327909375
+Sri Lanka,Mātale,2090.5080531652648
+Sri Lanka,Pŏḷŏnnaruva,3442.3908528912607
+Sri Lanka,Kuruṇægala,4891.67525636448
+Sri Lanka,Anurādhapura,7228.675635985115
+Sri Lanka,Nuvara Ĕliya,1732.9925536845851
+Sri Lanka,Vavuniyāva,2008.2891871219845
+Sri Lanka,Mahanuvara,1950.293658739576
+Somalia,Bay,43937.50456278897
+Russia,Bashkortostan,142993.79135865418
+Russia,Sverdlovsk,194580.40630385655
+Russia,Khanty-Mansiy,533691.9081440445
+Russia,Lipetsk,24303.437027088912
+Russia,Tambov,34458.22701895248
+Russia,Tomsk,314762.83398936916
+Russia,Tatarstan,67917.10575863179
+Russia,Ul'yanovsk,37256.8059905475
+Russia,Penza,43397.51977955279
+Russia,Kemerovo,95174.07692551437
+Russia,Orel,24738.869630802787
+Russia,Irkutsk,773517.307990864
+Russia,Khakass,59526.576117666635
+Russia,Mordovia,25916.94818383126
+Russia,Kaluga,29404.28351823972
+Russia,Kostroma,60209.585347736975
+Russia,Yaroslavl',35938.18153988973
+Russia,Vladimir,29470.165346020585
+Russia,Ryazan',39595.75245520669
+Russia,Ivanovo,23668.209666206283
+Russia,Nizhegorod,75075.70973237668
+Russia,Tula,25521.35360550615
+South Korea,Seoul,577.7894532858379
+South Korea,Daejeon,366.08575430726745
+South Korea,Sejong,418.5771329545165
+South Korea,North Chungcheong,7660.630412206169
+South Korea,Gwangju,133.01845017028998
+South Korea,Daegu,465.5449256592135
+Russia,Chuvash,18384.931705423696
+Russia,Vologda,145880.71936382315
+Russia,Novgorod,55161.403178121276
+Russia,Tver',84689.82859818863
+Russia,Moskovskaya,44001.757880355544
+Russia,Moskva,2854.3248836480807
+Russia,Mariy-El,23419.276835042565
+Russia,Kirov,120283.91940962327
+Russia,Udmurt,41980.769955815034
+Russia,Komi,417869.10753142374
+Russia,Perm',161325.88144448755
+Russia,Samara,53291.552422358094
+Russia,Stavropol',66721.17127590766
+Russia,Adygey,8005.590344894842
+Poland,Masovian,34985.159984482205
+Poland,Łódź,18545.12519906235
+Poland,Kuyavian-Pomeranian,17795.909531562385
+Poland,Greater Poland,29607.321554406037
+Poland,Świętokrzyskie,11190.898926427877
+Philippines,Muntinlupa,106.31429726253141
+Philippines,Caloocan,53.84651583467801
+Philippines,Malabon,16.647539716147765
+Philippines,Valenzuela,44.79775037018913
+Philippines,Quezon City,164.07761574423546
+Philippines,Nueva Ecija,5407.980251180897
+Philippines,Laguna,2443.8197637437556
+Philippines,Rizal,1193.623133190919
+Philippines,Taguig,72.67561253222556
+Philippines,Marikina,24.729804519566773
+Philippines,Pasig,33.95688315878517
+Philippines,Quirino,2948.741306795051
+Philippines,Santiago,356.91506248801295
+Philippines,Nueva Vizcaya,3775.3533966276486
+Philippines,Benguet,2539.7140324075895
+Philippines,Ifugao,2552.486985421885
+Philippines,Mountain Province,2040.0462351462897
+Philippines,Tarlac,3025.9162303036283
+Philippines,Apayao,3761.68537018001
+Philippines,Kalinga,3073.4545618487505
+Philippines,Abra,3952.9673400756997
+Oman,Ad Dakhliyah,31478.57917900009
+Nigeria,Ekiti,5216.3768465064895
+Nigeria,Kaduna,44510.293652480235
+Nigeria,Kano,20086.63369198876
+Nigeria,Federal Capital Territory,7321.014546312813
+North Korea,P'yŏngyang,2706.0140713032497
+Namibia,Khomas,36647.124438103776
+Namibia,Oshana,8497.605874786153
+Namibia,Oshikoto,38486.303387436725
+Mongolia,Darhan-Uul,3640.5770394971396
+Mongolia,Töv,73291.23626369583
+Mongolia,Arhangay,55256.63485539786
+Mongolia,Orhon,710.5968493188133
+Mongolia,Dundgovi,74935.18181586156
+Mongolia,Övörhangay,62750.80072215645
+Mongolia,Govĭ-Sümber,647.2926400133681
+Mexico,México,21825.728582541862
+Mexico,Puebla,34590.800893555715
+Mexico,Morelos,5079.889676589219
+Mexico,Querétaro,11700.039332806007
+Mexico,Hidalgo,21304.47663538705
+Mexico,Guanajuato,30419.06256455714
+Mexico,San Luis Potosí,64201.728279878655
+Mexico,Zacatecas,74725.92714281271
+Mexico,Aguascalientes,5547.9504963804275
+Mexico,Durango,121025.16474014748
+Mongolia,Ulaanbaatar,3995.026174989558
+Mexico,Tlaxcala,3872.54204301737
+Mexico,Distrito Federal,1375.1442810981055
+Mauritania,Tagant,94914.53773666447
+Macedonia,Želino,195.7002316790077
+Macedonia,Brvenica,160.67895192120076
+Macedonia,Brod,841.4816652877687
+Macedonia,Oslomej,114.75695502167692
+Macedonia,Sopište,214.0488338578977
+Macedonia,Karpoš,38.693781412128715
+Macedonia,Šuto Orizari,9.195024849452853
+Macedonia,Butel,59.22555641695869
+Macedonia,Čair,2.7217220908785165
+Macedonia,Centar,4.874429622731328
+Macedonia,Zajas,156.76573591904324
+Macedonia,Dolneni,409.8972197067131
+Macedonia,Krivogaštani,92.62683778919315
+Macedonia,Mogila,252.3620843497747
+Macedonia,Čaška,785.4246066752609
+Macedonia,Rosoman,133.47136718459407
+Macedonia,Negotino,409.28532334086805
+Macedonia,Drugovo,363.9581561575742
+Macedonia,Gazi Baba,103.6125475270448
+Macedonia,Kruševo,187.73559090011997
+Macedonia,Demir Hisar,476.75810148365076
+Macedonia,Aerodrom,21.232327220912694
+Macedonia,Studeničani,281.48140644102006
+Macedonia,Kisela Voda,29.091518814051746
+Macedonia,Probištip,313.3844676909253
+Macedonia,Češinovo-Obleševo,136.7721034280102
+Macedonia,Aračinovo,33.75919950544783
+Macedonia,Zelenikovo,172.74945894951986
+Macedonia,Kičevo,49.3180231779086
+Macedonia,Plasnica,62.01083337369523
+Macedonia,Vraneštica,113.62108810686553
+Macedonia,Skopje,197.28754630785448
+Macedonia,Lozovo,160.6409817496645
+Macedonia,Sveti Nikole,466.34681057997005
+Macedonia,Gradsko,282.25400505020343
+Macedonia,Kratovo,352.715009548021
+Macedonia,Ilinden,95.10222895740289
+Macedonia,Karbinci,229.18405810752714
+Macedonia,Štip,564.1766889414159
+Macedonia,Kočani,335.70677717615087
+Macedonia,Zrnovci,49.022088277552484
+Macedonia,Veles,415.5120126341883
+Macedonia,Demir Kapija,313.63575794842865
+Macedonia,Vinica,430.54003947494283
+Macedonia,Bosilovo,158.42725983023053
+Macedonia,Radoviš,492.82426793315483
+Macedonia,Vasilevo,218.16769313585976
+Macedonia,Konče,229.35299822276903
+Libya,Al Jifarah,1332.9783304993048
+Libya,Mizdah,88766.37732101261
+Libya,Al Jufrah,115068.01220786365
+Libya,Sabha,17231.525920389107
+Libya,Wadi al Hayaa,32378.831343327693
+Kazakhstan,Aqmola,146489.35155691789
+Kazakhstan,Qaraghandy,429376.8979569774
+Iraq,Baghdad,658.1848035321901
+Iraq,Babil,6673.365735201767
+Iraq,Al-Qādisiyyah,8545.027415977345
+Iraq,Dhi-Qar,13726.423983327062
+Iraq,Karbala',4949.468461690943
+Iran,Markazi,28176.108630383245
+Iran,Esfahan,110575.30536173042
+Iran,Chahar Mahall and Bakhtiari,15222.578923389145
+Iran,Kohgiluyeh and Buyer Ahmad,13370.904126453186
+Iran,Fars,125713.9413049684
+Iran,Kerman,183180.49811358092
+Iran,Hamadan,20493.831885995176
+Iran,Lorestan,29119.168926986258
+Iran,Yazd,127564.94073824318
+Iran,Qom,11604.799739342063
+Iran,Tehran,14414.559842296654
+Iran,Alborz,4658.16078373543
+India,Chhattisgarh,134510.59278784547
+India,Haryana,43945.4133869136
+India,Telangana,114817.19349287734
+Hungary,Jász-Nagykun-Szolnok,5245.583666738966
+Hungary,Fejér,3950.0983920596295
+Hungary,Veszprém,4791.414574315485
+Hungary,Tolna,3520.8903667460086
+Hungary,Szolnok,325.0836327045088
+Hungary,Budapest,538.4020051435705
+Hungary,Érd,111.14683614686298
+Hungary,Heves,3347.823978913557
+Hungary,Eger,202.22042052100898
+Hungary,Miskolc,442.3090737933543
+Hungary,Hódmezôvásárhely,737.612141454458
+Hungary,Dunaújváros,131.4936069491537
+Hungary,Kecskemét,243.09626461746885
+Hungary,Tatabánya,94.73220226605653
+Georgia,Tbilisi,234.85264675008023
+Georgia,Imereti,6225.71152378482
+Finland,Northern Savonia,19943.940132454147
+Finland,Southern Savonia,19173.86139515697
+Finland,Central Finland,19394.111284514354
+Finland,Southern Ostrobothnia,13996.66634995961
+Finland,Pirkanmaa,15050.761133609614
+Finland,Tavastia Proper,5891.404592066395
+Finland,Päijät-Häme,6033.259698158806
+Ethiopia,Dire Dawa,1059.3311193728407
+Ethiopia,Addis Ababa,550.8964052079971
+Ethiopia,Harari People,363.820788025662
+Burundi,Gitega,1835.8955342682434
+Burundi,Muramvya,827.3008741101681
+Burundi,Mwaro,756.211514871712
+Burundi,Karuzi,1360.4504829777738
+Burkina Faso,Balé,4688.139103521297
+Burkina Faso,Sanguié,5242.0256866952295
+Burkina Faso,Tuy,5758.251966044193
+Burkina Faso,Bougouriba,3228.1233141233674
+Burkina Faso,Mou Houn,7024.055066907714
+Burkina Faso,Kouritenga,2889.3501443458276
+Burkina Faso,Ganzourgou,4224.222240752967
+Burkina Faso,Zoundwéogo,3704.6101368780614
+Burkina Faso,Ziro,5243.9422177088245
+Burkina Faso,Boulkiemdé,4213.125192437879
+Burkina Faso,Kadiogo,2833.736724833652
+Burkina Faso,Oubritenga,2805.983454570969
+Burkina Faso,Gourma,11162.31329883767
+Burkina Faso,Gnagna,8647.917675662438
+Burkina Faso,Bazéga,3965.602941001797
+Burkina Faso,Kourwéogo,1675.764350685544
+Burkina Faso,Nayala,3833.011470807536
+Burkina Faso,Passoré,3777.9952787036686
+Burkina Faso,Zondoma,1776.7813222092298
+Burkina Faso,Namentenga,6463.378050423919
+Burkina Faso,Sanmatenga,9256.987849471354
+Burkina Faso,Bam,4225.714967476408
+Myanmar,Magway,45913.61747003229
+Myanmar,Mandalay,36817.29540431506
+Bulgaria,Plovdiv,5566.290027209292
+Bulgaria,Stara Zagora,4861.067028666272
+Bulgaria,Sliven,3572.6844318900644
+Bulgaria,Shumen,3359.6605434040453
+Bulgaria,Razgrad,2581.9022670988475
+Bulgaria,Targovishte,2722.689619358071
+Bulgaria,Gabrovo,2072.1467293475366
+Bulgaria,Pazardzhik,4311.204878377041
+Bulgaria,Lovech,4134.384986671139
+Bulgaria,Grad Sofiya,1244.3258630810496
+Rwanda,Kigali City,727.3053723017858
+Yemen,Amanat Al Asimah,391.5472076391997
+United States of America,Wisconsin,169394.4488528377
+United States of America,Illinois,150152.87477258593
+United States of America,Kentucky,104576.97812752378
+United States of America,Arkansas,137541.83429230392
+United States of America,Tennessee,109298.78803991582
+United States of America,West Virginia,62735.3526560334
+United States of America,Indiana,94332.36621547409
+Czech Republic,Vysočina,6958.035042030044
+Czech Republic,Středočeský,10906.430674691597
+Czech Republic,Prague,516.7754517570902
+Belarus,City of Minsk,606.6069842273512
+Ukraine,Kiev City,1641.967122447736
+Uzbekistan,Tashkent,242.69393397888976
+Kazakhstan,Almaty City,295.0702842568724
+Kazakhstan,Astana,619.8487267654872
+Azerbaijan,Stepanakert,22.871684618728874
+Syria,Damascus,116.06086931073528
+Romania,Bucharest,284.502558338943
+Latvia,Jelgava,73.68001548363209
+Latvia,Daugavpils,95.73259234739388
+Latvia,Rezekne,37.06930348074555
+Niger,Niamey,672.5600057206346
+Mali,Bamako,213.45298306111602
+Andorra,Andorra la Vella,14.49648601797241
+Hungary,Gyôr,238.56618375717355
+Hungary,Szombathely,145.89986635284305
+Hungary,Zalaegerszeg,109.79476372533918
+Hungary,Nagykanizsa,159.4281026740933
+Hungary,Veszprém,227.5135853613248
+Hungary,Kaposvár,198.65041655175222
+Hungary,Pécs,252.0662035973139
+Hungary,Szekszárd,120.67063509390974
+Hungary,Székesfehérvár,295.33016993639467
+Hungary,Békéscsaba,265.684557736619
+Hungary,Debrecen,755.2500771012172
+Hungary,Nyíregyháza,342.7734829318919
+Nauru,Buada,2.640231888961899
+Cape Verde,São Salvador do Mundo,40.22210439088362
+Cape Verde,São Lourenço dos Órgãos,31.976663527337895
+Anguilla,George Hill,1.2481977363858539
+Anguilla,The Quarter,1.1434686775313616
+Azerbaijan,Yevlakh,51.36937850002676
+Bermuda,City of Saint George,0.7778314551680088
+Hong Kong S.A.R.,Wong Tai Sin,8.430152483857393
+Mauritius,Moka,206.68804673889426
+Mauritius,Plaines Wilhems,142.13193461561326
+Mauritius,Beau Bassin-Rose Hill,12.30926819760421
+Mauritius,Port Louis,39.560608529425416
+Mauritius,Quatre Bornes,17.511320767921568
+Mauritius,Vacoas-Phoenix,23.701076906029343
+Mauritius,Curepipe,22.464187777344467
+Seychelles,Mont Buxton,1.3539760978648216
+Seychelles,Saint Louis,1.4237276500957907
+Seychelles,Les Mamelles,1.53704544187171
+Italy,Enna,2556.9177988894253
+Italy,Benevento,2085.1487326799843
+Italy,Asti,1526.6802104538738
+Italy,Bergamo,2735.0827405582786
+Italy,Brescia,4871.059159872595
+Italy,Cremona,1778.1806876065898
+Italy,Mantova,2312.944893580927
+Italy,Milano,1547.707531337555
+Italy,Lecco,831.4612862428559
+Italy,Monza e Brianza,403.7705986180597
+Italy,Lodi,797.145819019183
+Italy,Siena,3800.6559923444756
+Italy,Arezzo,3232.766346244793
+Italy,Firenze,3542.0157056747353
+Italy,Vercelli,2081.81510756655
+Italy,Pavia,3037.5982658730068
+Italy,Rieti,2675.4275076299896
+Italy,Novara,1325.5792802527753
+Italy,Alessandria,3494.0114312251712
+Italy,Trento,6125.01978735368
+Italy,Vicenza,2745.141400891779
+Italy,Verona,3086.2391075376217
+Italy,Treviso,2511.723479595694
+Italy,Piacenza,2605.0934346315876
+Italy,Parma,3485.26849465673
+Italy,Reggio Emilia,2312.635749664005
+Italy,Modena,2682.2807110204176
+Italy,Bologna,3677.9861061739834
+Italy,Pistoia,954.1130202878444
+Italy,Terni,2119.5432308111754
+Italy,Perugia,6380.104600867968
+Italy,Frosinone,3191.3475489438183
+Italy,Avellino,2743.934062620088
+Italy,L'Aquila,5095.392928972358
+Italy,Pordenone,2185.1311531830083
+Italy,Isernia,1550.6516493880933
+Italy,Biella,919.4440236536524
+Italy,Prato,360.3270659862875
+France,Gers,6293.382094562913
+France,Haute-Vienne,5508.508414538732
+France,Corrèze,5911.127450579712
+France,Tarn-et-Garonne,3703.510056495539
+France,Tarn,5842.4741012412605
+France,Isère,7925.494195646218
+France,Drôme,6539.406168153571
+France,Aveyron,8818.152013636727
+France,Lot,5106.54755690792
+France,Indre-et-Loire,6144.998740992584
+France,Indre,6949.069968326913
+France,Loir-et-Cher,6364.815405263691
+France,Creuse,5594.79638243734
+France,Mayenne,5241.517430280773
+France,Sarthe,6253.8728506848
+France,Vaucluse,3473.3396637142023
+France,Haute-Marne,6337.188470482876
+France,Marne,8100.690162363382
+France,Dordogne,9285.187055584118
+France,Rhône,3276.8814398080044
+France,Vosges,5993.699277797659
+France,Ardèche,5661.870204538611
+France,Loire,4892.821526265333
+France,Puy-de-Dôme,7935.434091446896
+France,Allier,7364.999636031009
+France,Loiret,6712.486221585377
+France,Maine-et-Loire,7319.544849883916
+France,Aube,6155.4970830527045
+France,Paris,129.37293374330616
+France,Hauts-de-Seine,167.1615604955651
+France,Seine-Saint-Denis,233.84258680066253
+France,Val-d'Oise,1343.625183938218
+France,Yvelines,2261.4696177415003
+France,Charente,5976.979316858061
+France,Cher,7320.053128038447
+France,Eure-et-Loir,5861.448901059404
+France,Haute-Loire,5005.756360391174
+France,Cantal,5793.782227851989
+France,Lot-et-Garonne,5378.801664362999
+France,Lozère,5180.4693552641675
+France,Nièvre,6882.877066334303
+France,Côte-d'Or,8815.308167725638
+France,Oise,5955.268418140562
+France,Orne,6174.991276967979
+France,Haute-Saône,5302.894641299569
+France,Saône-et-Loire,8691.975939939071
+France,Deux-Sèvres,6107.743355491275
+France,Vienne,6983.940472589173
+France,Yonne,7491.085180668748
+France,Essonne,1838.5214618221087
+France,Seien-et-Marne,5896.250513442264
+France,Val-de-Marne,235.484337641807
+Tajikistan,Dushanbe,135.94364467919624
+Egypt,Luxor,12.295307874812782
+Botswana,Francistown,90.12583639010703
+Botswana,Lobatse,19.622707232026354
+Botswana,Selebi-Phikwe,34.77904144753312
+Botswana,Sowa,54.786686670990704
+Philippines,Naga,132.4128352356472
+Philippines,Angeles,70.38573772558499
+Philippines,Baguio,67.06281675844765
+Philippines,Makati,22.261994243457927
+Philippines,Pateros,1.7020013551270068
+Philippines,Mandaluyong City,11.160155587026983
+Philippines,San Juan,6.0500026384316685
+Azerbaijan,Naftalan,4.498250290829241
+Azerbaijan,Şəki,37.916242879842756
+United Kingdom,Leeds,550.1009425402419
+United Kingdom,Bradford,304.4611231169076
+United Kingdom,Wakefield,319.2909173633528
+United Kingdom,Barnsley,342.0990944921341
+United Kingdom,Salford,128.73119379480792
+United Kingdom,Bolton,114.83457545880113
+United Kingdom,Trafford,77.39484737794471
+United Kingdom,Manchester,122.09804987499047
+United Kingdom,Oldham,184.2179129971261
+United Kingdom,Rochdale,191.0952803729286
+United Kingdom,Tameside,125.58070115023791
+United Kingdom,Bury,98.15246511927647
+United Kingdom,Solihull,145.70131080622636
+United Kingdom,Coventry,109.61779614754582
+United Kingdom,Birmingham,273.73315277848866
+United Kingdom,Sandwell,98.97802830337847
+United Kingdom,Dudley,90.50773349304784
+United Kingdom,Walsall,96.8658333999477
+United Kingdom,Wolverhampton,64.7407011715765
+Latvia,Durbes,337.39871482100847
+Latvia,Incukalna,109.87830870147086
+Latvia,Ādaži,159.69593558341552
+Latvia,Valmiera,23.337383688940523
+Latvia,Cesu,172.55421710046602
+Latvia,Ligatnes,185.78277776637321
+Latvia,Jekabpils,27.427118954078196
+Spain,Palencia,8019.832013398564
+Spain,Ciudad Real,19728.87309431724
+Spain,Córdoba,13743.052709031079
+Spain,Guadalajara,12238.940432042156
+Spain,Jaén,13601.536259334513
+Spain,Madrid,8000.803359275252
+Spain,Segovia,6896.861722415215
+Spain,Valladolid,8130.951383451648
+Madagascar,Ihorombe,24512.71359233974
+Madagascar,Haute Matsiatra,21467.351467723412
+Madagascar,Itasy,6653.011279269816
+Kosovo,Suva Reka,346.45166002652513
+Kosovo,Uroševac,344.7934038012947
+Kosovo,Novo Brdo,83.6514268573761
+Kosovo,Obilić,115.49334284165096
+Kosovo,Kosovo Polje,90.8344124005618
+Kosovo,Lipljan,404.49665825663254
+Kosovo,Štimlje,126.39680622529053
+Kosovo,Vučitrn,348.5857239515568
+Malta,Victoria,2.7974317717375756
+Malta,"Fontana, Gozo",0.6211531775549799
+Malta,Xewkija,4.363396192979843
+Malta,Mosta,6.2976160068484095
+Malta,Lija,1.2880041752415896
+Malta,Attard,6.509771016918972
+Malta,Mtarfa,1.0799428590893596
+Malta,Mdina,0.35956494944238665
+Malta,Żebbuġ,8.125068733982161
+Malta,Qormi,4.928193677877695
+Malta,Swieqi,2.9032429998861105
+Malta,Għargħur,1.9556576893844306
+Malta,San Ġwann,2.6970743815003635
+Malta,Iklin,1.6311481314274967
+Malta,Birkirkara,2.350777664407641
+Malta,Balzan,0.9676030172010363
+Malta,Santa Venera,0.9774891804338693
+Malta,Ħamrun,1.2488042896255254
+Malta,Marsa,2.6566235955224933
+Malta,Luqa,6.467525761181355
+Malta,Mqabba,2.344889186485827
+Malta,Kirkop,1.1301210727440119
+Malta,Safi,1.9753377485731394
+Malta,Għaxaq,3.4149018033588825
+Malta,Żejtun,5.129490251263157
+Malta,Fgura,1.5047087809376716
+Malta,Tarxien,1.6658203981192707
+Malta,Santa Luċija,0.8886982811868638
+Malta,Gudja,1.3603921449768692
+Malta,Paola,2.3852449175020753
+Malta,Gżira,1.421796820464939
+Malta,Floriana,1.257590851065755
+Malta,Ta' Xbiex,0.5507228650286794
+Malta,Isla,0.7367852391645908
+Malta,Cospicua,1.526766464517653
+Malta,Pietà,0.41774297415213285
+Malta,Msida,1.493892294156924
+Malta,Birgu,0.7182022376862466
